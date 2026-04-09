@@ -1,0 +1,352 @@
+2026-03-10 09:16:12.906 | INFO     | __main__:load_annotations:29 - 加载标注数据: D:\code\EndDesign\DeepseekLabel\annotations.json
+2026-03-10 09:16:12.924 | INFO     | __main__:load_annotations:35 - 加载了 55 个文件的标注
+2026-03-10 09:16:12.924 | INFO     | __main__:build_vocab:41 - 构建词汇表...
+2026-03-10 09:16:12.925 | INFO     | __main__:build_vocab:61 - 实体类型数: 10
+2026-03-10 09:16:12.925 | INFO     | __main__:build_vocab:62 - 关系类型数: 14
+2026-03-10 09:16:12.925 | INFO     | __main__:prepare_training_data:68 - 准备训练数据...
+2026-03-10 09:16:12.927 | INFO     | __main__:prepare_training_data:97 - 实体样本数: 3679
+2026-03-10 09:16:12.927 | INFO     | __main__:prepare_training_data:98 - 关系样本数: 2923
+2026-03-10 09:16:12.927 | INFO     | __main__:split_data:104 - 划分数据集 (train/val/test)...
+2026-03-10 09:16:12.930 | INFO     | __main__:split_data:113 - 训练集: 2575
+2026-03-10 09:16:12.930 | INFO     | __main__:split_data:114 - 验证集: 368
+2026-03-10 09:16:12.931 | INFO     | __main__:split_data:115 - 测试集: 736
+2026-03-10 09:16:12.931 | INFO     | __main__:split_data:104 - 划分数据集 (train/val/test)...
+2026-03-10 09:16:12.933 | INFO     | __main__:split_data:113 - 训练集: 2045
+2026-03-10 09:16:12.933 | INFO     | __main__:split_data:114 - 验证集: 293
+2026-03-10 09:16:12.933 | INFO     | __main__:split_data:115 - 测试集: 585
+2026-03-10 09:16:12.989 | INFO     | __main__:save_processed_data:180 - 数据已保存到: D:\code\EndDesign\training_data
+2026-03-10 09:16:12.990 | INFO     | __main__:save_processed_data:181 - 统计信息: {'total_files': 55, 'entity_types': 10, 'relation_types': 14, 'entity_samples': {'train': 2575, 'val': 368, 'test': 736, 'total': 3679}, 'relation_samples': {'train': 2045, 'val': 293, 'test': 585, 'total': 2923}}
+2026-03-10 09:23:06.124 | INFO     | __main__:__init__:63 - 加载本地模型: D:/code/EndDesign/pythonProject2/models/chinese-bert-wwm-ext
+2026-03-10 09:23:06.392 | INFO     | __main__:__init__:76 - 模型已加载到设备: cpu
+2026-03-10 09:23:06.392 | INFO     | __main__:prepare_data_from_annotations:80 - 加载标注数据: D:/code/EndDesign/DeepseekLabel/annotations.json
+2026-03-10 09:23:06.410 | INFO     | __main__:prepare_data_from_annotations:86 - 加载了 55 个文件的标注
+2026-03-10 09:23:06.411 | INFO     | __main__:prepare_data_from_annotations:98 - 发现 14 种关系类型
+2026-03-10 09:23:06.411 | INFO     | __main__:prepare_data_from_annotations:100 -   - analogous-to
+2026-03-10 09:23:06.411 | INFO     | __main__:prepare_data_from_annotations:100 -   - based-on
+2026-03-10 09:23:06.411 | INFO     | __main__:prepare_data_from_annotations:100 -   - contains
+2026-03-10 09:23:06.411 | INFO     | __main__:prepare_data_from_annotations:100 -   - defined-in
+2026-03-10 09:23:06.411 | INFO     | __main__:prepare_data_from_annotations:100 -   - depends-on
+2026-03-10 09:23:06.411 | INFO     | __main__:prepare_data_from_annotations:100 -   - example-of
+2026-03-10 09:23:06.412 | INFO     | __main__:prepare_data_from_annotations:100 -   - has-property
+2026-03-10 09:23:06.412 | INFO     | __main__:prepare_data_from_annotations:100 -   - invented-by
+2026-03-10 09:23:06.412 | INFO     | __main__:prepare_data_from_annotations:100 -   - is-a
+2026-03-10 09:23:06.412 | INFO     | __main__:prepare_data_from_annotations:100 -   - not-used-in
+2026-03-10 09:23:06.412 | INFO     | __main__:prepare_data_from_annotations:100 -   - output-of
+2026-03-10 09:23:06.412 | INFO     | __main__:prepare_data_from_annotations:100 -   - produces
+2026-03-10 09:23:06.412 | INFO     | __main__:prepare_data_from_annotations:100 -   - proposed-by
+2026-03-10 09:23:06.412 | INFO     | __main__:prepare_data_from_annotations:100 -   - used-in
+2026-03-10 09:23:06.413 | INFO     | __main__:prepare_data_from_annotations:135 - 准备了 3 个训练样本
+2026-03-10 09:23:06.413 | INFO     | __main__:prepare_data_from_annotations:139 - 各关系类型样本数:
+2026-03-10 09:23:06.413 | INFO     | __main__:prepare_data_from_annotations:142 -   example-of: 1
+2026-03-10 09:23:06.413 | INFO     | __main__:prepare_data_from_annotations:142 -   used-in: 1
+2026-03-10 09:23:06.413 | INFO     | __main__:prepare_data_from_annotations:142 -   has-property: 1
+2026-03-10 09:23:06.414 | INFO     | __main__:__init__:63 - 加载本地模型: D:/code/EndDesign/pythonProject2/models/chinese-bert-wwm-ext
+2026-03-10 09:23:06.564 | INFO     | __main__:__init__:76 - 模型已加载到设备: cpu
+2026-03-10 09:23:06.569 | INFO     | __main__:prepare_data_from_annotations:80 - 加载标注数据: D:/code/EndDesign/DeepseekLabel/annotations.json
+2026-03-10 09:23:06.588 | INFO     | __main__:prepare_data_from_annotations:86 - 加载了 55 个文件的标注
+2026-03-10 09:23:06.590 | INFO     | __main__:prepare_data_from_annotations:98 - 发现 14 种关系类型
+2026-03-10 09:23:06.590 | INFO     | __main__:prepare_data_from_annotations:100 -   - analogous-to
+2026-03-10 09:23:06.591 | INFO     | __main__:prepare_data_from_annotations:100 -   - based-on
+2026-03-10 09:23:06.591 | INFO     | __main__:prepare_data_from_annotations:100 -   - contains
+2026-03-10 09:23:06.591 | INFO     | __main__:prepare_data_from_annotations:100 -   - defined-in
+2026-03-10 09:23:06.591 | INFO     | __main__:prepare_data_from_annotations:100 -   - depends-on
+2026-03-10 09:23:06.591 | INFO     | __main__:prepare_data_from_annotations:100 -   - example-of
+2026-03-10 09:23:06.591 | INFO     | __main__:prepare_data_from_annotations:100 -   - has-property
+2026-03-10 09:23:06.591 | INFO     | __main__:prepare_data_from_annotations:100 -   - invented-by
+2026-03-10 09:23:06.592 | INFO     | __main__:prepare_data_from_annotations:100 -   - is-a
+2026-03-10 09:23:06.592 | INFO     | __main__:prepare_data_from_annotations:100 -   - not-used-in
+2026-03-10 09:23:06.592 | INFO     | __main__:prepare_data_from_annotations:100 -   - output-of
+2026-03-10 09:23:06.592 | INFO     | __main__:prepare_data_from_annotations:100 -   - produces
+2026-03-10 09:23:06.592 | INFO     | __main__:prepare_data_from_annotations:100 -   - proposed-by
+2026-03-10 09:23:06.592 | INFO     | __main__:prepare_data_from_annotations:100 -   - used-in
+2026-03-10 09:23:06.593 | INFO     | __main__:prepare_data_from_annotations:135 - 准备了 3 个训练样本
+2026-03-10 09:23:06.593 | INFO     | __main__:prepare_data_from_annotations:139 - 各关系类型样本数:
+2026-03-10 09:23:06.593 | INFO     | __main__:prepare_data_from_annotations:142 -   example-of: 1
+2026-03-10 09:23:06.594 | INFO     | __main__:prepare_data_from_annotations:142 -   used-in: 1
+2026-03-10 09:23:06.594 | INFO     | __main__:prepare_data_from_annotations:142 -   has-property: 1
+2026-03-10 09:25:31.486 | INFO     | __main__:__init__:63 - 加载本地模型: D:/code/EndDesign/pythonProject2/models/chinese-bert-wwm-ext
+2026-03-10 09:25:31.720 | INFO     | __main__:__init__:76 - 模型已加载到设备: cpu
+2026-03-10 09:25:31.720 | INFO     | __main__:prepare_data_from_annotations:80 - 加载标注数据: D:/code/EndDesign/DeepseekLabel/annotations.json
+2026-03-10 09:25:31.721 | INFO     | __main__:prepare_data_from_annotations:81 - 文本目录: D:/code/EndDesign/pythonProject2/output/txt
+2026-03-10 09:25:31.737 | INFO     | __main__:prepare_data_from_annotations:87 - 加载了 55 个文件的标注
+2026-03-10 09:25:31.738 | INFO     | __main__:prepare_data_from_annotations:99 - 发现 14 种关系类型
+2026-03-10 09:25:31.738 | INFO     | __main__:prepare_data_from_annotations:101 -   - analogous-to
+2026-03-10 09:25:31.738 | INFO     | __main__:prepare_data_from_annotations:101 -   - based-on
+2026-03-10 09:25:31.738 | INFO     | __main__:prepare_data_from_annotations:101 -   - contains
+2026-03-10 09:25:31.738 | INFO     | __main__:prepare_data_from_annotations:101 -   - defined-in
+2026-03-10 09:25:31.738 | INFO     | __main__:prepare_data_from_annotations:101 -   - depends-on
+2026-03-10 09:25:31.739 | INFO     | __main__:prepare_data_from_annotations:101 -   - example-of
+2026-03-10 09:25:31.739 | INFO     | __main__:prepare_data_from_annotations:101 -   - has-property
+2026-03-10 09:25:31.739 | INFO     | __main__:prepare_data_from_annotations:101 -   - invented-by
+2026-03-10 09:25:31.739 | INFO     | __main__:prepare_data_from_annotations:101 -   - is-a
+2026-03-10 09:25:31.739 | INFO     | __main__:prepare_data_from_annotations:101 -   - not-used-in
+2026-03-10 09:25:31.739 | INFO     | __main__:prepare_data_from_annotations:101 -   - output-of
+2026-03-10 09:25:31.739 | INFO     | __main__:prepare_data_from_annotations:101 -   - produces
+2026-03-10 09:25:31.739 | INFO     | __main__:prepare_data_from_annotations:101 -   - proposed-by
+2026-03-10 09:25:31.739 | INFO     | __main__:prepare_data_from_annotations:101 -   - used-in
+2026-03-10 09:25:31.782 | INFO     | __main__:prepare_data_from_annotations:149 - 准备了 2923 个训练样本
+2026-03-10 09:25:31.783 | INFO     | __main__:prepare_data_from_annotations:155 - 各关系类型样本数:
+2026-03-10 09:25:31.783 | INFO     | __main__:prepare_data_from_annotations:158 -   is-a: 905
+2026-03-10 09:25:31.783 | INFO     | __main__:prepare_data_from_annotations:158 -   has-property: 579
+2026-03-10 09:25:31.783 | INFO     | __main__:prepare_data_from_annotations:158 -   used-in: 555
+2026-03-10 09:25:31.783 | INFO     | __main__:prepare_data_from_annotations:158 -   contains: 506
+2026-03-10 09:25:31.783 | INFO     | __main__:prepare_data_from_annotations:158 -   example-of: 219
+2026-03-10 09:25:31.783 | INFO     | __main__:prepare_data_from_annotations:158 -   defined-in: 130
+2026-03-10 09:25:31.783 | INFO     | __main__:prepare_data_from_annotations:158 -   proposed-by: 15
+2026-03-10 09:25:31.783 | INFO     | __main__:prepare_data_from_annotations:158 -   invented-by: 5
+2026-03-10 09:25:31.783 | INFO     | __main__:prepare_data_from_annotations:158 -   produces: 3
+2026-03-10 09:25:31.784 | INFO     | __main__:prepare_data_from_annotations:158 -   depends-on: 2
+2026-03-10 09:25:31.784 | INFO     | __main__:prepare_data_from_annotations:158 -   based-on: 1
+2026-03-10 09:25:31.784 | INFO     | __main__:prepare_data_from_annotations:158 -   not-used-in: 1
+2026-03-10 09:25:31.784 | INFO     | __main__:prepare_data_from_annotations:158 -   analogous-to: 1
+2026-03-10 09:25:31.784 | INFO     | __main__:prepare_data_from_annotations:158 -   output-of: 1
+2026-03-10 09:25:31.785 | INFO     | __main__:__init__:63 - 加载本地模型: D:/code/EndDesign/pythonProject2/models/chinese-bert-wwm-ext
+2026-03-10 09:25:31.908 | INFO     | __main__:__init__:76 - 模型已加载到设备: cpu
+2026-03-10 09:25:31.911 | INFO     | __main__:prepare_data_from_annotations:80 - 加载标注数据: D:/code/EndDesign/DeepseekLabel/annotations.json
+2026-03-10 09:25:31.911 | INFO     | __main__:prepare_data_from_annotations:81 - 文本目录: D:/code/EndDesign/pythonProject2/output/txt
+2026-03-10 09:25:31.931 | INFO     | __main__:prepare_data_from_annotations:87 - 加载了 55 个文件的标注
+2026-03-10 09:25:31.932 | INFO     | __main__:prepare_data_from_annotations:99 - 发现 14 种关系类型
+2026-03-10 09:25:31.932 | INFO     | __main__:prepare_data_from_annotations:101 -   - analogous-to
+2026-03-10 09:25:31.932 | INFO     | __main__:prepare_data_from_annotations:101 -   - based-on
+2026-03-10 09:25:31.932 | INFO     | __main__:prepare_data_from_annotations:101 -   - contains
+2026-03-10 09:25:31.932 | INFO     | __main__:prepare_data_from_annotations:101 -   - defined-in
+2026-03-10 09:25:31.932 | INFO     | __main__:prepare_data_from_annotations:101 -   - depends-on
+2026-03-10 09:25:31.932 | INFO     | __main__:prepare_data_from_annotations:101 -   - example-of
+2026-03-10 09:25:31.933 | INFO     | __main__:prepare_data_from_annotations:101 -   - has-property
+2026-03-10 09:25:31.933 | INFO     | __main__:prepare_data_from_annotations:101 -   - invented-by
+2026-03-10 09:25:31.933 | INFO     | __main__:prepare_data_from_annotations:101 -   - is-a
+2026-03-10 09:25:31.933 | INFO     | __main__:prepare_data_from_annotations:101 -   - not-used-in
+2026-03-10 09:25:31.933 | INFO     | __main__:prepare_data_from_annotations:101 -   - output-of
+2026-03-10 09:25:31.933 | INFO     | __main__:prepare_data_from_annotations:101 -   - produces
+2026-03-10 09:25:31.933 | INFO     | __main__:prepare_data_from_annotations:101 -   - proposed-by
+2026-03-10 09:25:31.933 | INFO     | __main__:prepare_data_from_annotations:101 -   - used-in
+2026-03-10 09:25:31.967 | INFO     | __main__:prepare_data_from_annotations:149 - 准备了 2923 个训练样本
+2026-03-10 09:25:31.967 | INFO     | __main__:prepare_data_from_annotations:155 - 各关系类型样本数:
+2026-03-10 09:25:31.967 | INFO     | __main__:prepare_data_from_annotations:158 -   is-a: 905
+2026-03-10 09:25:31.967 | INFO     | __main__:prepare_data_from_annotations:158 -   has-property: 579
+2026-03-10 09:25:31.967 | INFO     | __main__:prepare_data_from_annotations:158 -   used-in: 555
+2026-03-10 09:25:31.968 | INFO     | __main__:prepare_data_from_annotations:158 -   contains: 506
+2026-03-10 09:25:31.968 | INFO     | __main__:prepare_data_from_annotations:158 -   example-of: 219
+2026-03-10 09:25:31.968 | INFO     | __main__:prepare_data_from_annotations:158 -   defined-in: 130
+2026-03-10 09:25:31.968 | INFO     | __main__:prepare_data_from_annotations:158 -   proposed-by: 15
+2026-03-10 09:25:31.968 | INFO     | __main__:prepare_data_from_annotations:158 -   invented-by: 5
+2026-03-10 09:25:31.968 | INFO     | __main__:prepare_data_from_annotations:158 -   produces: 3
+2026-03-10 09:25:31.968 | INFO     | __main__:prepare_data_from_annotations:158 -   depends-on: 2
+2026-03-10 09:25:31.968 | INFO     | __main__:prepare_data_from_annotations:158 -   based-on: 1
+2026-03-10 09:25:31.968 | INFO     | __main__:prepare_data_from_annotations:158 -   not-used-in: 1
+2026-03-10 09:25:31.968 | INFO     | __main__:prepare_data_from_annotations:158 -   analogous-to: 1
+2026-03-10 09:25:31.968 | INFO     | __main__:prepare_data_from_annotations:158 -   output-of: 1
+2026-03-10 09:25:31.970 | WARNING  | __main__:main:371 - 某些类别样本数少于2，不进行分层划分
+2026-03-10 09:25:31.972 | INFO     | __main__:train:164 - 开始训练...
+2026-03-10 09:25:31.973 | INFO     | __main__:train:186 - 
+Epoch 1/5
+2026-03-10 09:32:48.477 | INFO     | __main__:__init__:63 - 加载本地模型: D:/code/EndDesign/pythonProject2/models/chinese-bert-wwm-ext
+2026-03-10 09:32:49.013 | INFO     | __main__:__init__:76 - 模型已加载到设备: cpu
+2026-03-10 09:32:49.013 | INFO     | __main__:prepare_data_from_annotations:80 - 加载标注数据: D:/code/EndDesign/DeepseekLabel/annotations.json
+2026-03-10 09:32:49.013 | INFO     | __main__:prepare_data_from_annotations:81 - 文本目录: D:/code/EndDesign/pythonProject2/output/txt
+2026-03-10 09:32:49.060 | INFO     | __main__:prepare_data_from_annotations:87 - 加载了 55 个文件的标注
+2026-03-10 09:32:49.061 | INFO     | __main__:prepare_data_from_annotations:99 - 发现 14 种关系类型
+2026-03-10 09:32:49.062 | INFO     | __main__:prepare_data_from_annotations:101 -   - analogous-to
+2026-03-10 09:32:49.062 | INFO     | __main__:prepare_data_from_annotations:101 -   - based-on
+2026-03-10 09:32:49.062 | INFO     | __main__:prepare_data_from_annotations:101 -   - contains
+2026-03-10 09:32:49.063 | INFO     | __main__:prepare_data_from_annotations:101 -   - defined-in
+2026-03-10 09:32:49.064 | INFO     | __main__:prepare_data_from_annotations:101 -   - depends-on
+2026-03-10 09:32:49.064 | INFO     | __main__:prepare_data_from_annotations:101 -   - example-of
+2026-03-10 09:32:49.064 | INFO     | __main__:prepare_data_from_annotations:101 -   - has-property
+2026-03-10 09:32:49.064 | INFO     | __main__:prepare_data_from_annotations:101 -   - invented-by
+2026-03-10 09:32:49.064 | INFO     | __main__:prepare_data_from_annotations:101 -   - is-a
+2026-03-10 09:32:49.064 | INFO     | __main__:prepare_data_from_annotations:101 -   - not-used-in
+2026-03-10 09:32:49.064 | INFO     | __main__:prepare_data_from_annotations:101 -   - output-of
+2026-03-10 09:32:49.068 | INFO     | __main__:prepare_data_from_annotations:101 -   - produces
+2026-03-10 09:32:49.068 | INFO     | __main__:prepare_data_from_annotations:101 -   - proposed-by
+2026-03-10 09:32:49.068 | INFO     | __main__:prepare_data_from_annotations:101 -   - used-in
+2026-03-10 09:32:49.146 | INFO     | __main__:prepare_data_from_annotations:149 - 准备了 2923 个训练样本
+2026-03-10 09:32:49.148 | INFO     | __main__:prepare_data_from_annotations:155 - 各关系类型样本数:
+2026-03-10 09:32:49.148 | INFO     | __main__:prepare_data_from_annotations:158 -   is-a: 905
+2026-03-10 09:32:49.148 | INFO     | __main__:prepare_data_from_annotations:158 -   has-property: 579
+2026-03-10 09:32:49.148 | INFO     | __main__:prepare_data_from_annotations:158 -   used-in: 555
+2026-03-10 09:32:49.148 | INFO     | __main__:prepare_data_from_annotations:158 -   contains: 506
+2026-03-10 09:32:49.148 | INFO     | __main__:prepare_data_from_annotations:158 -   example-of: 219
+2026-03-10 09:32:49.148 | INFO     | __main__:prepare_data_from_annotations:158 -   defined-in: 130
+2026-03-10 09:32:49.150 | INFO     | __main__:prepare_data_from_annotations:158 -   proposed-by: 15
+2026-03-10 09:32:49.150 | INFO     | __main__:prepare_data_from_annotations:158 -   invented-by: 5
+2026-03-10 09:32:49.150 | INFO     | __main__:prepare_data_from_annotations:158 -   produces: 3
+2026-03-10 09:32:49.151 | INFO     | __main__:prepare_data_from_annotations:158 -   depends-on: 2
+2026-03-10 09:32:49.151 | INFO     | __main__:prepare_data_from_annotations:158 -   based-on: 1
+2026-03-10 09:32:49.152 | INFO     | __main__:prepare_data_from_annotations:158 -   not-used-in: 1
+2026-03-10 09:32:49.152 | INFO     | __main__:prepare_data_from_annotations:158 -   analogous-to: 1
+2026-03-10 09:32:49.152 | INFO     | __main__:prepare_data_from_annotations:158 -   output-of: 1
+2026-03-10 09:32:49.152 | INFO     | __main__:__init__:63 - 加载本地模型: D:/code/EndDesign/pythonProject2/models/chinese-bert-wwm-ext
+2026-03-10 09:32:49.413 | INFO     | __main__:__init__:76 - 模型已加载到设备: cpu
+2026-03-10 09:32:49.431 | INFO     | __main__:prepare_data_from_annotations:80 - 加载标注数据: D:/code/EndDesign/DeepseekLabel/annotations.json
+2026-03-10 09:32:49.432 | INFO     | __main__:prepare_data_from_annotations:81 - 文本目录: D:/code/EndDesign/pythonProject2/output/txt
+2026-03-10 09:32:49.465 | INFO     | __main__:prepare_data_from_annotations:87 - 加载了 55 个文件的标注
+2026-03-10 09:32:49.467 | INFO     | __main__:prepare_data_from_annotations:99 - 发现 14 种关系类型
+2026-03-10 09:32:49.467 | INFO     | __main__:prepare_data_from_annotations:101 -   - analogous-to
+2026-03-10 09:32:49.468 | INFO     | __main__:prepare_data_from_annotations:101 -   - based-on
+2026-03-10 09:32:49.468 | INFO     | __main__:prepare_data_from_annotations:101 -   - contains
+2026-03-10 09:32:49.468 | INFO     | __main__:prepare_data_from_annotations:101 -   - defined-in
+2026-03-10 09:32:49.468 | INFO     | __main__:prepare_data_from_annotations:101 -   - depends-on
+2026-03-10 09:32:49.469 | INFO     | __main__:prepare_data_from_annotations:101 -   - example-of
+2026-03-10 09:32:49.469 | INFO     | __main__:prepare_data_from_annotations:101 -   - has-property
+2026-03-10 09:32:49.469 | INFO     | __main__:prepare_data_from_annotations:101 -   - invented-by
+2026-03-10 09:32:49.469 | INFO     | __main__:prepare_data_from_annotations:101 -   - is-a
+2026-03-10 09:32:49.470 | INFO     | __main__:prepare_data_from_annotations:101 -   - not-used-in
+2026-03-10 09:32:49.470 | INFO     | __main__:prepare_data_from_annotations:101 -   - output-of
+2026-03-10 09:32:49.470 | INFO     | __main__:prepare_data_from_annotations:101 -   - produces
+2026-03-10 09:32:49.471 | INFO     | __main__:prepare_data_from_annotations:101 -   - proposed-by
+2026-03-10 09:32:49.471 | INFO     | __main__:prepare_data_from_annotations:101 -   - used-in
+2026-03-10 09:32:49.531 | INFO     | __main__:prepare_data_from_annotations:149 - 准备了 2923 个训练样本
+2026-03-10 09:32:49.535 | INFO     | __main__:prepare_data_from_annotations:155 - 各关系类型样本数:
+2026-03-10 09:32:49.535 | INFO     | __main__:prepare_data_from_annotations:158 -   is-a: 905
+2026-03-10 09:32:49.536 | INFO     | __main__:prepare_data_from_annotations:158 -   has-property: 579
+2026-03-10 09:32:49.536 | INFO     | __main__:prepare_data_from_annotations:158 -   used-in: 555
+2026-03-10 09:32:49.538 | INFO     | __main__:prepare_data_from_annotations:158 -   contains: 506
+2026-03-10 09:32:49.538 | INFO     | __main__:prepare_data_from_annotations:158 -   example-of: 219
+2026-03-10 09:32:49.538 | INFO     | __main__:prepare_data_from_annotations:158 -   defined-in: 130
+2026-03-10 09:32:49.538 | INFO     | __main__:prepare_data_from_annotations:158 -   proposed-by: 15
+2026-03-10 09:32:49.538 | INFO     | __main__:prepare_data_from_annotations:158 -   invented-by: 5
+2026-03-10 09:32:49.538 | INFO     | __main__:prepare_data_from_annotations:158 -   produces: 3
+2026-03-10 09:32:49.538 | INFO     | __main__:prepare_data_from_annotations:158 -   depends-on: 2
+2026-03-10 09:32:49.538 | INFO     | __main__:prepare_data_from_annotations:158 -   based-on: 1
+2026-03-10 09:32:49.538 | INFO     | __main__:prepare_data_from_annotations:158 -   not-used-in: 1
+2026-03-10 09:32:49.538 | INFO     | __main__:prepare_data_from_annotations:158 -   analogous-to: 1
+2026-03-10 09:32:49.538 | INFO     | __main__:prepare_data_from_annotations:158 -   output-of: 1
+2026-03-10 09:32:49.547 | WARNING  | __main__:main:371 - 某些类别样本数少于2，不进行分层划分
+2026-03-10 09:32:49.547 | INFO     | __main__:train:164 - 开始训练...
+2026-03-10 09:32:49.547 | INFO     | __main__:train:186 - 
+Epoch 1/5
+2026-03-10 10:20:39.608 | INFO     | __main__:train:231 - 训练 - Loss: 1.9673, P: 0.2152, R: 0.2699, F1: 0.2091
+2026-03-10 10:23:01.158 | INFO     | __main__:train:235 - 验证 - P: 0.0936, R: 0.3060, F1: 0.1434
+2026-03-10 10:23:01.759 | INFO     | __main__:save_model:291 - 模型已保存到: D:/code/EndDesign/models/kg_relation_model
+2026-03-10 10:23:01.760 | INFO     | __main__:train:241 - [BEST] 保存最佳模型 (F1: 0.1434)
+2026-03-10 10:23:01.760 | INFO     | __main__:train:186 - 
+Epoch 2/5
+2026-03-10 10:33:57.340 | INFO     | __main__:train:231 - 训练 - Loss: 1.9549, P: 0.2095, R: 0.2678, F1: 0.1952
+2026-03-10 10:36:18.185 | INFO     | __main__:train:235 - 验证 - P: 0.0938, R: 0.3060, F1: 0.1436
+2026-03-10 10:36:18.927 | INFO     | __main__:save_model:291 - 模型已保存到: D:/code/EndDesign/models/kg_relation_model
+2026-03-10 10:36:18.927 | INFO     | __main__:train:241 - [BEST] 保存最佳模型 (F1: 0.1436)
+2026-03-10 10:36:18.927 | INFO     | __main__:train:186 - 
+Epoch 2/5
+2026-03-10 11:19:22.538 | INFO     | __main__:train:231 - 训练 - Loss: 1.5431, P: 0.3575, R: 0.4260, F1: 0.3815
+2026-03-10 11:21:42.287 | INFO     | __main__:train:235 - 验证 - P: 0.4543, R: 0.4718, F1: 0.4220
+2026-03-10 11:21:44.223 | INFO     | __main__:save_model:291 - 模型已保存到: D:/code/EndDesign/models/kg_relation_model
+2026-03-10 11:21:44.223 | INFO     | __main__:train:241 - [BEST] 保存最佳模型 (F1: 0.4220)
+2026-03-10 11:21:44.223 | INFO     | __main__:train:186 - 
+Epoch 3/5
+2026-03-10 11:34:37.216 | INFO     | __main__:train:231 - 训练 - Loss: 1.4506, P: 0.4044, R: 0.4564, F1: 0.4205
+2026-03-10 11:36:58.795 | INFO     | __main__:train:235 - 验证 - P: 0.4362, R: 0.5094, F1: 0.4384
+2026-03-10 11:37:00.568 | INFO     | __main__:save_model:291 - 模型已保存到: D:/code/EndDesign/models/kg_relation_model
+2026-03-10 11:37:00.569 | INFO     | __main__:train:241 - [BEST] 保存最佳模型 (F1: 0.4384)
+2026-03-10 11:37:00.569 | INFO     | __main__:train:186 - 
+Epoch 3/5
+2026-03-10 12:20:59.473 | INFO     | __main__:train:231 - 训练 - Loss: 1.1910, P: 0.5411, R: 0.5962, F1: 0.5643
+2026-03-10 12:23:26.647 | INFO     | __main__:train:235 - 验证 - P: 0.5905, R: 0.6034, F1: 0.5745
+2026-03-10 12:23:27.380 | INFO     | __main__:save_model:291 - 模型已保存到: D:/code/EndDesign/models/kg_relation_model
+2026-03-10 12:23:27.381 | INFO     | __main__:train:241 - [BEST] 保存最佳模型 (F1: 0.5745)
+2026-03-10 12:23:27.381 | INFO     | __main__:train:186 - 
+Epoch 4/5
+2026-03-10 12:38:09.774 | INFO     | __main__:train:231 - 训练 - Loss: 1.0931, P: 0.6585, R: 0.6356, F1: 0.6135
+2026-03-10 12:40:32.320 | INFO     | __main__:train:235 - 验证 - P: 0.6013, R: 0.6085, F1: 0.5781
+2026-03-10 12:40:32.980 | INFO     | __main__:save_model:291 - 模型已保存到: D:/code/EndDesign/models/kg_relation_model
+2026-03-10 12:40:32.981 | INFO     | __main__:train:241 - [BEST] 保存最佳模型 (F1: 0.5781)
+2026-03-10 12:40:32.982 | INFO     | __main__:train:186 - 
+Epoch 4/5
+2026-03-10 13:27:19.446 | INFO     | __main__:train:231 - 训练 - Loss: 0.9505, P: 0.7266, R: 0.6843, F1: 0.6534
+2026-03-10 13:29:41.321 | INFO     | __main__:train:235 - 验证 - P: 0.6769, R: 0.6393, F1: 0.6103
+2026-03-10 13:29:42.065 | INFO     | __main__:save_model:291 - 模型已保存到: D:/code/EndDesign/models/kg_relation_model
+2026-03-10 13:29:42.065 | INFO     | __main__:train:241 - [BEST] 保存最佳模型 (F1: 0.6103)
+2026-03-10 13:29:42.065 | INFO     | __main__:train:186 - 
+Epoch 5/5
+2026-03-10 13:46:33.365 | INFO     | __main__:train:231 - 训练 - Loss: 0.8592, P: 0.7088, R: 0.7169, F1: 0.6999
+2026-03-10 13:48:58.550 | INFO     | __main__:train:235 - 验证 - P: 0.6492, R: 0.6650, F1: 0.6444
+2026-03-10 13:48:59.121 | INFO     | __main__:save_model:291 - 模型已保存到: D:/code/EndDesign/models/kg_relation_model
+2026-03-10 13:48:59.121 | INFO     | __main__:train:241 - [BEST] 保存最佳模型 (F1: 0.6444)
+2026-03-10 13:48:59.122 | INFO     | __main__:train:186 - 
+Epoch 5/5
+2026-03-10 14:32:18.214 | INFO     | __main__:train:231 - 训练 - Loss: 0.7978, P: 0.7620, R: 0.7541, F1: 0.7279
+2026-03-10 14:34:42.399 | INFO     | __main__:train:235 - 验证 - P: 0.6553, R: 0.6513, F1: 0.6220
+2026-03-10 14:34:42.953 | INFO     | __main__:save_model:291 - 模型已保存到: D:/code/EndDesign/models/kg_relation_model
+2026-03-10 14:34:42.953 | INFO     | __main__:train:241 - [BEST] 保存最佳模型 (F1: 0.6220)
+2026-03-10 14:34:42.954 | INFO     | __main__:train:243 - 训练完成！最佳F1: 0.6220
+2026-03-10 14:43:12.083 | INFO     | __main__:train:231 - 训练 - Loss: 0.7080, P: 0.7640, R: 0.7759, F1: 0.7612
+2026-03-10 14:44:50.390 | INFO     | __main__:train:235 - 验证 - P: 0.6608, R: 0.6735, F1: 0.6528
+2026-03-10 14:44:50.689 | INFO     | __main__:save_model:291 - 模型已保存到: D:/code/EndDesign/models/kg_relation_model
+2026-03-10 14:44:50.690 | INFO     | __main__:train:241 - [BEST] 保存最佳模型 (F1: 0.6528)
+2026-03-10 14:44:50.690 | INFO     | __main__:train:243 - 训练完成！最佳F1: 0.6528
+2026-04-09 21:59:31.086 | INFO     | __main__:__init__:63 - 加载本地模型: D:/code/EndDesign/pythonProject2/models/chinese-bert-wwm-ext
+2026-04-09 21:59:31.358 | INFO     | __main__:__init__:76 - 模型已加载到设备: cpu
+2026-04-09 21:59:31.359 | INFO     | __main__:prepare_data_from_annotations:80 - 加载标注数据: D:/code/EndDesign/DeepseekLabel/annotations.json
+2026-04-09 21:59:31.359 | INFO     | __main__:prepare_data_from_annotations:81 - 文本目录: D:/code/EndDesign/pythonProject2/output/txt
+2026-04-09 21:59:31.379 | INFO     | __main__:prepare_data_from_annotations:87 - 加载了 55 个文件的标注
+2026-04-09 21:59:31.379 | INFO     | __main__:prepare_data_from_annotations:99 - 发现 14 种关系类型
+2026-04-09 21:59:31.380 | INFO     | __main__:prepare_data_from_annotations:101 -   - analogous-to
+2026-04-09 21:59:31.380 | INFO     | __main__:prepare_data_from_annotations:101 -   - based-on
+2026-04-09 21:59:31.380 | INFO     | __main__:prepare_data_from_annotations:101 -   - contains
+2026-04-09 21:59:31.380 | INFO     | __main__:prepare_data_from_annotations:101 -   - defined-in
+2026-04-09 21:59:31.381 | INFO     | __main__:prepare_data_from_annotations:101 -   - depends-on
+2026-04-09 21:59:31.381 | INFO     | __main__:prepare_data_from_annotations:101 -   - example-of
+2026-04-09 21:59:31.381 | INFO     | __main__:prepare_data_from_annotations:101 -   - has-property
+2026-04-09 21:59:31.381 | INFO     | __main__:prepare_data_from_annotations:101 -   - invented-by
+2026-04-09 21:59:31.382 | INFO     | __main__:prepare_data_from_annotations:101 -   - is-a
+2026-04-09 21:59:31.382 | INFO     | __main__:prepare_data_from_annotations:101 -   - not-used-in
+2026-04-09 21:59:31.382 | INFO     | __main__:prepare_data_from_annotations:101 -   - output-of
+2026-04-09 21:59:31.382 | INFO     | __main__:prepare_data_from_annotations:101 -   - produces
+2026-04-09 21:59:31.382 | INFO     | __main__:prepare_data_from_annotations:101 -   - proposed-by
+2026-04-09 21:59:31.383 | INFO     | __main__:prepare_data_from_annotations:101 -   - used-in
+2026-04-09 21:59:31.422 | INFO     | __main__:prepare_data_from_annotations:149 - 准备了 2923 个训练样本
+2026-04-09 21:59:31.423 | INFO     | __main__:prepare_data_from_annotations:155 - 各关系类型样本数:
+2026-04-09 21:59:31.423 | INFO     | __main__:prepare_data_from_annotations:158 -   is-a: 905
+2026-04-09 21:59:31.424 | INFO     | __main__:prepare_data_from_annotations:158 -   has-property: 579
+2026-04-09 21:59:31.424 | INFO     | __main__:prepare_data_from_annotations:158 -   used-in: 555
+2026-04-09 21:59:31.425 | INFO     | __main__:prepare_data_from_annotations:158 -   contains: 506
+2026-04-09 21:59:31.425 | INFO     | __main__:prepare_data_from_annotations:158 -   example-of: 219
+2026-04-09 21:59:31.425 | INFO     | __main__:prepare_data_from_annotations:158 -   defined-in: 130
+2026-04-09 21:59:31.425 | INFO     | __main__:prepare_data_from_annotations:158 -   proposed-by: 15
+2026-04-09 21:59:31.425 | INFO     | __main__:prepare_data_from_annotations:158 -   invented-by: 5
+2026-04-09 21:59:31.426 | INFO     | __main__:prepare_data_from_annotations:158 -   produces: 3
+2026-04-09 21:59:31.426 | INFO     | __main__:prepare_data_from_annotations:158 -   depends-on: 2
+2026-04-09 21:59:31.426 | INFO     | __main__:prepare_data_from_annotations:158 -   based-on: 1
+2026-04-09 21:59:31.426 | INFO     | __main__:prepare_data_from_annotations:158 -   not-used-in: 1
+2026-04-09 21:59:31.427 | INFO     | __main__:prepare_data_from_annotations:158 -   analogous-to: 1
+2026-04-09 21:59:31.427 | INFO     | __main__:prepare_data_from_annotations:158 -   output-of: 1
+2026-04-09 21:59:31.429 | INFO     | __main__:__init__:63 - 加载本地模型: D:/code/EndDesign/pythonProject2/models/chinese-bert-wwm-ext
+2026-04-09 21:59:31.568 | INFO     | __main__:__init__:76 - 模型已加载到设备: cpu
+2026-04-09 21:59:31.571 | INFO     | __main__:prepare_data_from_annotations:80 - 加载标注数据: D:/code/EndDesign/DeepseekLabel/annotations.json
+2026-04-09 21:59:31.572 | INFO     | __main__:prepare_data_from_annotations:81 - 文本目录: D:/code/EndDesign/pythonProject2/output/txt
+2026-04-09 21:59:31.588 | INFO     | __main__:prepare_data_from_annotations:87 - 加载了 55 个文件的标注
+2026-04-09 21:59:31.589 | INFO     | __main__:prepare_data_from_annotations:99 - 发现 14 种关系类型
+2026-04-09 21:59:31.589 | INFO     | __main__:prepare_data_from_annotations:101 -   - analogous-to
+2026-04-09 21:59:31.590 | INFO     | __main__:prepare_data_from_annotations:101 -   - based-on
+2026-04-09 21:59:31.590 | INFO     | __main__:prepare_data_from_annotations:101 -   - contains
+2026-04-09 21:59:31.590 | INFO     | __main__:prepare_data_from_annotations:101 -   - defined-in
+2026-04-09 21:59:31.590 | INFO     | __main__:prepare_data_from_annotations:101 -   - depends-on
+2026-04-09 21:59:31.591 | INFO     | __main__:prepare_data_from_annotations:101 -   - example-of
+2026-04-09 21:59:31.591 | INFO     | __main__:prepare_data_from_annotations:101 -   - has-property
+2026-04-09 21:59:31.591 | INFO     | __main__:prepare_data_from_annotations:101 -   - invented-by
+2026-04-09 21:59:31.592 | INFO     | __main__:prepare_data_from_annotations:101 -   - is-a
+2026-04-09 21:59:31.592 | INFO     | __main__:prepare_data_from_annotations:101 -   - not-used-in
+2026-04-09 21:59:31.592 | INFO     | __main__:prepare_data_from_annotations:101 -   - output-of
+2026-04-09 21:59:31.592 | INFO     | __main__:prepare_data_from_annotations:101 -   - produces
+2026-04-09 21:59:31.593 | INFO     | __main__:prepare_data_from_annotations:101 -   - proposed-by
+2026-04-09 21:59:31.593 | INFO     | __main__:prepare_data_from_annotations:101 -   - used-in
+2026-04-09 21:59:31.622 | INFO     | __main__:prepare_data_from_annotations:149 - 准备了 2923 个训练样本
+2026-04-09 21:59:31.623 | INFO     | __main__:prepare_data_from_annotations:155 - 各关系类型样本数:
+2026-04-09 21:59:31.623 | INFO     | __main__:prepare_data_from_annotations:158 -   is-a: 905
+2026-04-09 21:59:31.623 | INFO     | __main__:prepare_data_from_annotations:158 -   has-property: 579
+2026-04-09 21:59:31.624 | INFO     | __main__:prepare_data_from_annotations:158 -   used-in: 555
+2026-04-09 21:59:31.624 | INFO     | __main__:prepare_data_from_annotations:158 -   contains: 506
+2026-04-09 21:59:31.625 | INFO     | __main__:prepare_data_from_annotations:158 -   example-of: 219
+2026-04-09 21:59:31.625 | INFO     | __main__:prepare_data_from_annotations:158 -   defined-in: 130
+2026-04-09 21:59:31.625 | INFO     | __main__:prepare_data_from_annotations:158 -   proposed-by: 15
+2026-04-09 21:59:31.625 | INFO     | __main__:prepare_data_from_annotations:158 -   invented-by: 5
+2026-04-09 21:59:31.626 | INFO     | __main__:prepare_data_from_annotations:158 -   produces: 3
+2026-04-09 21:59:31.626 | INFO     | __main__:prepare_data_from_annotations:158 -   depends-on: 2
+2026-04-09 21:59:31.626 | INFO     | __main__:prepare_data_from_annotations:158 -   based-on: 1
+2026-04-09 21:59:31.626 | INFO     | __main__:prepare_data_from_annotations:158 -   not-used-in: 1
+2026-04-09 21:59:31.626 | INFO     | __main__:prepare_data_from_annotations:158 -   analogous-to: 1
+2026-04-09 21:59:31.626 | INFO     | __main__:prepare_data_from_annotations:158 -   output-of: 1
+2026-04-09 21:59:31.629 | WARNING  | __main__:main:371 - 某些类别样本数少于2，不进行分层划分
+2026-04-09 21:59:31.632 | INFO     | __main__:train:164 - 开始训练...
+2026-04-09 21:59:31.633 | INFO     | __main__:train:186 - 
+Epoch 1/5

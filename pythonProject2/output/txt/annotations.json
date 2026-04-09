@@ -1,0 +1,2715 @@
+{
+  "version": "4.0",
+  "description": "训练集标注数据 - output/txt目录前10页详细标注",
+  "files": {
+    "page_001_005.txt": {
+      "page_range": "1-5",
+      "description": "封面、前言、目录"
+    },
+    "page_006_010.txt": {
+      "page_range": "6-10",
+      "description": "第1章绪论：数据结构研究内容、基本概念"
+    },
+    "page_011_015.txt": {
+      "page_range": "11-15",
+      "description": "第1章绪论：数据结构历史、基本概念详解、数据类型、抽象数据类型"
+    }
+  },
+  "entities": [
+    {
+      "id": "E001",
+      "name": "数据结构",
+      "type": "学科",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E002",
+      "name": "非数值计算问题",
+      "type": "问题类型",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E003",
+      "name": "数值计算问题",
+      "type": "问题类型",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E004",
+      "name": "学生学籍管理系统",
+      "type": "应用案例",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E005",
+      "name": "线性表",
+      "type": "数据结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E006",
+      "name": "人机对弈",
+      "type": "应用案例",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E007",
+      "name": "井字棋",
+      "type": "应用案例",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E008",
+      "name": "树",
+      "type": "数据结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E009",
+      "name": "最短路径",
+      "type": "算法问题",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E010",
+      "name": "图",
+      "type": "数据结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E011",
+      "name": "带权图",
+      "type": "数据结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E012",
+      "name": "数据",
+      "type": "基本概念",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E013",
+      "name": "数据元素",
+      "type": "基本概念",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E014",
+      "name": "数据项",
+      "type": "基本概念",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E015",
+      "name": "数据对象",
+      "type": "基本概念",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E016",
+      "name": "记录",
+      "type": "基本概念",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E017",
+      "name": "逻辑结构",
+      "type": "结构类型",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E018",
+      "name": "存储结构",
+      "type": "结构类型",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E019",
+      "name": "物理结构",
+      "type": "结构类型",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E020",
+      "name": "集合结构",
+      "type": "逻辑结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E021",
+      "name": "线性结构",
+      "type": "逻辑结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E022",
+      "name": "树结构",
+      "type": "逻辑结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E023",
+      "name": "图结构",
+      "type": "逻辑结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E024",
+      "name": "网状结构",
+      "type": "逻辑结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E025",
+      "name": "非线性结构",
+      "type": "逻辑结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E026",
+      "name": "顺序存储结构",
+      "type": "存储结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E027",
+      "name": "链式存储结构",
+      "type": "存储结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E028",
+      "name": "数组",
+      "type": "数据结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E029",
+      "name": "指针",
+      "type": "编程概念",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E030",
+      "name": "栈",
+      "type": "数据结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E031",
+      "name": "队列",
+      "type": "数据结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E032",
+      "name": "字符串",
+      "type": "数据结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E033",
+      "name": "广义表",
+      "type": "数据结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E034",
+      "name": "二叉树",
+      "type": "数据结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E035",
+      "name": "有向图",
+      "type": "数据结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E036",
+      "name": "无向图",
+      "type": "数据结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E037",
+      "name": "数据类型",
+      "type": "基本概念",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E038",
+      "name": "抽象数据类型",
+      "type": "基本概念",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E039",
+      "name": "ADT",
+      "type": "基本概念",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E040",
+      "name": "整型",
+      "type": "数据类型",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E041",
+      "name": "实型",
+      "type": "数据类型",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E042",
+      "name": "字符型",
+      "type": "数据类型",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E043",
+      "name": "C语言",
+      "type": "编程语言",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E044",
+      "name": "C++",
+      "type": "编程语言",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E045",
+      "name": "类C语言",
+      "type": "描述语言",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E046",
+      "name": "伪码",
+      "type": "描述语言",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E047",
+      "name": "复数",
+      "type": "抽象数据类型",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E048",
+      "name": "实部",
+      "type": "数据项",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E049",
+      "name": "虚部",
+      "type": "数据项",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E050",
+      "name": "预定义常量",
+      "type": "语法元素",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E051",
+      "name": "Status",
+      "type": "数据类型",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E052",
+      "name": "ElemType",
+      "type": "数据类型",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E053",
+      "name": "typedef",
+      "type": "语法关键字",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E054",
+      "name": "引用参数",
+      "type": "语法概念",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E055",
+      "name": "值参数",
+      "type": "语法概念",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E056",
+      "name": "new",
+      "type": "操作符",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E057",
+      "name": "delete",
+      "type": "操作符",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E058",
+      "name": "if语句",
+      "type": "控制结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E059",
+      "name": "switch语句",
+      "type": "控制结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E060",
+      "name": "for循环",
+      "type": "控制结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E061",
+      "name": "while循环",
+      "type": "控制结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E062",
+      "name": "do-while循环",
+      "type": "控制结构",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E063",
+      "name": "D.E.Knuth",
+      "type": "人物",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E064",
+      "name": "Wirth",
+      "type": "人物",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E065",
+      "name": "计算机程序设计艺术",
+      "type": "著作",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E066",
+      "name": "算法+数据结构=程序",
+      "type": "著作",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E067",
+      "name": "操作系统",
+      "type": "学科",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E068",
+      "name": "编译原理",
+      "type": "学科",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E069",
+      "name": "信息检索",
+      "type": "学科",
+      "file": "page_006_010.txt"
+    },
+    {
+      "id": "E070",
+      "name": "网络工程图",
+      "type": "应用案例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E071",
+      "name": "网络通信图",
+      "type": "应用案例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E072",
+      "name": "查找",
+      "type": "基本操作",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E073",
+      "name": "插入",
+      "type": "基本操作",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E074",
+      "name": "删除",
+      "type": "基本操作",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E075",
+      "name": "数学方程",
+      "type": "数学模型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E076",
+      "name": "数学模型",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E077",
+      "name": "1968年",
+      "type": "时间",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E078",
+      "name": "基本算法",
+      "type": "著作",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E079",
+      "name": "结构化程序设计",
+      "type": "方法学",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E080",
+      "name": "程序设计方法学",
+      "type": "学科",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E081",
+      "name": "算法",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E082",
+      "name": "程序",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E083",
+      "name": "计算机硬件",
+      "type": "学科领域",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E084",
+      "name": "计算机软件",
+      "type": "学科领域",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E085",
+      "name": "编码理论",
+      "type": "研究领域",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E086",
+      "name": "存储装置",
+      "type": "硬件概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E087",
+      "name": "存取方法",
+      "type": "技术方法",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E088",
+      "name": "编译程序",
+      "type": "系统软件",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E089",
+      "name": "存储器",
+      "type": "硬件概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E090",
+      "name": "数学",
+      "type": "学科",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E091",
+      "name": "元素",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E092",
+      "name": "整数",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E093",
+      "name": "实数",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E094",
+      "name": "图形",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E095",
+      "name": "图像",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E096",
+      "name": "声音",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E097",
+      "name": "动画",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E098",
+      "name": "学生记录",
+      "type": "数据元素示例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E099",
+      "name": "棋盘格局",
+      "type": "数据元素示例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E100",
+      "name": "顶点",
+      "type": "数据元素示例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E101",
+      "name": "学号",
+      "type": "数据项",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E102",
+      "name": "姓名",
+      "type": "数据项",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E103",
+      "name": "性别",
+      "type": "数据项",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E104",
+      "name": "整数集",
+      "type": "数据对象示例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E105",
+      "name": "字母字符集",
+      "type": "数据对象示例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E106",
+      "name": "学生基本信息表",
+      "type": "数据对象示例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E107",
+      "name": "关系",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E108",
+      "name": "逻辑关系",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E109",
+      "name": "一对一关系",
+      "type": "关系类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E110",
+      "name": "一对多关系",
+      "type": "关系类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E111",
+      "name": "多对多关系",
+      "type": "关系类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E112",
+      "name": "结点",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E113",
+      "name": "后继指针",
+      "type": "存储概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E114",
+      "name": "后继结点",
+      "type": "存储概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E115",
+      "name": "首地址",
+      "type": "存储概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E116",
+      "name": "结构体",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E117",
+      "name": "取值范围",
+      "type": "类型属性",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E118",
+      "name": "存储方式",
+      "type": "类型属性",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E119",
+      "name": "运算",
+      "type": "类型属性",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E120",
+      "name": "加法",
+      "type": "算术运算",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E121",
+      "name": "减法",
+      "type": "算术运算",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E122",
+      "name": "乘法",
+      "type": "算术运算",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E123",
+      "name": "除法",
+      "type": "算术运算",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E124",
+      "name": "取模",
+      "type": "算术运算",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E125",
+      "name": "二进制",
+      "type": "编码方式",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E126",
+      "name": "十进制",
+      "type": "编码方式",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E127",
+      "name": "汇编语言",
+      "type": "编程语言",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E128",
+      "name": "高级语言",
+      "type": "编程语言",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E129",
+      "name": "基本操作",
+      "type": "ADT组成部分",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E130",
+      "name": "数据关系",
+      "type": "ADT组成部分",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E131",
+      "name": "赋值参数",
+      "type": "参数类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E132",
+      "name": "初始条件",
+      "type": "ADT操作属性",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E133",
+      "name": "操作结果",
+      "type": "ADT操作属性",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E134",
+      "name": "面向对象",
+      "type": "编程范式",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E135",
+      "name": "信息隐藏",
+      "type": "设计原则",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E136",
+      "name": "封装",
+      "type": "设计原则",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E137",
+      "name": "类",
+      "type": "编程概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E138",
+      "name": "对象",
+      "type": "编程概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E139",
+      "name": "类的实例",
+      "type": "编程概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E140",
+      "name": "概念层",
+      "type": "抽象层次",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E141",
+      "name": "实现层",
+      "type": "抽象层次",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E142",
+      "name": "应用层",
+      "type": "抽象层次",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E143",
+      "name": "籍贯",
+      "type": "数据项",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E144",
+      "name": "专业",
+      "type": "数据项",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E145",
+      "name": "边",
+      "type": "图概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E070",
+      "name": "网络工程图",
+      "type": "应用案例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E071",
+      "name": "网络通信图",
+      "type": "应用案例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E072",
+      "name": "查找",
+      "type": "基本操作",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E073",
+      "name": "插入",
+      "type": "基本操作",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E074",
+      "name": "删除",
+      "type": "基本操作",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E075",
+      "name": "数学方程",
+      "type": "数学模型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E076",
+      "name": "数学模型",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E077",
+      "name": "1968年",
+      "type": "时间",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E078",
+      "name": "基本算法",
+      "type": "著作",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E079",
+      "name": "结构化程序设计",
+      "type": "方法学",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E080",
+      "name": "程序设计方法学",
+      "type": "学科",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E081",
+      "name": "算法",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E082",
+      "name": "程序",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E083",
+      "name": "计算机硬件",
+      "type": "学科领域",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E084",
+      "name": "计算机软件",
+      "type": "学科领域",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E085",
+      "name": "编码理论",
+      "type": "研究领域",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E086",
+      "name": "存储装置",
+      "type": "硬件概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E087",
+      "name": "存取方法",
+      "type": "技术方法",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E088",
+      "name": "编译程序",
+      "type": "系统软件",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E089",
+      "name": "存储器",
+      "type": "硬件概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E090",
+      "name": "数学",
+      "type": "学科",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E091",
+      "name": "元素",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E092",
+      "name": "整数",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E093",
+      "name": "实数",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E094",
+      "name": "图形",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E095",
+      "name": "图像",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E096",
+      "name": "声音",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E097",
+      "name": "动画",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E098",
+      "name": "学生记录",
+      "type": "数据元素示例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E099",
+      "name": "棋盘格局",
+      "type": "数据元素示例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E100",
+      "name": "顶点",
+      "type": "数据元素示例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E101",
+      "name": "学号",
+      "type": "数据项",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E102",
+      "name": "姓名",
+      "type": "数据项",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E103",
+      "name": "性别",
+      "type": "数据项",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E104",
+      "name": "整数集",
+      "type": "数据对象示例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E105",
+      "name": "字母字符集",
+      "type": "数据对象示例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E106",
+      "name": "学生基本信息表",
+      "type": "数据对象示例",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E107",
+      "name": "关系",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E108",
+      "name": "逻辑关系",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E109",
+      "name": "一对一关系",
+      "type": "关系类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E110",
+      "name": "一对多关系",
+      "type": "关系类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E111",
+      "name": "多对多关系",
+      "type": "关系类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E112",
+      "name": "结点",
+      "type": "基本概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E113",
+      "name": "后继指针",
+      "type": "存储概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E114",
+      "name": "后继结点",
+      "type": "存储概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E115",
+      "name": "首地址",
+      "type": "存储概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E116",
+      "name": "结构体",
+      "type": "数据类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E117",
+      "name": "取值范围",
+      "type": "类型属性",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E118",
+      "name": "存储方式",
+      "type": "类型属性",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E119",
+      "name": "运算",
+      "type": "类型属性",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E120",
+      "name": "加法",
+      "type": "算术运算",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E121",
+      "name": "减法",
+      "type": "算术运算",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E122",
+      "name": "乘法",
+      "type": "算术运算",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E123",
+      "name": "除法",
+      "type": "算术运算",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E124",
+      "name": "取模",
+      "type": "算术运算",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E125",
+      "name": "二进制",
+      "type": "编码方式",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E126",
+      "name": "十进制",
+      "type": "编码方式",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E127",
+      "name": "汇编语言",
+      "type": "编程语言",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E128",
+      "name": "高级语言",
+      "type": "编程语言",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E129",
+      "name": "基本操作",
+      "type": "ADT组成部分",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E130",
+      "name": "数据关系",
+      "type": "ADT组成部分",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E131",
+      "name": "赋值参数",
+      "type": "参数类型",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E132",
+      "name": "初始条件",
+      "type": "ADT操作属性",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E133",
+      "name": "操作结果",
+      "type": "ADT操作属性",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E134",
+      "name": "面向对象",
+      "type": "编程范式",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E135",
+      "name": "信息隐藏",
+      "type": "设计原则",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E136",
+      "name": "封装",
+      "type": "设计原则",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E137",
+      "name": "类",
+      "type": "编程概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E138",
+      "name": "对象",
+      "type": "编程概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E139",
+      "name": "类的实例",
+      "type": "编程概念",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E140",
+      "name": "概念层",
+      "type": "抽象层次",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E141",
+      "name": "实现层",
+      "type": "抽象层次",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E142",
+      "name": "应用层",
+      "type": "抽象层次",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E143",
+      "name": "籍贯",
+      "type": "数据项",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E144",
+      "name": "专业",
+      "type": "数据项",
+      "file": "page_011_015.txt"
+    },
+    {
+      "id": "E145",
+      "name": "边",
+      "type": "图概念",
+      "file": "page_011_015.txt"
+    }
+  ],
+  "relations": [
+    {
+      "subject": "数据结构",
+      "predicate": "solves",
+      "object": "非数值计算问题"
+    },
+    {
+      "subject": "学生学籍管理系统",
+      "predicate": "abstracts-to",
+      "object": "线性表"
+    },
+    {
+      "subject": "人机对弈",
+      "predicate": "abstracts-to",
+      "object": "树"
+    },
+    {
+      "subject": "井字棋",
+      "predicate": "abstracts-to",
+      "object": "树"
+    },
+    {
+      "subject": "最短路径",
+      "predicate": "abstracts-to",
+      "object": "图"
+    },
+    {
+      "subject": "最短路径",
+      "predicate": "uses",
+      "object": "带权图"
+    },
+    {
+      "subject": "数据元素",
+      "predicate": "is-a",
+      "object": "数据"
+    },
+    {
+      "subject": "数据项",
+      "predicate": "is-a",
+      "object": "数据元素"
+    },
+    {
+      "subject": "数据对象",
+      "predicate": "contains",
+      "object": "数据元素"
+    },
+    {
+      "subject": "记录",
+      "predicate": "synonym",
+      "object": "数据元素"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "contains",
+      "object": "逻辑结构"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "contains",
+      "object": "存储结构"
+    },
+    {
+      "subject": "存储结构",
+      "predicate": "synonym",
+      "object": "物理结构"
+    },
+    {
+      "subject": "集合结构",
+      "predicate": "is-a",
+      "object": "逻辑结构"
+    },
+    {
+      "subject": "线性结构",
+      "predicate": "is-a",
+      "object": "逻辑结构"
+    },
+    {
+      "subject": "树结构",
+      "predicate": "is-a",
+      "object": "逻辑结构"
+    },
+    {
+      "subject": "图结构",
+      "predicate": "is-a",
+      "object": "逻辑结构"
+    },
+    {
+      "subject": "网状结构",
+      "predicate": "synonym",
+      "object": "图结构"
+    },
+    {
+      "subject": "树结构",
+      "predicate": "is-a",
+      "object": "非线性结构"
+    },
+    {
+      "subject": "图结构",
+      "predicate": "is-a",
+      "object": "非线性结构"
+    },
+    {
+      "subject": "集合结构",
+      "predicate": "is-a",
+      "object": "非线性结构"
+    },
+    {
+      "subject": "顺序存储结构",
+      "predicate": "is-a",
+      "object": "存储结构"
+    },
+    {
+      "subject": "链式存储结构",
+      "predicate": "is-a",
+      "object": "存储结构"
+    },
+    {
+      "subject": "顺序存储结构",
+      "predicate": "implemented-by",
+      "object": "数组"
+    },
+    {
+      "subject": "链式存储结构",
+      "predicate": "uses",
+      "object": "指针"
+    },
+    {
+      "subject": "线性表",
+      "predicate": "is-a",
+      "object": "线性结构"
+    },
+    {
+      "subject": "栈",
+      "predicate": "is-a",
+      "object": "线性表"
+    },
+    {
+      "subject": "队列",
+      "predicate": "is-a",
+      "object": "线性表"
+    },
+    {
+      "subject": "字符串",
+      "predicate": "is-a",
+      "object": "线性表"
+    },
+    {
+      "subject": "数组",
+      "predicate": "is-a",
+      "object": "线性表"
+    },
+    {
+      "subject": "广义表",
+      "predicate": "is-a",
+      "object": "线性表"
+    },
+    {
+      "subject": "栈",
+      "predicate": "has-property",
+      "object": "操作限制在一端"
+    },
+    {
+      "subject": "队列",
+      "predicate": "has-property",
+      "object": "操作限制在两端"
+    },
+    {
+      "subject": "二叉树",
+      "predicate": "is-a",
+      "object": "树"
+    },
+    {
+      "subject": "有向图",
+      "predicate": "is-a",
+      "object": "图"
+    },
+    {
+      "subject": "无向图",
+      "predicate": "is-a",
+      "object": "图"
+    },
+    {
+      "subject": "带权图",
+      "predicate": "is-a",
+      "object": "图"
+    },
+    {
+      "subject": "抽象数据类型",
+      "predicate": "synonym",
+      "object": "ADT"
+    },
+    {
+      "subject": "整型",
+      "predicate": "is-a",
+      "object": "数据类型"
+    },
+    {
+      "subject": "实型",
+      "predicate": "is-a",
+      "object": "数据类型"
+    },
+    {
+      "subject": "字符型",
+      "predicate": "is-a",
+      "object": "数据类型"
+    },
+    {
+      "subject": "抽象数据类型",
+      "predicate": "contains",
+      "object": "数据对象"
+    },
+    {
+      "subject": "抽象数据类型",
+      "predicate": "contains",
+      "object": "数据关系"
+    },
+    {
+      "subject": "抽象数据类型",
+      "predicate": "contains",
+      "object": "基本操作"
+    },
+    {
+      "subject": "复数",
+      "predicate": "is-a",
+      "object": "抽象数据类型"
+    },
+    {
+      "subject": "复数",
+      "predicate": "contains",
+      "object": "实部"
+    },
+    {
+      "subject": "复数",
+      "predicate": "contains",
+      "object": "虚部"
+    },
+    {
+      "subject": "类C语言",
+      "predicate": "based-on",
+      "object": "C语言"
+    },
+    {
+      "subject": "抽象数据类型",
+      "predicate": "implemented-by",
+      "object": "C++"
+    },
+    {
+      "subject": "C++",
+      "predicate": "supports",
+      "object": "引用参数"
+    },
+    {
+      "subject": "new",
+      "predicate": "uses",
+      "object": "动态内存分配"
+    },
+    {
+      "subject": "delete",
+      "predicate": "uses",
+      "object": "动态内存释放"
+    },
+    {
+      "subject": "if语句",
+      "predicate": "is-a",
+      "object": "选择语句"
+    },
+    {
+      "subject": "switch语句",
+      "predicate": "is-a",
+      "object": "选择语句"
+    },
+    {
+      "subject": "for循环",
+      "predicate": "is-a",
+      "object": "循环语句"
+    },
+    {
+      "subject": "while循环",
+      "predicate": "is-a",
+      "object": "循环语句"
+    },
+    {
+      "subject": "do-while循环",
+      "predicate": "is-a",
+      "object": "循环语句"
+    },
+    {
+      "subject": "D.E.Knuth",
+      "predicate": "proposed-in",
+      "object": "计算机程序设计艺术"
+    },
+    {
+      "subject": "Wirth",
+      "predicate": "proposed-in",
+      "object": "算法+数据结构=程序"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "proposed-in",
+      "object": "1968年"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "prerequisite-for",
+      "object": "操作系统"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "prerequisite-for",
+      "object": "编译原理"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "applied-in",
+      "object": "信息检索"
+    },
+    {
+      "subject": "线性表",
+      "predicate": "implemented-by",
+      "object": "顺序存储结构"
+    },
+    {
+      "subject": "线性表",
+      "predicate": "implemented-by",
+      "object": "链式存储结构"
+    },
+    {
+      "subject": "typedef",
+      "predicate": "uses",
+      "object": "定义数据类型"
+    },
+    {
+      "subject": "Status",
+      "predicate": "uses",
+      "object": "函数返回值"
+    },
+    {
+      "subject": "ElemType",
+      "predicate": "uses",
+      "object": "数据元素类型"
+    },
+    {
+      "subject": "网络工程图",
+      "predicate": "abstracts-to",
+      "object": "图"
+    },
+    {
+      "subject": "网络通信图",
+      "predicate": "abstracts-to",
+      "object": "图"
+    },
+    {
+      "subject": "查找",
+      "predicate": "applied-in",
+      "object": "数据结构"
+    },
+    {
+      "subject": "插入",
+      "predicate": "applied-in",
+      "object": "数据结构"
+    },
+    {
+      "subject": "删除",
+      "predicate": "applied-in",
+      "object": "数据结构"
+    },
+    {
+      "subject": "非数值计算问题",
+      "predicate": "uses",
+      "object": "数据结构"
+    },
+    {
+      "subject": "数值计算问题",
+      "predicate": "uses",
+      "object": "数学方程"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "is-a",
+      "object": "数学模型"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "proposed-in",
+      "object": "1968年"
+    },
+    {
+      "subject": "D.E.Knuth",
+      "predicate": "proposed-in",
+      "object": "基本算法"
+    },
+    {
+      "subject": "基本算法",
+      "predicate": "is-a",
+      "object": "计算机程序设计艺术"
+    },
+    {
+      "subject": "结构化程序设计",
+      "predicate": "is-a",
+      "object": "程序设计方法学"
+    },
+    {
+      "subject": "算法+数据结构=程序",
+      "predicate": "contains",
+      "object": "算法"
+    },
+    {
+      "subject": "算法+数据结构=程序",
+      "predicate": "contains",
+      "object": "数据结构"
+    },
+    {
+      "subject": "算法+数据结构=程序",
+      "predicate": "contains",
+      "object": "程序"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "applied-in",
+      "object": "计算机硬件"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "applied-in",
+      "object": "计算机软件"
+    },
+    {
+      "subject": "编码理论",
+      "predicate": "is-a",
+      "object": "计算机硬件"
+    },
+    {
+      "subject": "存储装置",
+      "predicate": "is-a",
+      "object": "计算机硬件"
+    },
+    {
+      "subject": "存取方法",
+      "predicate": "is-a",
+      "object": "计算机硬件"
+    },
+    {
+      "subject": "编译程序",
+      "predicate": "is-a",
+      "object": "计算机软件"
+    },
+    {
+      "subject": "操作系统",
+      "predicate": "is-a",
+      "object": "计算机软件"
+    },
+    {
+      "subject": "编译程序",
+      "predicate": "uses",
+      "object": "存储器"
+    },
+    {
+      "subject": "操作系统",
+      "predicate": "uses",
+      "object": "存储器"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "depends-on",
+      "object": "数学"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "depends-on",
+      "object": "计算机硬件"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "depends-on",
+      "object": "计算机软件"
+    },
+    {
+      "subject": "元素",
+      "predicate": "synonym",
+      "object": "数据元素"
+    },
+    {
+      "subject": "整数",
+      "predicate": "is-a",
+      "object": "数据"
+    },
+    {
+      "subject": "实数",
+      "predicate": "is-a",
+      "object": "数据"
+    },
+    {
+      "subject": "图形",
+      "predicate": "is-a",
+      "object": "数据"
+    },
+    {
+      "subject": "图像",
+      "predicate": "is-a",
+      "object": "数据"
+    },
+    {
+      "subject": "声音",
+      "predicate": "is-a",
+      "object": "数据"
+    },
+    {
+      "subject": "动画",
+      "predicate": "is-a",
+      "object": "数据"
+    },
+    {
+      "subject": "学生记录",
+      "predicate": "is-a",
+      "object": "数据元素"
+    },
+    {
+      "subject": "棋盘格局",
+      "predicate": "is-a",
+      "object": "数据元素"
+    },
+    {
+      "subject": "顶点",
+      "predicate": "is-a",
+      "object": "数据元素"
+    },
+    {
+      "subject": "学号",
+      "predicate": "is-a",
+      "object": "数据项"
+    },
+    {
+      "subject": "姓名",
+      "predicate": "is-a",
+      "object": "数据项"
+    },
+    {
+      "subject": "性别",
+      "predicate": "is-a",
+      "object": "数据项"
+    },
+    {
+      "subject": "籍贯",
+      "predicate": "is-a",
+      "object": "数据项"
+    },
+    {
+      "subject": "专业",
+      "predicate": "is-a",
+      "object": "数据项"
+    },
+    {
+      "subject": "学生记录",
+      "predicate": "contains",
+      "object": "学号"
+    },
+    {
+      "subject": "学生记录",
+      "predicate": "contains",
+      "object": "姓名"
+    },
+    {
+      "subject": "学生记录",
+      "predicate": "contains",
+      "object": "性别"
+    },
+    {
+      "subject": "学生记录",
+      "predicate": "contains",
+      "object": "籍贯"
+    },
+    {
+      "subject": "学生记录",
+      "predicate": "contains",
+      "object": "专业"
+    },
+    {
+      "subject": "整数集",
+      "predicate": "is-a",
+      "object": "数据对象"
+    },
+    {
+      "subject": "字母字符集",
+      "predicate": "is-a",
+      "object": "数据对象"
+    },
+    {
+      "subject": "学生基本信息表",
+      "predicate": "is-a",
+      "object": "数据对象"
+    },
+    {
+      "subject": "逻辑关系",
+      "predicate": "synonym",
+      "object": "关系"
+    },
+    {
+      "subject": "一对一关系",
+      "predicate": "is-a",
+      "object": "逻辑关系"
+    },
+    {
+      "subject": "一对多关系",
+      "predicate": "is-a",
+      "object": "逻辑关系"
+    },
+    {
+      "subject": "多对多关系",
+      "predicate": "is-a",
+      "object": "逻辑关系"
+    },
+    {
+      "subject": "线性结构",
+      "predicate": "has-property",
+      "object": "一对一关系"
+    },
+    {
+      "subject": "树结构",
+      "predicate": "has-property",
+      "object": "一对多关系"
+    },
+    {
+      "subject": "图结构",
+      "predicate": "has-property",
+      "object": "多对多关系"
+    },
+    {
+      "subject": "链式存储结构",
+      "predicate": "uses",
+      "object": "结点"
+    },
+    {
+      "subject": "结点",
+      "predicate": "contains",
+      "object": "后继指针"
+    },
+    {
+      "subject": "后继指针",
+      "predicate": "uses",
+      "object": "首地址"
+    },
+    {
+      "subject": "后继指针",
+      "predicate": "uses",
+      "object": "后继结点"
+    },
+    {
+      "subject": "结构体",
+      "predicate": "is-a",
+      "object": "数据类型"
+    },
+    {
+      "subject": "数据类型",
+      "predicate": "has-property",
+      "object": "取值范围"
+    },
+    {
+      "subject": "数据类型",
+      "predicate": "has-property",
+      "object": "存储方式"
+    },
+    {
+      "subject": "数据类型",
+      "predicate": "has-property",
+      "object": "运算"
+    },
+    {
+      "subject": "加法",
+      "predicate": "is-a",
+      "object": "运算"
+    },
+    {
+      "subject": "减法",
+      "predicate": "is-a",
+      "object": "运算"
+    },
+    {
+      "subject": "乘法",
+      "predicate": "is-a",
+      "object": "运算"
+    },
+    {
+      "subject": "除法",
+      "predicate": "is-a",
+      "object": "运算"
+    },
+    {
+      "subject": "取模",
+      "predicate": "is-a",
+      "object": "运算"
+    },
+    {
+      "subject": "整型",
+      "predicate": "supports",
+      "object": "加法"
+    },
+    {
+      "subject": "整型",
+      "predicate": "supports",
+      "object": "取模"
+    },
+    {
+      "subject": "实型",
+      "predicate": "supports",
+      "object": "加法"
+    },
+    {
+      "subject": "十进制",
+      "predicate": "abstracts-to",
+      "object": "二进制"
+    },
+    {
+      "subject": "汇编语言",
+      "predicate": "uses",
+      "object": "十进制"
+    },
+    {
+      "subject": "高级语言",
+      "predicate": "uses",
+      "object": "数据类型"
+    },
+    {
+      "subject": "C语言",
+      "predicate": "is-a",
+      "object": "高级语言"
+    },
+    {
+      "subject": "C++",
+      "predicate": "is-a",
+      "object": "高级语言"
+    },
+    {
+      "subject": "抽象数据类型",
+      "predicate": "contains",
+      "object": "基本操作"
+    },
+    {
+      "subject": "抽象数据类型",
+      "predicate": "contains",
+      "object": "数据关系"
+    },
+    {
+      "subject": "引用参数",
+      "predicate": "is-a",
+      "object": "参数类型"
+    },
+    {
+      "subject": "赋值参数",
+      "predicate": "is-a",
+      "object": "参数类型"
+    },
+    {
+      "subject": "基本操作",
+      "predicate": "has-property",
+      "object": "初始条件"
+    },
+    {
+      "subject": "基本操作",
+      "predicate": "has-property",
+      "object": "操作结果"
+    },
+    {
+      "subject": "抽象数据类型",
+      "predicate": "supports",
+      "object": "面向对象"
+    },
+    {
+      "subject": "面向对象",
+      "predicate": "supports",
+      "object": "信息隐藏"
+    },
+    {
+      "subject": "面向对象",
+      "predicate": "supports",
+      "object": "封装"
+    },
+    {
+      "subject": "C++",
+      "predicate": "supports",
+      "object": "类"
+    },
+    {
+      "subject": "类",
+      "predicate": "implemented-by",
+      "object": "抽象数据类型"
+    },
+    {
+      "subject": "对象",
+      "predicate": "is-a",
+      "object": "类的实例"
+    },
+    {
+      "subject": "类的实例",
+      "predicate": "synonym",
+      "object": "对象"
+    },
+    {
+      "subject": "抽象数据类型",
+      "predicate": "is-a",
+      "object": "概念层"
+    },
+    {
+      "subject": "类",
+      "predicate": "is-a",
+      "object": "实现层"
+    },
+    {
+      "subject": "对象",
+      "predicate": "is-a",
+      "object": "应用层"
+    },
+    {
+      "subject": "有向图",
+      "predicate": "contains",
+      "object": "边"
+    },
+    {
+      "subject": "无向图",
+      "predicate": "contains",
+      "object": "边"
+    },
+    {
+      "subject": "网络工程图",
+      "predicate": "abstracts-to",
+      "object": "图"
+    },
+    {
+      "subject": "网络通信图",
+      "predicate": "abstracts-to",
+      "object": "图"
+    },
+    {
+      "subject": "查找",
+      "predicate": "applied-in",
+      "object": "数据结构"
+    },
+    {
+      "subject": "插入",
+      "predicate": "applied-in",
+      "object": "数据结构"
+    },
+    {
+      "subject": "删除",
+      "predicate": "applied-in",
+      "object": "数据结构"
+    },
+    {
+      "subject": "非数值计算问题",
+      "predicate": "uses",
+      "object": "数据结构"
+    },
+    {
+      "subject": "数值计算问题",
+      "predicate": "uses",
+      "object": "数学方程"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "is-a",
+      "object": "数学模型"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "proposed-in",
+      "object": "1968年"
+    },
+    {
+      "subject": "D.E.Knuth",
+      "predicate": "proposed-in",
+      "object": "基本算法"
+    },
+    {
+      "subject": "基本算法",
+      "predicate": "is-a",
+      "object": "计算机程序设计艺术"
+    },
+    {
+      "subject": "结构化程序设计",
+      "predicate": "is-a",
+      "object": "程序设计方法学"
+    },
+    {
+      "subject": "算法+数据结构=程序",
+      "predicate": "contains",
+      "object": "算法"
+    },
+    {
+      "subject": "算法+数据结构=程序",
+      "predicate": "contains",
+      "object": "数据结构"
+    },
+    {
+      "subject": "算法+数据结构=程序",
+      "predicate": "contains",
+      "object": "程序"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "applied-in",
+      "object": "计算机硬件"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "applied-in",
+      "object": "计算机软件"
+    },
+    {
+      "subject": "编码理论",
+      "predicate": "is-a",
+      "object": "计算机硬件"
+    },
+    {
+      "subject": "存储装置",
+      "predicate": "is-a",
+      "object": "计算机硬件"
+    },
+    {
+      "subject": "存取方法",
+      "predicate": "is-a",
+      "object": "计算机硬件"
+    },
+    {
+      "subject": "编译程序",
+      "predicate": "is-a",
+      "object": "计算机软件"
+    },
+    {
+      "subject": "操作系统",
+      "predicate": "is-a",
+      "object": "计算机软件"
+    },
+    {
+      "subject": "编译程序",
+      "predicate": "uses",
+      "object": "存储器"
+    },
+    {
+      "subject": "操作系统",
+      "predicate": "uses",
+      "object": "存储器"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "depends-on",
+      "object": "数学"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "depends-on",
+      "object": "计算机硬件"
+    },
+    {
+      "subject": "数据结构",
+      "predicate": "depends-on",
+      "object": "计算机软件"
+    },
+    {
+      "subject": "元素",
+      "predicate": "synonym",
+      "object": "数据元素"
+    },
+    {
+      "subject": "整数",
+      "predicate": "is-a",
+      "object": "数据"
+    },
+    {
+      "subject": "实数",
+      "predicate": "is-a",
+      "object": "数据"
+    },
+    {
+      "subject": "图形",
+      "predicate": "is-a",
+      "object": "数据"
+    },
+    {
+      "subject": "图像",
+      "predicate": "is-a",
+      "object": "数据"
+    },
+    {
+      "subject": "声音",
+      "predicate": "is-a",
+      "object": "数据"
+    },
+    {
+      "subject": "动画",
+      "predicate": "is-a",
+      "object": "数据"
+    },
+    {
+      "subject": "学生记录",
+      "predicate": "is-a",
+      "object": "数据元素"
+    },
+    {
+      "subject": "棋盘格局",
+      "predicate": "is-a",
+      "object": "数据元素"
+    },
+    {
+      "subject": "顶点",
+      "predicate": "is-a",
+      "object": "数据元素"
+    },
+    {
+      "subject": "学号",
+      "predicate": "is-a",
+      "object": "数据项"
+    },
+    {
+      "subject": "姓名",
+      "predicate": "is-a",
+      "object": "数据项"
+    },
+    {
+      "subject": "性别",
+      "predicate": "is-a",
+      "object": "数据项"
+    },
+    {
+      "subject": "籍贯",
+      "predicate": "is-a",
+      "object": "数据项"
+    },
+    {
+      "subject": "专业",
+      "predicate": "is-a",
+      "object": "数据项"
+    },
+    {
+      "subject": "学生记录",
+      "predicate": "contains",
+      "object": "学号"
+    },
+    {
+      "subject": "学生记录",
+      "predicate": "contains",
+      "object": "姓名"
+    },
+    {
+      "subject": "学生记录",
+      "predicate": "contains",
+      "object": "性别"
+    },
+    {
+      "subject": "学生记录",
+      "predicate": "contains",
+      "object": "籍贯"
+    },
+    {
+      "subject": "学生记录",
+      "predicate": "contains",
+      "object": "专业"
+    },
+    {
+      "subject": "整数集",
+      "predicate": "is-a",
+      "object": "数据对象"
+    },
+    {
+      "subject": "字母字符集",
+      "predicate": "is-a",
+      "object": "数据对象"
+    },
+    {
+      "subject": "学生基本信息表",
+      "predicate": "is-a",
+      "object": "数据对象"
+    },
+    {
+      "subject": "逻辑关系",
+      "predicate": "synonym",
+      "object": "关系"
+    },
+    {
+      "subject": "一对一关系",
+      "predicate": "is-a",
+      "object": "逻辑关系"
+    },
+    {
+      "subject": "一对多关系",
+      "predicate": "is-a",
+      "object": "逻辑关系"
+    },
+    {
+      "subject": "多对多关系",
+      "predicate": "is-a",
+      "object": "逻辑关系"
+    },
+    {
+      "subject": "线性结构",
+      "predicate": "has-property",
+      "object": "一对一关系"
+    },
+    {
+      "subject": "树结构",
+      "predicate": "has-property",
+      "object": "一对多关系"
+    },
+    {
+      "subject": "图结构",
+      "predicate": "has-property",
+      "object": "多对多关系"
+    },
+    {
+      "subject": "链式存储结构",
+      "predicate": "uses",
+      "object": "结点"
+    },
+    {
+      "subject": "结点",
+      "predicate": "contains",
+      "object": "后继指针"
+    },
+    {
+      "subject": "后继指针",
+      "predicate": "uses",
+      "object": "首地址"
+    },
+    {
+      "subject": "后继指针",
+      "predicate": "uses",
+      "object": "后继结点"
+    },
+    {
+      "subject": "结构体",
+      "predicate": "is-a",
+      "object": "数据类型"
+    },
+    {
+      "subject": "数据类型",
+      "predicate": "has-property",
+      "object": "取值范围"
+    },
+    {
+      "subject": "数据类型",
+      "predicate": "has-property",
+      "object": "存储方式"
+    },
+    {
+      "subject": "数据类型",
+      "predicate": "has-property",
+      "object": "运算"
+    },
+    {
+      "subject": "加法",
+      "predicate": "is-a",
+      "object": "运算"
+    },
+    {
+      "subject": "减法",
+      "predicate": "is-a",
+      "object": "运算"
+    },
+    {
+      "subject": "乘法",
+      "predicate": "is-a",
+      "object": "运算"
+    },
+    {
+      "subject": "除法",
+      "predicate": "is-a",
+      "object": "运算"
+    },
+    {
+      "subject": "取模",
+      "predicate": "is-a",
+      "object": "运算"
+    },
+    {
+      "subject": "整型",
+      "predicate": "supports",
+      "object": "加法"
+    },
+    {
+      "subject": "整型",
+      "predicate": "supports",
+      "object": "取模"
+    },
+    {
+      "subject": "实型",
+      "predicate": "supports",
+      "object": "加法"
+    },
+    {
+      "subject": "十进制",
+      "predicate": "abstracts-to",
+      "object": "二进制"
+    },
+    {
+      "subject": "汇编语言",
+      "predicate": "uses",
+      "object": "十进制"
+    },
+    {
+      "subject": "高级语言",
+      "predicate": "uses",
+      "object": "数据类型"
+    },
+    {
+      "subject": "C语言",
+      "predicate": "is-a",
+      "object": "高级语言"
+    },
+    {
+      "subject": "C++",
+      "predicate": "is-a",
+      "object": "高级语言"
+    },
+    {
+      "subject": "抽象数据类型",
+      "predicate": "contains",
+      "object": "基本操作"
+    },
+    {
+      "subject": "抽象数据类型",
+      "predicate": "contains",
+      "object": "数据关系"
+    },
+    {
+      "subject": "引用参数",
+      "predicate": "is-a",
+      "object": "参数类型"
+    },
+    {
+      "subject": "赋值参数",
+      "predicate": "is-a",
+      "object": "参数类型"
+    },
+    {
+      "subject": "基本操作",
+      "predicate": "has-property",
+      "object": "初始条件"
+    },
+    {
+      "subject": "基本操作",
+      "predicate": "has-property",
+      "object": "操作结果"
+    },
+    {
+      "subject": "抽象数据类型",
+      "predicate": "supports",
+      "object": "面向对象"
+    },
+    {
+      "subject": "面向对象",
+      "predicate": "supports",
+      "object": "信息隐藏"
+    },
+    {
+      "subject": "面向对象",
+      "predicate": "supports",
+      "object": "封装"
+    },
+    {
+      "subject": "C++",
+      "predicate": "supports",
+      "object": "类"
+    },
+    {
+      "subject": "类",
+      "predicate": "implemented-by",
+      "object": "抽象数据类型"
+    },
+    {
+      "subject": "对象",
+      "predicate": "is-a",
+      "object": "类的实例"
+    },
+    {
+      "subject": "类的实例",
+      "predicate": "synonym",
+      "object": "对象"
+    },
+    {
+      "subject": "抽象数据类型",
+      "predicate": "is-a",
+      "object": "概念层"
+    },
+    {
+      "subject": "类",
+      "predicate": "is-a",
+      "object": "实现层"
+    },
+    {
+      "subject": "对象",
+      "predicate": "is-a",
+      "object": "应用层"
+    },
+    {
+      "subject": "有向图",
+      "predicate": "contains",
+      "object": "边"
+    },
+    {
+      "subject": "无向图",
+      "predicate": "contains",
+      "object": "边"
+    }
+  ],
+  "statistics": {
+    "total_entities": 221,
+    "total_relations": 260,
+    "entity_types": {
+      "学科": 8,
+      "问题类型": 2,
+      "应用案例": 7,
+      "数据结构": 12,
+      "算法问题": 1,
+      "基本概念": 22,
+      "结构类型": 3,
+      "逻辑结构": 6,
+      "存储结构": 2,
+      "编程概念": 7,
+      "数据类型": 19,
+      "编程语言": 6,
+      "描述语言": 2,
+      "抽象数据类型": 1,
+      "数据项": 12,
+      "语法元素": 1,
+      "语法关键字": 1,
+      "语法概念": 2,
+      "操作符": 2,
+      "控制结构": 5,
+      "人物": 2,
+      "著作": 4,
+      "基本操作": 6,
+      "数学模型": 2,
+      "时间": 2,
+      "方法学": 2,
+      "学科领域": 4,
+      "研究领域": 2,
+      "硬件概念": 4,
+      "技术方法": 2,
+      "系统软件": 2,
+      "数据元素示例": 6,
+      "数据对象示例": 6,
+      "关系类型": 6,
+      "存储概念": 6,
+      "类型属性": 6,
+      "算术运算": 10,
+      "编码方式": 4,
+      "ADT组成部分": 4,
+      "参数类型": 2,
+      "ADT操作属性": 4,
+      "编程范式": 2,
+      "设计原则": 4,
+      "抽象层次": 6,
+      "图概念": 2
+    },
+    "relation_types": {
+      "solves": 1,
+      "abstracts-to": 10,
+      "uses": 25,
+      "is-a": 114,
+      "contains": 34,
+      "synonym": 10,
+      "implemented-by": 6,
+      "has-property": 18,
+      "based-on": 1,
+      "supports": 15,
+      "proposed-in": 7,
+      "prerequisite-for": 2,
+      "applied-in": 11,
+      "depends-on": 6
+    }
+  }
+}

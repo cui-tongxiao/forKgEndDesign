@@ -1,0 +1,199 @@
+{
+  "metadata": {
+    "dataset_name": "数据结构知识图谱标注数据集",
+    "version": "1.0",
+    "annotators": ["标注员1", "标注员2"],
+    "annotation_date": "2024-03-09",
+    "total_samples": 10,
+    "description": "人工标注的实体、关系和代码标准答案"
+  },
+  "samples": [
+    {
+      "id": "sample_001",
+      "text": "线性表是最基本且最常用的一种线性结构。线性表中元素的个数n（n≥0）定义为线性表的长度，n=0时称为空表。",
+      "entities": [
+        {"text": "线性表", "type": "线性结构", "start": 0, "end": 3},
+        {"text": "线性结构", "type": "结构分类", "start": 16, "end": 20},
+        {"text": "元素", "type": "核心概念", "start": 24, "end": 26},
+        {"text": "长度", "type": "性能指标", "start": 42, "end": 44},
+        {"text": "空表", "type": "核心概念", "start": 52, "end": 54}
+      ],
+      "relations": [
+        {"subject": "线性表", "predicate": "is-a", "object": "线性结构"},
+        {"subject": "线性表", "predicate": "contains", "object": "元素"},
+        {"subject": "线性表", "predicate": "has-property", "object": "长度"}
+      ]
+    },
+    {
+      "id": "sample_002",
+      "text": "栈是一种线性数据结构，遵循后进先出（LIFO）原则。栈的基本操作包括入栈（push）和出栈（pop）。栈可以用数组或链表实现。",
+      "entities": [
+        {"text": "栈", "type": "线性结构", "start": 0, "end": 1},
+        {"text": "线性数据结构", "type": "结构分类", "start": 5, "end": 11},
+        {"text": "后进先出", "type": "核心概念", "start": 14, "end": 18},
+        {"text": "LIFO", "type": "核心概念", "start": 19, "end": 23},
+        {"text": "入栈", "type": "基本操作", "start": 34, "end": 36},
+        {"text": "push", "type": "基本操作", "start": 37, "end": 41},
+        {"text": "出栈", "type": "基本操作", "start": 43, "end": 45},
+        {"text": "pop", "type": "基本操作", "start": 46, "end": 49},
+        {"text": "数组", "type": "存储结构", "start": 56, "end": 58},
+        {"text": "链表", "type": "存储结构", "start": 59, "end": 61}
+      ],
+      "relations": [
+        {"subject": "栈", "predicate": "is-a", "object": "线性数据结构"},
+        {"subject": "栈", "predicate": "follows", "object": "后进先出"},
+        {"subject": "LIFO", "predicate": "synonym", "object": "后进先出"},
+        {"subject": "入栈", "predicate": "synonym", "object": "push"},
+        {"subject": "出栈", "predicate": "synonym", "object": "pop"},
+        {"subject": "栈", "predicate": "implemented-by", "object": "数组"},
+        {"subject": "栈", "predicate": "implemented-by", "object": "链表"}
+      ]
+    },
+    {
+      "id": "sample_003",
+      "text": "队列是一种先进先出（FIFO）的线性结构。队列的操作与栈的操作类似，不同的是，删除是在表的头部（即队头）进行，插入在表的尾部（即队尾）进行。",
+      "entities": [
+        {"text": "队列", "type": "线性结构", "start": 0, "end": 2},
+        {"text": "先进先出", "type": "核心概念", "start": 6, "end": 10},
+        {"text": "FIFO", "type": "核心概念", "start": 11, "end": 15},
+        {"text": "线性结构", "type": "结构分类", "start": 17, "end": 21},
+        {"text": "栈", "type": "线性结构", "start": 29, "end": 30},
+        {"text": "删除", "type": "基本操作", "start": 41, "end": 43},
+        {"text": "队头", "type": "核心概念", "start": 52, "end": 54},
+        {"text": "插入", "type": "基本操作", "start": 59, "end": 61},
+        {"text": "队尾", "type": "核心概念", "start": 70, "end": 72}
+      ],
+      "relations": [
+        {"subject": "队列", "predicate": "is-a", "object": "线性结构"},
+        {"subject": "队列", "predicate": "follows", "object": "先进先出"},
+        {"subject": "FIFO", "predicate": "synonym", "object": "先进先出"},
+        {"subject": "队列", "predicate": "alternative-to", "object": "栈"}
+      ]
+    },
+    {
+      "id": "sample_004",
+      "text": "二叉搜索树（Binary Search Tree，BST）是一种特殊的二叉树，其中每个节点的左子树只包含小于该节点的值，右子树只包含大于该节点的值。二叉搜索树支持高效的查找、插入和删除操作。",
+      "entities": [
+        {"text": "二叉搜索树", "type": "树形结构", "start": 0, "end": 5},
+        {"text": "Binary Search Tree", "type": "树形结构", "start": 6, "end": 24},
+        {"text": "BST", "type": "树形结构", "start": 25, "end": 28},
+        {"text": "二叉树", "type": "树形结构", "start": 35, "end": 38},
+        {"text": "节点", "type": "核心概念", "start": 43, "end": 45},
+        {"text": "左子树", "type": "核心概念", "start": 46, "end": 49},
+        {"text": "右子树", "type": "核心概念", "start": 61, "end": 64},
+        {"text": "查找", "type": "基本操作", "start": 82, "end": 84},
+        {"text": "插入", "type": "基本操作", "start": 85, "end": 87},
+        {"text": "删除", "type": "基本操作", "start": 88, "end": 90}
+      ],
+      "relations": [
+        {"subject": "二叉搜索树", "predicate": "is-a", "object": "二叉树"},
+        {"subject": "Binary Search Tree", "predicate": "synonym", "object": "二叉搜索树"},
+        {"subject": "BST", "predicate": "synonym", "object": "二叉搜索树"},
+        {"subject": "二叉树", "predicate": "contains", "object": "节点"},
+        {"subject": "二叉搜索树", "predicate": "supports", "object": "查找"},
+        {"subject": "二叉搜索树", "predicate": "supports", "object": "插入"},
+        {"subject": "二叉搜索树", "predicate": "supports", "object": "删除"}
+      ]
+    },
+    {
+      "id": "sample_005",
+      "text": "该算法中，外层循环i从1到n-1，内层循环j的执行次数依次为n-1、n-2、…、1，总频度为f(n)=n(n-1)/2，时间复杂度为T(n)=O(n²)。",
+      "entities": [
+        {"text": "算法", "type": "核心概念", "start": 2, "end": 4},
+        {"text": "循环", "type": "核心概念", "start": 8, "end": 10},
+        {"text": "时间复杂度", "type": "性能指标", "start": 52, "end": 57},
+        {"text": "O(n²)", "type": "复杂度", "start": 63, "end": 68}
+      ],
+      "relations": [
+        {"subject": "算法", "predicate": "has-property", "object": "时间复杂度"}
+      ]
+    },
+    {
+      "id": "sample_006",
+      "text": "递归函数在执行时，系统需设立一个"递归工作栈"存储每一层递归所需的信息。分析递归算法的空间复杂度需要分析工作栈的大小，空间复杂度S(n)=O(f(n))。",
+      "entities": [
+        {"text": "递归函数", "type": "核心概念", "start": 0, "end": 4},
+        {"text": "递归工作栈", "type": "核心概念", "start": 17, "end": 22},
+        {"text": "递归算法", "type": "算法", "start": 39, "end": 43},
+        {"text": "空间复杂度", "type": "性能指标", "start": 44, "end": 49},
+        {"text": "工作栈", "type": "核心概念", "start": 55, "end": 58}
+      ],
+      "relations": [
+        {"subject": "递归函数", "predicate": "uses", "object": "递归工作栈"},
+        {"subject": "递归算法", "predicate": "has-property", "object": "空间复杂度"}
+      ]
+    },
+    {
+      "id": "sample_007",
+      "text": "快速排序是一种基于分治策略的排序算法。它选择一个基准元素，将数组分为两部分，小于基准的元素放在左边，大于基准的元素放在右边，然后递归地对两部分进行排序。快速排序的平均时间复杂度为O(nlogn)，最坏情况为O(n²)。",
+      "entities": [
+        {"text": "快速排序", "type": "排序算法", "start": 0, "end": 4},
+        {"text": "分治策略", "type": "算法策略", "start": 11, "end": 15},
+        {"text": "排序算法", "type": "算法", "start": 16, "end": 20},
+        {"text": "基准元素", "type": "核心概念", "start": 26, "end": 30},
+        {"text": "数组", "type": "存储结构", "start": 32, "end": 34},
+        {"text": "递归", "type": "核心概念", "start": 60, "end": 62},
+        {"text": "时间复杂度", "type": "性能指标", "start": 78, "end": 83},
+        {"text": "O(nlogn)", "type": "复杂度", "start": 84, "end": 92},
+        {"text": "O(n²)", "type": "复杂度", "start": 98, "end": 103}
+      ],
+      "relations": [
+        {"subject": "快速排序", "predicate": "is-a", "object": "排序算法"},
+        {"subject": "快速排序", "predicate": "based-on", "object": "分治策略"},
+        {"subject": "快速排序", "predicate": "uses", "object": "递归"},
+        {"subject": "快速排序", "predicate": "has-property", "object": "时间复杂度"}
+      ]
+    },
+    {
+      "id": "sample_008",
+      "text": "利用栈消除递归过程的步骤如下：（1）设置一个工作栈存放递归工作记录；（2）将调用程序传来的实参和返回地址入栈；（3）当不满足递归结束条件时，逐层递归，将实参、返回地址及局部变量入栈；（4）递归结束条件满足，将给定常数作为当前的函数值；（5）在栈不空的情况下，反复退出栈顶记录，逐层计算当前函数值。",
+      "entities": [
+        {"text": "栈", "type": "线性结构", "start": 2, "end": 3},
+        {"text": "递归", "type": "核心概念", "start": 5, "end": 7},
+        {"text": "工作栈", "type": "核心概念", "start": 21, "end": 24},
+        {"text": "递归工作记录", "type": "核心概念", "start": 26, "end": 31},
+        {"text": "入栈", "type": "基本操作", "start": 48, "end": 50}
+      ],
+      "relations": [
+        {"subject": "递归", "predicate": "uses", "object": "栈"},
+        {"subject": "工作栈", "predicate": "stores", "object": "递归工作记录"}
+      ]
+    },
+    {
+      "id": "sample_009",
+      "text": "线性结构的基本特点是除第一个元素无直接前驱，最后一个元素无直接后继之外，其他每个数据元素都有一个前驱和后继。单链表是贯穿整个数据结构课程的基本技术。",
+      "entities": [
+        {"text": "线性结构", "type": "结构分类", "start": 0, "end": 4},
+        {"text": "元素", "type": "核心概念", "start": 14, "end": 16},
+        {"text": "前驱", "type": "核心概念", "start": 20, "end": 22},
+        {"text": "后继", "type": "核心概念", "start": 32, "end": 34},
+        {"text": "数据元素", "type": "核心概念", "start": 42, "end": 46},
+        {"text": "单链表", "type": "线性结构", "start": 56, "end": 59},
+        {"text": "数据结构", "type": "核心概念", "start": 64, "end": 68}
+      ],
+      "relations": [
+        {"subject": "线性结构", "predicate": "contains", "object": "元素"},
+        {"subject": "元素", "predicate": "has-property", "object": "前驱"},
+        {"subject": "元素", "predicate": "has-property", "object": "后继"},
+        {"subject": "单链表", "predicate": "is-a", "object": "线性结构"}
+      ]
+    },
+    {
+      "id": "sample_010",
+      "text": "循环结束时满足(y+1)²≥n，y≈√n，时间复杂度为T(n)=O(√n)。采用这种方法计算Fibonacci数列和Hanoi塔问题递归算法的时间复杂度均为O(2^n)。",
+      "entities": [
+        {"text": "循环", "type": "核心概念", "start": 0, "end": 2},
+        {"text": "时间复杂度", "type": "性能指标", "start": 20, "end": 25},
+        {"text": "O(√n)", "type": "复杂度", "start": 31, "end": 36},
+        {"text": "Fibonacci数列", "type": "算法", "start": 47, "end": 59},
+        {"text": "Hanoi塔问题", "type": "算法", "start": 60, "end": 68},
+        {"text": "递归算法", "type": "算法", "start": 68, "end": 72},
+        {"text": "O(2^n)", "type": "复杂度", "start": 79, "end": 85}
+      ],
+      "relations": [
+        {"subject": "Fibonacci数列", "predicate": "has-property", "object": "时间复杂度"},
+        {"subject": "Hanoi塔问题", "predicate": "has-property", "object": "时间复杂度"}
+      ]
+    }
+  ]
+}

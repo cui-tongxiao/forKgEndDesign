@@ -1,0 +1,89 @@
+========================================
+DeepSeek知识图谱标注系统
+========================================
+
+项目已成功创建在: D:\code\EndDesign\DeepseekLabel
+
+📁 项目结构:
+  ├── config.py              配置文件
+  ├── models.py              数据模型
+  ├── client.py              DeepSeek API客户端
+  ├── annotator.py           批量标注器
+  ├── main.py                主程序
+  ├── test_setup.py          配置测试脚本
+  ├── requirements.txt       依赖包列表
+  ├── run.bat                Windows启动脚本
+  ├── run.sh                 Linux/Mac启动脚本
+  ├── .env.example           环境变量示例
+  ├── .gitignore            Git忽略规则
+  ├── README.md              完整文档
+  ├── QUICKSTART.md          快速开始
+  ├── USAGE.md               详细使用说明
+  ├── PROJECT_SUMMARY.md     项目总结
+  └── logs/                  日志目录
+
+📊 数据统计:
+  - 输入目录: D:\code\EndDesign\pythonProject2\output\txt
+  - 待处理文件: 61个txt文件
+  - 实体类型: 17种
+  - 关系类型: 28种（7个类别）
+
+🚀 快速开始:
+
+1️⃣ 配置API密钥
+   - 复制 .env.example 为 .env
+   - 编辑 .env，设置 DEEPSEEK_API_KEY
+
+2️⃣ 安装依赖
+   cd D:\code\EndDesign\DeepseekLabel
+   pip install -r requirements.txt
+
+3️⃣ 测试配置
+   python test_setup.py
+
+4️⃣ 运行标注
+   python main.py --test          # 测试模式（1个文件）
+   python main.py                 # 正式运行（61个文件）
+   run.bat                        # 使用批处理文件
+
+📖 文档说明:
+  - QUICKSTART.md    快速开始指南（5分钟上手）
+  - USAGE.md         详细使用说明（完整教程）
+  - README.md        项目完整文档（技术细节）
+  - PROJECT_SUMMARY.md  项目总结（架构设计）
+
+💡 核心特性:
+  ✅ 异步并发处理（提高效率）
+  ✅ 断点续传（中断恢复）
+  ✅ 智能重试（自动处理错误）
+  ✅ 结果缓存（减少API调用）
+  ✅ 进度显示（实时查看）
+  ✅ 完善日志（详细记录）
+  ✅ 统计报告（自动生成）
+
+💰 成本估算:
+  - 处理61个文件（约30,000字）
+  - 预计成本: ¥5-10
+  - 处理时间: 5-10分钟（并发3）
+
+⚠️ 重要提示:
+  1. 请先在 .env 文件中设置你的DeepSeek API密钥
+  2. 不要将API密钥提交到Git或公开分享
+  3. 建议先运行测试模式验证配置
+
+🔧 命令行参数:
+  --test              测试模式（只处理1个文件）
+  --validate          验证配置
+  --concurrent N      设置并发数（默认3）
+  --no-resume         重新处理所有文件
+  --input-dir DIR     指定输入目录
+  --output-file FILE  指定输出文件
+
+📞 技术支持:
+  - 查看文档: README.md
+  - 测试配置: python test_setup.py
+  - 查看日志: logs/annotator.log
+
+========================================
+准备就绪，开始标注吧！
+========================================

@@ -1,0 +1,393 @@
+定义
+
+空树：结点数为 0 的树
+非空树：有且仅有一个根结点
+叶子结点：没有后继的结点（终端结点）
+分支节点：有后继的结点（非终端结点）
+根节点没有前驱，其他任何一个结点都有且仅有一个前驱
+
+基本术语
+
+度
+结点的度：树中一个结点的孩子个数。
+树的度：树中结点的最大度数。
+
+
+结点的深度（层次）：从上往下数，在第几层。
+结点的高度：从下往上数，在第几层。
+树的高度（深度）：总共多少层。
+有序树和无序树
+有序树：树中各子树从左至右是有次序的，不能互换。
+无序树：子树无次序，可以互换。
+
+
+森林：森林是 m 棵互不相交的树的集合
+
+树的性质
+
+结点数 = 总度数 + 1（度数即孩子的个数，加一的那个为根结点）
+度为 m 的树第 i 层至多有mi−1个结点；m 叉树第 i 层至多有mi−1个结点
+高度为 h 的 m 叉树至多有m−1mh−1​个结点
+高度为 h 的 m 叉树至少有 h 个结点；高度为 h、度为 m 的树至少有 h+m-1 个结点
+具有 n 个结点的 m 叉树的最小高度为⌈logm​(n(m−1)+1)⌉
+
+二叉树的概念
+2.1 二叉树定义和特性
+定义
+
+每个结点至多有两棵子树；
+左右子树不能颠倒（二叉树是有序树）。
+
+特殊二叉树
+
+满二叉树
+定义：一棵高度为 h，且含有2h−1个结点的二叉树。
+特点：（1）只有最后一层有叶子结点；（2）不存在度为 1 的结点；（3）按层序从 1 开始编号，结点 i 的左孩子为 2i，右孩子为 2i+1；结点 i 的父节点为⌊i/2⌋。
+
+
+完全二叉树
+定义：当且仅当其每个结点都与高度为 h 的满二叉树中编号为 1~n 的结点一一对应时，称为完全二叉树。
+特点：（1）只有最后两层可能有叶子结点；（2）最多只有一个度为 1 的结点；（3）按层序从 1 开始编号，结点 i 的左孩子为 2i，右孩子为 2i+1；结点 i 的父节点为⌊i/2⌋；（4）i<⌊n/2⌋为分支结点，i>⌊n/2⌋为叶子结点；（5）如果一个结点只有一个孩子，那一定是左孩子不是右孩子。
+
+
+二叉排列树：若一棵二叉树满足：左子树的元素 < 根节点 < 右子树
+平衡二叉树：树上任一结点的左子树和右子树的深度之差不超过 1。
+
+2.2 二叉树性质
+
+设非空二叉树中度为 0，1，2 的结点个数分别为、、，则n0​=n2​+1（叶子结点比二分支结点多一个）。
+二叉树第 i 层至多有2i−1个结点（m 叉树第 i 层至多有mi−1个结点）。
+高度为 h 的二叉树至多有2h−1个结点（满二叉树）。
+对于完全二叉树，具有 n 个结点的完全二叉树的高度 h 为⌈log2​(n+1)⌉或⌊log2​n⌋+1。
+对于完全二叉树，完全二叉树最多只有一个度为 1 的结点，即n1​=0或 1；n0​=n2​+1（n0​+n2​一定是奇数）：
+若完全二叉树有 2k 个（偶数）个结点，则必有 n1​=1,n0​=k,n2​=k−1；
+若完全二叉树有 2k-1 个（奇数）个结点，则必有n1​=0,n0​=k,n2​=k−1。
+
+
+
+2.3 二叉树的存储
+2.3.1 顺序存储
+
+结构体定义：
+c运行struct TreeNode{
+    ElemType value; //结点中的数据元素
+    bool isEmpty; //结点是否为空
+};
+
+
+存储方式：用数组定义，按从上至下、从左至右的顺序依次存储完全二叉树中各个结点（TreeNode t[MaxSize];），初始化时标记所有结点为空。
+基本操作（完全二叉树）：
+i 的左孩子 —— 2i；
+i 的右孩子 —— 2i+1；
+i 的父节点 —— ⌊i/2⌋；
+i 所在层次 —— ⌈log2​(n+1)⌉或⌊log2​n⌋+1；
+判断 i 是否有左孩子：2i<=n；
+判断 i 是否有右孩子：2i+1<=n；
+判断 i 是否是叶子 / 分支结点：i>⌊n/2⌋为叶子结点，反之则为分支结点。
+
+
+缺点：非完全二叉树存储会浪费大量空间，仅适合存储完全二叉树。
+
+2.3.2 链式存储
+
+结构体定义：
+c运行typedef struct BiTNode{
+    ElemType data;
+    struct BiTNode *lchild,*rchild; //每个结点都有左右两个孩子的指针
+    struct BiTNode *parent; //可不加父指针
+}BiTNode,*BiTree;
+
+
+特性：n 个结点的二叉链表共有 n+1 个空链域。
+
+3. 二叉树的遍历
+基本定义
+遍历：按照某种次序把所有结点都访问一次。
+
+时间复杂度：O (n)（每个结点都访问一次且只访问一次）；
+空间复杂度：O (n)（最坏情况下，二叉树是有 n 个结点且深度为 n 的单支树，递归实现用栈存储）。
+
+3.1 先序遍历
+
+遍历规则：根左右（NLR）
+遍历过程：
+若二叉树为空，什么都不做；
+若二叉树非空：（1）访问根结点；（2）先序遍历左子树；（3）先序遍历右子树。
+
+
+代码实现：
+c运行typedef struct BiTNode{
+    ElemType data;
+    struct BiTNode *lchild,*rchild;
+}BiTNode,*BiTree;
+
+void PreOrder(BiTree T){
+    if(T!=NULL){
+        visit(T); //访问根结点
+        PreOrder(T->lchild); //递归遍历左子树
+        PreOrder(T->rchild); //递归遍历右子树
+    }
+}
+
+3.2 中序遍历
+
+遍历规则：左根右（LNR）
+遍历过程：
+若二叉树为空，什么都不做；
+若二叉树非空：（1）中序遍历左子树；（2）访问根结点；（3）中序遍历右子树。
+
+
+代码实现：
+c运行typedef struct BiTNode{
+    ElemType data;
+    struct BiTNode *lchild,*rchild;
+}BiTNode,*BiTree;
+
+void InOrder(BiTree T){
+    if(T!=NULL){
+        InOrder(T->lchild); //递归遍历左子树
+        visit(T); //访问根结点
+        InOrder(T->rchild); //递归遍历右子树
+    }
+}
+
+3.3 后序遍历
+
+遍历规则：左右根（LRN）
+遍历过程：
+若二叉树为空，什么都不做；
+若二叉树非空：（1）后序遍历左子树；（2）后序遍历右子树；（3）访问根结点。
+
+
+代码实现：
+c运行typedef struct BiTNode{
+    ElemType data;
+    struct BiTNode *lchild,*rchild;
+}BiTNode,*BiTree;
+
+void PostOrder(BiTree T){
+    if(T!=NULL){
+        PostOrder(T->lchild); //递归遍历左子树
+        PostOrder(T->rchild); //递归遍历右子树
+        visit(T); //访问根结点
+    }
+}
+
+3.4 层序遍历
+
+算法思想：从上往下一层一层访问
+遍历过程：
+初始化一个辅助队列；
+根结点入队；
+若队列非空，则队头结点出队，访问该节点，并将其左右孩子插入队尾；
+重复第三步直到队列空。
+
+
+代码实现：
+c运行// 链式队列结点
+typedef struct LinkNode{
+    BiTNode *data;
+    struct LinkNode *next;
+}LinkNode;
+
+typedef struct{
+    LinkNode *front,*rear; //队头队尾指针
+}LinkQueue;
+
+void LevelOrder(BiTree T){
+    LinkQueue Q;
+    InitQueue(Q);
+    BiTree p;
+    EnQueue(Q,T); //将根结点入队
+    while(!IsEmpty(Q)){ //队列不空则循环
+        DeQueue(Q,p); //队头结点出队
+        visit(p); //访问出队结点
+        if(p->lchild!=NULL)
+            EnQueue(Q,p->lchild); //左孩子入队
+        if(p->rchild!=NULL)
+            EnQueue(Q,p->rchild); //右孩子入队
+    }
+}
+
+3.5 由遍历序列构造二叉树
+
+核心规则：只给出一种遍历序列无法唯一确定二叉树，需结合中序序列（前序 + 中序、后序 + 中序、层序 + 中序）。
+
+
+前序 + 中序遍历序列：
+步骤：（1）找到根结点：先序序列第一个结点 == 根节点；（2）在中序序列中找到根结点，根据根结点把序列分成：左子树 + 根结点 + 右子树；（3）左右子树分别重复第 1、2 步。
+
+
+后序 + 中序遍历序列：
+步骤：（1）找到根结点：后序序列最后一个结点 == 根节点；（2）在中序序列中找到根结点，根据根结点把序列分成：左子树 + 根结点 + 右子树；（3）左右子树分别重复第 1、2 步。
+
+
+层序 + 中序遍历序列：结合层序序列的结点顺序和中序序列的左右子树划分规则构造。
+
+二叉树完整实现代码c运行#include <stdio.h>
+#include <stdlib.h>
+#include <stdbool.h>
+
+#define ElemType int
+
+// 二叉树链式存储结构
+typedef struct BiTNode {
+    ElemType data; // 数据域
+    struct BiTNode *lchild, *rchild; // 左右孩子指针
+} BiTNode, *BiTree;
+
+// 访问结点
+void visit(BiTNode *Node) {
+    printf("%d ", Node->data);
+}
+
+// 先序遍历：根左右
+void PreOrder(BiTree T) {
+    if (T != NULL) {
+        visit(T); // 访问根结点
+        PreOrder(T->lchild);
+        PreOrder(T->rchild);
+    }
+}
+
+// 中序遍历：左根右
+void InOrder(BiTree T) {
+    if (T != NULL) {
+        InOrder(T->lchild);
+        visit(T);
+        InOrder(T->rchild);
+    }
+}
+
+// 后序遍历：左右根
+void PostOrder(BiTree T) {
+    if (T != NULL) {
+        PostOrder(T->lchild);
+        PostOrder(T->rchild);
+        visit(T);
+    }
+}
+
+// 层序遍历：借助队列
+// 链式队列结点
+typedef struct LinkNode {
+    BiTNode *data;
+    struct LinkNode *next;
+} LinkNode;
+
+typedef struct {
+    LinkNode *front, *rear;
+} LinkQueue;
+
+void InitQueue(LinkQueue *Q) {
+    Q->front = Q->rear = (LinkNode *)malloc(sizeof(LinkNode));
+    Q->front->next = NULL; // 将头节点的 next 指针初始化为 NULL
+}
+
+void Push(LinkQueue *Q, BiTNode *x) {
+    LinkNode *p = (LinkNode *)malloc(sizeof(LinkNode));
+    p->data = x;
+    p->next = NULL;
+    Q->rear->next = p;
+    Q->rear = p;
+}
+
+void Pop(LinkQueue *Q, BiTNode **x) {
+    LinkNode *p = Q->front->next;
+    *x = p->data;
+    Q->front->next = p->next;
+    if (Q->rear == p) Q->rear = Q->front;
+    free(p);
+}
+
+bool Empty(LinkQueue *Q) {
+    if (Q->rear == Q->front)
+        return true;
+    else
+        return false;
+}
+
+void LevelOrder(BiTree T) {
+    LinkQueue Q;
+    InitQueue(&Q);
+    BiTree p;
+    Push(&Q, T); // 根结点入队
+    while (!Empty(&Q)) {
+        Pop(&Q, &p); // 队头结点出队
+        visit(p);
+        // 若左孩子不为空，则入队
+        if (p->lchild != NULL) {
+            Push(&Q, p->lchild);
+        }
+        // 若右孩子不为空，则入队
+        if (p->rchild != NULL) {
+            Push(&Q, p->rchild);
+        }
+    }
+}
+
+// 中序加先序遍历构造二叉树
+BiTree InPreCreateBiTree(ElemType in[], ElemType pre[], int inStart, int inEnd, int preStart, int preEnd) {
+    if (inStart > inEnd || preStart > preEnd) return NULL;
+    BiTree root = (BiTNode *)malloc(sizeof(BiTNode));
+    root->data = pre[preStart]; // 根节点为先序遍历的第一个节点
+    int rootIndex;
+    for (rootIndex = inStart; rootIndex <= inEnd; rootIndex++) {
+        if (in[rootIndex] == pre[preStart]) // 在中序遍历中找到根节点位置
+            break;
+    }
+    int leftLength = rootIndex - inStart; // 左子树长度
+    root->lchild = InPreCreateBiTree(in, pre, inStart, rootIndex - 1, preStart + 1, preStart + leftLength); // 递归构造左子树
+    root->rchild = InPreCreateBiTree(in, pre, rootIndex + 1, inEnd, preStart + leftLength + 1, preEnd); // 递归构造右子树
+    return root;
+}
+
+// 中序加后序遍历构造二叉树
+BiTree InPostCreateBiTree(ElemType in[], ElemType post[], int inStart, int inEnd, int postStart, int postEnd) {
+    if (inStart > inEnd || postStart > postEnd) return NULL;
+    BiTree root = (BiTNode *)malloc(sizeof(BiTNode));
+    root->data = post[postEnd]; // 根节点为后序遍历的最后一个节点
+    int rootIndex;
+    for (rootIndex = inStart; rootIndex <= inEnd; rootIndex++) {
+        if (in[rootIndex] == post[postEnd]) // 在中序遍历中找到根节点位置
+            break;
+    }
+    int leftLength = rootIndex - inStart; // 左子树长度
+    root->lchild = InPostCreateBiTree(in, post, inStart, rootIndex - 1, postStart, postStart + leftLength - 1); // 递归构造左子树
+    root->rchild = InPostCreateBiTree(in, post, rootIndex + 1, inEnd, postStart + leftLength, postEnd - 1); // 递归构造右子树
+    return root;
+}
+
+int main() {
+    ElemType in[] = {4, 7, 2, 1, 5, 3, 8, 6}; // 中序序列
+    ElemType pre[] = {1, 2, 4, 7, 3, 5, 6, 8}; // 先序序列
+    ElemType post[] = {7, 4, 2, 5, 8, 6, 3, 1}; // 后序序列
+    ElemType level[] = {1, 2, 3, 4, 5, 6, 7, 8}; // 层序序列
+
+    BiTree rootInPre = InPreCreateBiTree(in, pre, 0, 7, 0, 7);
+    BiTree rootInPost = InPostCreateBiTree(in, post, 0, 7, 0, 7);
+
+    printf("InPreOrder: ");
+    PreOrder(rootInPre);
+    printf("\n");
+
+    printf("InOrder: ");
+    InOrder(rootInPre);
+    printf("\n");
+
+    printf("InPostOrder: ");
+    PostOrder(rootInPost);
+    printf("\n");
+
+    printf("LevelOrder: ");
+    LevelOrder(rootInPre);
+    printf("\n");
+
+    return 0;
+}
+
+总结
+
+二叉树核心特性：叶子结点数n0​=n2​+1，完全二叉树最多只有 1 个度为 1 的结点，且仅左孩子可能存在。
+二叉树遍历方式：先序（根左右）、中序（左根右）、后序（左右根）递归实现，层序遍历依赖队列辅助。
+构造二叉树：单一遍历序列无法唯一确定，需结合中序序列（前序 / 后序 / 层序 + 中序），核心是通过特征序列确定根节点，再划分左右子树递归构造。

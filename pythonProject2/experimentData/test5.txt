@@ -1,0 +1,527 @@
+# 线性表的查找算法（完整系统版）
+## 引言
+线性表是数据结构中最基础的线性结构，由相同数据类型的元素组成，元素在内存中可连续（顺序表）或离散（链表）存放。针对线性表的元素查找需求，核心有三类经典算法：顺序查找、折半查找、分块查找，三者在适用场景、效率、实现复杂度上各有特点，是数据结构学习的核心基础。
+
+## 一、顺序查找（Sequential Search）
+### 1. 概要
+顺序查找又称线性查找，是最基础的查找算法，核心逻辑为“逐个比对”。它对存储结构无特殊要求，既适用于顺序表，也适用于链表；对元素有序性也无要求，无论线性表是否按关键字排序均可使用，是通用性最强的查找方法。
+
+### 2. 查找过程
+从线性表的一端（表头/表尾）开始，依次将每个元素的关键字与目标值比对：
+- 若找到关键字与目标值相等的元素，查找成功，返回该元素位置；
+- 若遍历完所有元素仍未找到匹配项，查找失败，返回失败标识（如0或NULL）。
+
+### 3. 算法实现
+#### (1) 以顺序表作为存储结构，实现顺序查找算法
+**数据元素类型定义**：
+```cpp
+// 关键字类型（可根据需求替换为char、float等）
+typedef int KeyType;
+// 其他信息域（可扩展）
+typedef char InfoType;
+// 顺序表元素结构体
+typedef struct {
+    KeyType key;        // 关键字域（查找的核心依据）
+    InfoType otherinfo; // 其他数据域
+} ElemType;
+```
+
+**顺序表的定义**：
+```cpp
+// 顺序表结构体
+typedef struct {
+    ElemType* R;    // 存储空间基地址（动态数组）
+    int length;     // 顺序表当前有效长度
+} SSTable;
+```
+
+**基础实现函数**：
+```cpp
+/**
+ * 基础顺序查找（无哨兵）
+ * @param ST 待查找的顺序表
+ * @param key 目标关键字
+ * @return 找到返回元素下标（从1开始），未找到返回0
+ */
+int Search_Seq(SSTable ST, KeyType key) {
+    // 从表尾向表头遍历（也可从表头到表尾）
+    for (int i = ST.length; i >= 1; --i) {
+        // 关键字匹配，返回下标
+        if (ST.R[i].key == key) {
+            return i;
+        }
+    }
+    // 遍历完毕未找到
+    return 0;
+}
+```
+
+**优化：哨兵函数（减少边界判断）**
+基础实现中，每次循环需同时判断“是否遍历完毕（i>=1）”和“关键字是否匹配”，效率较低。引入“哨兵”（将ST.R[0]作为临时存储），可省去边界判断：
+```cpp
+/**
+ * 优化顺序查找（带哨兵）
+ * @param ST 待查找的顺序表
+ * @param key 目标关键字
+ * @return 找到返回元素下标（从1开始），未找到返回0
+ */
+int Search_Seq_Sentry(SSTable ST, KeyType key) {
+    // 哨兵：将目标值存入下标0位置，避免越界判断
+    ST.R[0].key = key;
+    int i = ST.length;
+    // 仅需判断关键字是否匹配，无需判断i>=1
+    while (ST.R[i].key != key) {
+        --i;
+    }
+    // 若i=0，说明遍历完未找到；否则返回下标
+    return i;
+}
+```
+
+**完整代码示例**：
+```cpp
+#include <stdio.h>
+#include <stdlib.h>
+
+// 关键字类型定义
+typedef int KeyType;
+// 其他信息域
+typedef char InfoType;
+
+// 顺序表元素结构体
+typedef struct {
+    KeyType key;
+    InfoType otherinfo;
+} ElemType;
+
+// 顺序表结构体
+typedef struct {
+    ElemType* R;
+    int length;
+} SSTable;
+
+/**
+ * 带哨兵的顺序查找
+ */
+int Search_Seq(SSTable ST, KeyType key) {
+    ST.R[0].key = key; // 设置哨兵
+    int i = ST.length;
+    while (ST.R[i].key != key) {
+        --i;
+    }
+    return i;
+}
+
+int main() {
+    // 初始化顺序表（分配10个元素空间，下标0作为哨兵）
+    SSTable ST;
+    ST.R = (ElemType*)malloc(10 * sizeof(ElemType));
+    if (ST.R == NULL) {
+        perror("malloc failed");
+        return 1;
+    }
+    ST.length = 3; // 有效元素个数
+
+    // 填充数据（下标1~3）
+    ST.R[1].key = 1;
+    ST.R[1].otherinfo = 'A';
+    ST.R[2].key = 2;
+    ST.R[2].otherinfo = 'B';
+    ST.R[3].key = 3;
+    ST.R[3].otherinfo = 'C';
+
+    // 查找关键字2
+    KeyType target = 2;
+    int pos = Search_Seq(ST, target);
+    if (pos != 0) {
+        printf("关键字%d找到，下标：%d，其他信息：%c\n", target, pos, ST.R[pos].otherinfo);
+    } else {
+        printf("关键字%d未找到\n", target);
+    }
+
+    // 释放内存
+    free(ST.R);
+    ST.R = NULL;
+    return 0;
+}
+```
+
+#### (2) 以链表作为存储结构，实现顺序查找算法
+**链表节点的定义**：
+```cpp
+// 单链表节点结构体
+typedef struct ListNode {
+    int data;               // 数据域（关键字）
+    struct ListNode* next;  // 指针域，指向下一个节点
+} ListNode;
+```
+
+**初始化链表**：
+```cpp
+/**
+ * 初始化带头节点的单链表
+ * @return 头节点指针（头节点不存储有效数据）
+ */
+ListNode* InitializeList() {
+    ListNode* head = (ListNode*)malloc(sizeof(ListNode));
+    if (head != NULL) {
+        head->data = 0;    // 头节点数据域标记为无效值
+        head->next = NULL; // 初始链表为空
+    }
+    return head;
+}
+```
+
+**实现顺序查找算法**：
+```cpp
+/**
+ * 链表的顺序查找
+ * @param head 链表头节点
+ * @param value 目标值
+ * @return 找到返回节点指针，未找到返回NULL
+ */
+ListNode* SequentialSearch(ListNode* head, int value) {
+    // 从第一个有效节点开始遍历（跳过头节点）
+    ListNode* current = head->next;
+    while (current != NULL) {
+        // 数据匹配，返回节点
+        if (current->data == value) {
+            return current;
+        }
+        // 移动到下一个节点
+        current = current->next;
+    }
+    // 遍历完毕未找到
+    return NULL;
+}
+```
+
+**完整代码示例**：
+```cpp
+#include <stdio.h>
+#include <stdlib.h>
+
+// 链表节点定义
+typedef struct ListNode {
+    int data;
+    struct ListNode* next;
+} ListNode;
+
+/**
+ * 初始化带头节点的链表
+ */
+ListNode* InitializeList() {
+    ListNode* head = (ListNode*)malloc(sizeof(ListNode));
+    if (head != NULL) {
+        head->data = 0;
+        head->next = NULL;
+    }
+    return head;
+}
+
+/**
+ * 链表顺序查找
+ */
+ListNode* SequentialSearch(ListNode* head, int value) {
+    ListNode* current = head->next;
+    while (current != NULL) {
+        if (current->data == value) {
+            return current;
+        }
+        current = current->next;
+    }
+    return NULL;
+}
+
+int main() {
+    // 初始化链表
+    ListNode* head = InitializeList();
+    if (head == NULL) {
+        perror("InitializeList failed");
+        return 1;
+    }
+
+    // 插入节点：1 -> 2 -> 3
+    ListNode* node1 = (ListNode*)malloc(sizeof(ListNode));
+    ListNode* node2 = (ListNode*)malloc(sizeof(ListNode));
+    ListNode* node3 = (ListNode*)malloc(sizeof(ListNode));
+    node1->data = 1;
+    node1->next = node2;
+    node2->data = 2;
+    node2->next = node3;
+    node3->data = 3;
+    node3->next = NULL;
+    head->next = node1;
+
+    // 查找值为2的节点
+    int target = 2;
+    ListNode* result = SequentialSearch(head, target);
+    if (result != NULL) {
+        printf("找到值为%d的节点\n", result->data);
+    } else {
+        printf("未找到值为%d的节点\n", target);
+    }
+
+    // 释放内存（简化版，实际需遍历释放所有节点）
+    free(node3);
+    free(node2);
+    free(node1);
+    free(head);
+    return 0;
+}
+```
+
+### 4. 算法分析
+#### 时间复杂度
+- **查找成功**：假设表长为n，每个元素查找概率相等（均为1/n），定位第i个元素需比较n-i+1次，平均查找长度：
+  $$ASL_{成功} = \sum_{i=1}^n P_i \times C_i = \frac{1}{n} \sum_{i=1}^n (n-i+1) = \frac{n+1}{2}$$
+- **查找失败**：需遍历所有n个元素（带哨兵时需n+1次比较），时间复杂度为O(n)。
+整体时间复杂度：O(n)。
+
+#### 空间复杂度
+- 基础实现：仅使用常数级临时变量，空间复杂度O(1)；
+- 带哨兵实现：利用顺序表自身的下标0位置，无额外空间开销，空间复杂度仍为O(1)。
+
+### 5. 顺序查找优缺点总结
+| 优点 | 缺点 |
+|------|------|
+| 算法逻辑简单，实现成本低 | 平均查找长度大，效率低（n较大时性能差） |
+| 对存储结构无要求（顺序表/链表均可） | 最坏情况下需遍历所有元素 |
+| 对元素有序性无要求（有序/无序均可） | 链表查找时无法随机访问，只能顺序遍历 |
+| 是链表唯一可用的查找方式 | - |
+
+## 二、折半查找（二分查找）（Binary Search）
+### 1. 概要
+折半查找又称二分查找，是针对**有序顺序表**的高效查找算法。核心原理是“分治思想”：通过不断缩小查找区间（每次折半），将查找范围减半，直至找到目标或确定不存在。
+
+### 2. 查找过程
+1. 初始化查找区间：左边界`left=0`，右边界`right=n-1`（n为表长）；
+2. 计算区间中间位置`mid=(left+right)/2`；
+3. 比较中间元素与目标值：
+   - 若相等，查找成功，返回mid；
+   - 若中间元素 < 目标值，目标在右半区间，更新`left=mid+1`；
+   - 若中间元素 > 目标值，目标在左半区间，更新`right=mid-1`；
+4. 重复步骤2-3，直到`left>right`（区间为空，查找失败）。
+
+### 3. 算法实现
+#### (1) 递归实现折半查找
+```cpp
+/**
+ * 递归版折半查找
+ * @param arr 有序数组（升序）
+ * @param left 左边界
+ * @param right 右边界
+ * @param target 目标值
+ * @return 找到返回下标，未找到返回-1
+ */
+int binarySearchRecursive(int arr[], int left, int right, int target) {
+    // 区间为空，查找失败
+    if (left > right) {
+        return -1;
+    }
+    // 计算中间位置（避免(left+right)溢出，也可写为left + (right-left)/2）
+    int mid = (left + right) / 2;
+    if (arr[mid] == target) {
+        // 找到目标
+        return mid;
+    } else if (arr[mid] < target) {
+        // 目标在右半区间，递归查找
+        return binarySearchRecursive(arr, mid + 1, right, target);
+    } else {
+        // 目标在左半区间，递归查找
+        return binarySearchRecursive(arr, left, mid - 1, target);
+    }
+}
+```
+
+#### (2) 迭代实现折半查找
+```cpp
+/**
+ * 迭代版折半查找
+ * @param arr 有序数组（升序）
+ * @param n 数组长度
+ * @param target 目标值
+ * @return 找到返回下标，未找到返回-1
+ */
+int binarySearchIterative(int arr[], int n, int target) {
+    int left = 0;
+    int right = n - 1;
+    while (left <= right) {
+        int mid = left + (right - left) / 2; // 避免溢出
+        if (arr[mid] == target) {
+            return mid;
+        } else if (arr[mid] < target) {
+            left = mid + 1;
+        } else {
+            right = mid - 1;
+        }
+    }
+    // 查找失败
+    return -1;
+}
+```
+
+#### (3) 完整代码示例
+```cpp
+#include <stdio.h>
+
+/**
+ * 递归版折半查找
+ */
+int binarySearchRecursive(int arr[], int left, int right, int target) {
+    if (left > right) {
+        return -1;
+    }
+    int mid = left + (right - left) / 2;
+    if (arr[mid] == target) {
+        return mid;
+    } else if (arr[mid] < target) {
+        return binarySearchRecursive(arr, mid + 1, right, target);
+    } else {
+        return binarySearchRecursive(arr, left, mid - 1, target);
+    }
+}
+
+/**
+ * 迭代版折半查找
+ */
+int binarySearchIterative(int arr[], int n, int target) {
+    int left = 0;
+    int right = n - 1;
+    while (left <= right) {
+        int mid = left + (right - left) / 2;
+        if (arr[mid] == target) {
+            return mid;
+        } else if (arr[mid] < target) {
+            left = mid + 1;
+        } else {
+            right = mid - 1;
+        }
+    }
+    return -1;
+}
+
+int main() {
+    // 有序数组（升序）
+    int arr[] = {1, 3, 5, 7, 9, 11, 13, 15, 17, 19};
+    int n = sizeof(arr) / sizeof(arr[0]);
+    int target = 7;
+
+    // 测试递归版
+    int resRec = binarySearchRecursive(arr, 0, n - 1, target);
+    if (resRec != -1) {
+        printf("递归查找：目标%d在下标%d位置\n", target, resRec);
+    } else {
+        printf("递归查找：未找到目标%d\n", target);
+    }
+
+    // 测试迭代版
+    int resIter = binarySearchIterative(arr, n, target);
+    if (resIter != -1) {
+        printf("迭代查找：目标%d在下标%d位置\n", target, resIter);
+    } else {
+        printf("迭代查找：未找到目标%d\n", target);
+    }
+
+    return 0;
+}
+```
+
+### 4. 例题演示
+**题目**：在有序表`[1, 3, 5, 7, 9, 11, 13, 15, 17, 19]`中查找关键字8，描述查找过程。
+**查找过程**：
+1. 初始区间：left=0，right=9 → mid=(0+9)/2=4 → arr[4]=9 > 8 → 右边界更新为right=3；
+2. 新区间：left=0，right=3 → mid=(0+3)/2=1 → arr[1]=3 < 8 → 左边界更新为left=2；
+3. 新区间：left=2，right=3 → mid=(2+3)/2=2 → arr[2]=5 < 8 → 左边界更新为left=3；
+4. 新区间：left=3，right=3 → mid=3 → arr[3]=7 < 8 → 左边界更新为left=4；
+5. 此时left=4 > right=3，区间为空，查找失败。
+
+### 5. 算法分析（含判定树概念）
+#### 判定树定义
+折半查找的过程可通过“判定树”可视化：
+- 树的根节点为初始查找区间的中间元素；
+- 左子树为左半区间的查找过程，右子树为右半区间的查找过程；
+- 圆形节点为“查找成功”节点，方形节点为“查找失败”节点。
+
+#### 时间复杂度
+- 判定树的深度为$\lfloor log_2n \rfloor + 1$（n为表长）；
+- 查找成功时，比较次数不超过判定树深度，平均查找长度：
+  $$ASL_{成功} \approx log_2(n+1) - 1$$
+- 查找失败时，比较次数也不超过判定树深度；
+- 整体时间复杂度：O(log n)。
+
+#### 空间复杂度
+- 迭代版：仅使用常数级变量，空间复杂度O(1)；
+- 递归版：递归调用栈深度为判定树深度，空间复杂度O(log n)。
+
+### 6. 折半查找优缺点总结
+| 优点 | 缺点 |
+|------|------|
+| 查找效率高，时间复杂度O(log n)，远优于顺序查找 | 仅适用于**有序顺序表**，无法用于链表 |
+| 比较次数少，适合大规模数据查找 | 对有序性要求严格，插入/删除元素需移动大量数据，维护成本高 |
+| 迭代版实现无额外空间开销 | 数据量较小时，优势不明显（递归版还会有栈开销） |
+
+## 三、分块查找（索引顺序查找）（Blocking Search）
+### 1. 概要
+分块查找又称索引顺序查找，结合了顺序查找和折半查找的优点：
+- 将线性表划分为若干“块”，块内元素无序，块间元素有序（如第1块最大值 < 第2块所有元素）；
+- 建立“索引表”：每个索引项包含对应块的“最大关键字”和“块起始位置”，索引表按关键字有序；
+- 查找时先查索引表确定块，再在块内顺序查找。
+
+### 2. 查找过程
+1. **索引表查找**：根据目标值，在有序的索引表中查找所属块（可顺序/折半查找）；
+2. **块内查找**：在确定的块中，通过顺序查找匹配目标值；
+3. 若块内找到则成功，否则失败。
+
+### 3. 例题演示
+**题目**：已知线性表`[8, 14, 6, 9, 10, 22, 34, 18, 19, 27, 30]`，分块为：
+- 块1：[8,14,6,9,10]（最大关键字10，起始位置0）；
+- 块2：[22,34,18,19,27]（最大关键字34，起始位置5）；
+- 块3：[30]（最大关键字30，起始位置10）；
+索引表为：`[(10,0), (34,5), (30,10)]`（注：块间需有序，此处块3最大30 < 块2最大34，符合要求）。
+**查找目标27的过程**：
+1. 索引表查找：27 < 34 且 27 > 10 → 确定在块2（起始位置5）；
+2. 块内查找：遍历块2`[22,34,18,19,27]` → 找到27，位置为5+4=9；
+3. 查找成功，返回下标9。
+
+### 4. 算法分析
+#### 平均查找长度（ASL）
+分块查找的平均查找长度 = 索引表平均查找长度（Lb） + 块内平均查找长度（Lw）：
+$$ASL = Lb + Lw$$
+- 若表长为n，均匀分块为b块，每块s个元素（n = b×s）；
+- 索引表顺序查找：$Lb = \frac{b+1}{2}$，块内顺序查找：$Lw = \frac{s+1}{2}$ → $ASL = \frac{b+1}{2} + \frac{s+1}{2}$；
+- 当$s = \sqrt{n}$时，ASL取最小值$\sqrt{n} + 1$。
+
+#### 时间复杂度
+- 索引表顺序查找 + 块内顺序查找：O($\sqrt{n}$)；
+- 索引表折半查找 + 块内顺序查找：O(log b + s) ≈ O(log n)。
+
+#### 空间复杂度
+需额外存储索引表，索引表长度为块数b，空间复杂度O(b)（b远小于n）。
+
+### 5. 分块查找的优缺点总结
+| 优点 | 缺点 |
+|------|------|
+| 结合顺序查找和折半查找的优势，效率介于两者之间 | 需额外建立索引表，增加空间开销 |
+| 块内元素无序，插入/删除无需移动大量数据，维护成本低 | 索引表需有序，块间有序性需保证 |
+| 适用于大规模、动态变化的线性表 | 块大小选择影响效率，需合理分块 |
+| 可并行查找（多块同时查找） | 最坏情况下效率接近顺序查找 |
+
+## 四、总结
+### 三种查找算法核心对比
+| 特性         | 顺序查找               | 折半查找               | 分块查找               |
+|--------------|------------------------|------------------------|------------------------|
+| 平均查找长度 | 最大（(n+1)/2）        | 最小（log₂n）          | 中间（√n + 1）         |
+| 表结构要求   | 有序/无序均可          | 必须有序               | 块间有序、块内无序     |
+| 存储结构     | 顺序表/链表均可        | 仅有序顺序表           | 顺序表/链表均可        |
+| 时间复杂度   | O(n)                   | O(log n)               | O(√n)                  |
+| 适用场景     | 小数据量、无序表、链表 | 大数据量、有序静态表   | 大数据量、动态变化表   |
+
+### 核心结论
+1. 顺序查找是基础，通用性最强，但效率最低，适合小数据量或无序场景；
+2. 折半查找效率最高，但仅适用于有序顺序表，维护成本高；
+3. 分块查找兼顾效率和灵活性，是大规模动态表的优选；
+4. 实际应用中需根据“数据量、有序性、动态性”选择算法：
+   - 小数据量/无序/链表 → 顺序查找；
+   - 大数据量/有序/静态 → 折半查找；
+   - 大数据量/动态/可分块 → 分块查找。

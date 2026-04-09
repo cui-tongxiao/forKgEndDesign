@@ -1,0 +1,50 @@
+{
+  "relation_types": [
+    "analogous-to",
+    "based-on",
+    "contains",
+    "defined-in",
+    "depends-on",
+    "example-of",
+    "has-property",
+    "invented-by",
+    "is-a",
+    "not-used-in",
+    "output-of",
+    "produces",
+    "proposed-by",
+    "used-in"
+  ],
+  "relation_to_id": {
+    "analogous-to": 0,
+    "based-on": 1,
+    "contains": 2,
+    "defined-in": 3,
+    "depends-on": 4,
+    "example-of": 5,
+    "has-property": 6,
+    "invented-by": 7,
+    "is-a": 8,
+    "not-used-in": 9,
+    "output-of": 10,
+    "produces": 11,
+    "proposed-by": 12,
+    "used-in": 13
+  },
+  "id_to_relation": {
+    "0": "analogous-to",
+    "1": "based-on",
+    "2": "contains",
+    "3": "defined-in",
+    "4": "depends-on",
+    "5": "example-of",
+    "6": "has-property",
+    "7": "invented-by",
+    "8": "is-a",
+    "9": "not-used-in",
+    "10": "output-of",
+    "11": "produces",
+    "12": "proposed-by",
+    "13": "used-in"
+  }
+}

@@ -1,0 +1,74 @@
+# 代码-实体关联映射文件
+# 格式：关联ID | 实体名称 | 实体类型 | 代码类型 | 描述
+# 用于建立代码片段与知识图谱实体之间的关联关系
+
+# ========== 算法类 (Algo-*) ==========
+# 格式：Algo-{算法名}-{变体/版本}
+Algo-QuickSort | 快速排序 | 高级算法 | algo_implementation | 快速排序算法实现
+Algo-QuickSort-Partition | 划分操作 | 高级算法 | function | 快速排序的一趟划分操作
+Algo-QuickSort-QSort | 递归排序 | 高级算法 | function | 快速排序的递归排序主体
+Algo-SimpleSelectSort | 简单选择排序 | 高级算法 | algo_implementation | 简单选择排序算法实现
+Algo-BinaryInsertionSort | 折半插入排序 | 基础算法 | algo_implementation | 折半插入排序算法实现
+Algo-ShellSort | 希尔排序 | 高级算法 | algo_implementation | 希尔排序算法实现
+Algo-BubbleSort | 冒泡排序 | 基础算法 | algo_implementation | 冒泡排序算法实现
+Algo-RadixSort | 基数排序 | 高级算法 | algo_implementation | 基数排序算法实现
+Algo-RadixSort-Distribute | 分配操作 | 高级算法 | function | 基数排序的分配操作
+Algo-RadixSort-Collect | 收集操作 | 高级算法 | function | 基数排序的收集操作
+Algo-HeapSort | 堆排序 | 高级算法 | algo_implementation | 堆排序算法实现
+Algo-HeapSort-HeapAdjust | 堆调整 | 高级算法 | function | 堆排序的筛选法调整操作
+Algo-HeapSort-CreatHeap | 建初堆 | 高级算法 | function | 堆排序的建初堆操作
+Algo-MergeSort | 归并排序 | 高级算法 | algo_implementation | 归并排序算法实现
+Algo-MergeSort-Merge | 归并操作 | 高级算法 | function | 归并排序的归并操作
+Algo-MergeSort-MSort | 递归归并 | 高级算法 | function | 归并排序的递归归并主体
+Algo-SequentialSearch | 顺序查找 | 基础算法 | algo_implementation | 顺序查找算法实现
+Algo-SequentialSearch_Sentinel | 带监视哨顺序查找 | 基础算法 | algo_implementation | 带监视哨的顺序查找算法实现
+Algo-BinarySearch | 折半查找 | 基础算法 | algo_implementation | 折半查找算法实现
+Algo-BST_Delete | 二叉排序树删除 | 基础算法 | algo_implementation | 二叉排序树删除操作实现
+Algo-TopologicalSort | 拓扑排序 | 图算法 | algo_implementation | 拓扑排序算法实现
+Algo-CriticalPath | 关键路径 | 图算法 | algo_implementation | 关键路径算法实现
+Algo-MatrixMultiply | 矩阵乘法 | 基础算法 | algo_implementation | n阶矩阵乘积算法
+Algo-ConstantOrder | 常量阶算法 | 基础算法 | code_block | 常量阶时间复杂度示例
+Algo-LinearOrder | 线性阶算法 | 基础算法 | code_block | 线性阶时间复杂度示例
+Algo-SquareOrder | 平方阶算法 | 基础算法 | code_block | 平方阶时间复杂度示例
+Algo-CubeOrder | 立方阶算法 | 基础算法 | code_block | 立方阶时间复杂度示例
+Algo-LogOrder | 对数阶算法 | 基础算法 | code_block | 对数阶时间复杂度示例
+Algo-ArrayReverse-InPlace | 原地数组逆序 | 基础算法 | code_block | 原地数组逆序算法（空间复杂度O(1)）
+Algo-ArrayReverse-AuxArray | 辅助数组逆序 | 基础算法 | code_block | 使用辅助数组的逆序算法（空间复杂度O(n)）
+Algo-SelectionSort-LinkList | 单链表简单选择排序 | 高级算法 | algo_implementation | 单链表上的简单选择排序
+Algo-BidirectionalBubbleSort-DoubleLinkList | 双向链表双向冒泡排序 | 高级算法 | algo_implementation | 双向链表上的双向冒泡排序
+Algo-ThreeColorSort | 三颜色排序 | 高级算法 | algo_implementation | 三颜色砾石的一次遍历排序
+Algo-NegativePositiveSort | 负值前置排序 | 高级算法 | algo_implementation | 负值记录前置的线性时间排序
+Algo-QuickSearch | 快速查找 | 基础算法 | algo_implementation | 基于快速排序思想的快速查找算法
+Algo-CountSort | 计数排序 | 高级算法 | algo_implementation | 计数排序算法实现
+
+# ========== 抽象数据类型类 (ADT-*) ==========
+# 格式：ADT-{类型名}
+ADT-Complex | 复数 | 核心概念 | algo_implementation | 复数的抽象数据类型定义和实现
+ADT-List | 线性表 | 线性结构 | algo_implementation | 线性表的抽象数据类型定义
+ADT-List-Img | 线性表(图片版) | 线性结构 | algo_implementation | 图片版线性表抽象数据类型定义
+
+# ========== 语法规则类 (Syntax-*) ==========
+# 格式：Syntax-{规则名}
+Syntax-Predefine | 预定义常量及类型 | 核心概念 | code_block | 类C语言预定义常量及类型语法规则
+Syntax-DataStructure | 数据结构表示 | 核心概念 | code_block | 数据结构的存储结构表示语法规则
+Syntax-Function | 函数定义格式 | 核心概念 | code_block | 基本操作的算法函数描述格式
+Syntax-Memory | 内存动态分配 | 核心概念 | code_block | 内存的动态分配与释放语法规则
+Syntax-Assignment | 赋值语句 | 核心概念 | code_block | 多种赋值语句语法规则
+Syntax-Selection | 选择语句 | 核心概念 | code_block | 条件语句和开关语句语法规则
+Syntax-Loop | 循环语句 | 核心概念 | code_block | for、while、do-while循环语句语法规则
+Syntax-End | 结束语句 | 核心概念 | code_block | 函数结束、case结束、异常结束语句语法规则
+Syntax-IO | 输入输出语句 | 核心概念 | code_block | C++流式输入输出语句语法规则
+Syntax-BasicFunc | 常用函数 | 核心概念 | code_block | 求最大值、最小值等常用函数语法规则
+
+# ========== 算法分析类 (Algo-Analysis-*) ==========
+Algo-Analysis-1 | 算法分析示例1 | 核心概念 | code_block | 算法时间复杂度分析示例1
+Algo-Analysis-2 | 算法分析示例2 | 核心概念 | code_block | 算法时间复杂度分析示例2
+Algo-Analysis-3 | 算法分析示例3 | 核心概念 | code_block | 算法时间复杂度分析示例3
+Algo-Analysis-4 | 算法分析示例4 | 核心概念 | code_block | 算法时间复杂度分析示例4
+Algo-Analysis-Img-5 | 算法分析示例5(图片版) | 核心概念 | code_block | 图片版嵌套循环时间复杂度分析示例
+Algo-Analysis-Img-6 | 算法分析示例6(图片版) | 核心概念 | code_block | 图片版对数阶循环时间复杂度分析示例
+
+# ========== 重复示例类 (Algo-*-Dup*) ==========
+Algo-ConstantOrder-Dup2 | 常量阶算法(重复) | 基础算法 | code_block | 重复的常量阶时间复杂度示例
+Algo-LinearOrder-Dup2 | 线性阶算法(重复) | 基础算法 | code_block | 重复的线性阶时间复杂度示例
+Algo-SquareOrder-Dup2 | 平方阶算法(重复) | 基础算法 | code_block | 重复的平方阶时间复杂度示例

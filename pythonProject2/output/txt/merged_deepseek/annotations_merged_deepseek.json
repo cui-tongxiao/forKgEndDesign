@@ -1,0 +1,689 @@
+{
+  "metadata": {
+    "dataset_name": "merged_deepseek_auto",
+    "description": "基于 experimentData/annotations 词典 + 规则/DeepSeek，对 merged_deepseek 按节标注",
+    "source_dir": "D:\\code\\EndDesign\\pythonProject2\\output\\txt\\merged_deepseek",
+    "reference_annotations": "D:\\code\\EndDesign\\pythonProject2\\experimentData\\annotations.json",
+    "reference_triple_count": 251,
+    "mode": "hybrid",
+    "llm_max_chars": 6000,
+    "llm_max_sections": 20,
+    "min_section_chars": 80,
+    "workers": 2,
+    "total_sections_with_content": 13,
+    "total_entities": 112,
+    "total_relations": 30,
+    "sections_skipped_short": 4,
+    "llm_section_errors": 0
+  },
+  "annotations": {
+    "ahaAlgorithm_full.txt::ahaAlgorithm_page001": {
+      "entities": [
+        {
+          "text": "Dijkstra",
+          "type": "算法"
+        },
+        {
+          "text": "快速排序",
+          "type": "排序算法"
+        },
+        {
+          "text": "深度",
+          "type": "性能指标"
+        },
+        {
+          "text": "路径",
+          "type": "核心概念"
+        },
+        {
+          "text": "并查集",
+          "type": "数据结构"
+        },
+        {
+          "text": "Bellman-Ford",
+          "type": "算法"
+        },
+        {
+          "text": "深度优先",
+          "type": "遍历算法"
+        },
+        {
+          "text": "广度优先",
+          "type": "遍历算法"
+        },
+        {
+          "text": "最短路径",
+          "type": "核心概念"
+        },
+        {
+          "text": "啊哈!算法",
+          "type": "课程"
+        }
+      ],
+      "relations": []
+    },
+    "ahaAlgorithm_full.txt::ahaAlgorithm_page005": {
+      "entities": [
+        {
+          "text": "算法",
+          "type": "算法"
+        },
+        {
+          "text": "算法书",
+          "type": "课程"
+        }
+      ],
+      "relations": []
+    },
+    "ahaAlgorithm_full.txt::ahaAlgorithm_page004": {
+      "entities": [
+        {
+          "text": "ISBN",
+          "type": "核心概念"
+        },
+        {
+          "text": "深度",
+          "type": "性能指标"
+        },
+        {
+          "text": "队列",
+          "type": "线性结构"
+        },
+        {
+          "text": "遍历",
+          "type": "基本操作"
+        },
+        {
+          "text": "链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "路径",
+          "type": "核心概念"
+        },
+        {
+          "text": "排序",
+          "type": "基本操作"
+        },
+        {
+          "text": "定价",
+          "type": "核心概念"
+        },
+        {
+          "text": "并查集",
+          "type": "数据结构"
+        },
+        {
+          "text": "排序",
+          "type": "排序算法"
+        },
+        {
+          "text": "枚举",
+          "type": "算法策略"
+        },
+        {
+          "text": "深度优先搜索",
+          "type": "遍历算法"
+        },
+        {
+          "text": "广度优先搜索",
+          "type": "遍历算法"
+        },
+        {
+          "text": "图的遍历",
+          "type": "遍历算法"
+        },
+        {
+          "text": "最短路径算法",
+          "type": "算法"
+        },
+        {
+          "text": "最小生成树算法",
+          "type": "算法"
+        },
+        {
+          "text": "割点与割边算法",
+          "type": "算法"
+        },
+        {
+          "text": "二分图的最大匹配算法",
+          "type": "算法"
+        }
+      ],
+      "relations": []
+    },
+    "ahaAlgorithm_full.txt::ahaAlgorithm_page007": {
+      "entities": [
+        {
+          "text": "深度",
+          "type": "性能指标"
+        },
+        {
+          "text": "队列",
+          "type": "线性结构"
+        },
+        {
+          "text": "遍历",
+          "type": "基本操作"
+        },
+        {
+          "text": "路径",
+          "type": "核心概念"
+        },
+        {
+          "text": "排序",
+          "type": "基本操作"
+        },
+        {
+          "text": "队列",
+          "type": "数据结构"
+        },
+        {
+          "text": "并查集",
+          "type": "数据结构"
+        },
+        {
+          "text": "排序",
+          "type": "排序算法"
+        },
+        {
+          "text": "枚举",
+          "type": "算法策略"
+        },
+        {
+          "text": "深度和广度优先搜索",
+          "type": "遍历算法"
+        },
+        {
+          "text": "图上的遍历",
+          "type": "遍历算法"
+        },
+        {
+          "text": "最短路径算法",
+          "type": "算法"
+        },
+        {
+          "text": "最小生成树算法",
+          "type": "算法"
+        },
+        {
+          "text": "割点与割边算法",
+          "type": "算法"
+        },
+        {
+          "text": "二分图的最大匹配算法",
+          "type": "算法"
+        },
+        {
+          "text": "算法",
+          "type": "核心概念"
+        }
+      ],
+      "relations": []
+    },
+    "ahaAlgorithm_full.txt::ahaAlgorithm_page010": {
+      "entities": [
+        {
+          "text": "定价",
+          "type": "核心概念"
+        },
+        {
+          "text": "算法",
+          "type": "算法"
+        },
+        {
+          "text": "算法帝国",
+          "type": "课程"
+        }
+      ],
+      "relations": []
+    },
+    "ahaAlgorithm_full.txt::ahaAlgorithm_page012": {
+      "entities": [
+        {
+          "text": "Dijkstra",
+          "type": "算法"
+        },
+        {
+          "text": "广度优先遍历",
+          "type": "遍历算法"
+        },
+        {
+          "text": "二叉树",
+          "type": "树形结构"
+        },
+        {
+          "text": "队列",
+          "type": "线性结构"
+        },
+        {
+          "text": "路径",
+          "type": "核心概念"
+        },
+        {
+          "text": "图的广度优先遍历",
+          "type": "遍历算法"
+        },
+        {
+          "text": "最短路径",
+          "type": "核心概念"
+        },
+        {
+          "text": "Floyd-Warshall",
+          "type": "算法"
+        },
+        {
+          "text": "Dijkstra算法",
+          "type": "算法"
+        },
+        {
+          "text": "Bellman-Ford",
+          "type": "算法"
+        },
+        {
+          "text": "优先队列",
+          "type": "数据结构"
+        },
+        {
+          "text": "并查集",
+          "type": "数据结构"
+        },
+        {
+          "text": "图的最小生成树",
+          "type": "核心概念"
+        },
+        {
+          "text": "图的割点",
+          "type": "核心概念"
+        },
+        {
+          "text": "图的割边",
+          "type": "核心概念"
+        },
+        {
+          "text": "二分图最大匹配",
+          "type": "核心概念"
+        }
+      ],
+      "relations": [
+        {
+          "subject": "广度优先遍历",
+          "predicate": "uses",
+          "object": "队列"
+        },
+        {
+          "subject": "Floyd-Warshall",
+          "predicate": "solves",
+          "object": "最短路径"
+        },
+        {
+          "subject": "Dijkstra算法",
+          "predicate": "solves",
+          "object": "最短路径"
+        },
+        {
+          "subject": "Bellman-Ford",
+          "predicate": "solves",
+          "object": "最短路径"
+        },
+        {
+          "subject": "广度优先遍历",
+          "predicate": "prerequisite-for",
+          "object": "最短路径"
+        }
+      ]
+    },
+    "ahaAlgorithm_full.txt::ahaAlgorithm_page014": {
+      "entities": [
+        {
+          "text": "排序",
+          "type": "基本操作"
+        },
+        {
+          "text": "桶排序",
+          "type": "排序算法"
+        },
+        {
+          "text": "排序",
+          "type": "核心概念"
+        },
+        {
+          "text": "排序算法",
+          "type": "算法"
+        }
+      ],
+      "relations": [
+        {
+          "subject": "桶排序",
+          "predicate": "is-a",
+          "object": "排序算法"
+        }
+      ]
+    },
+    "ahaAlgorithm_full.txt::ahaAlgorithm_page011": {
+      "entities": [
+        {
+          "text": "深度优先遍历",
+          "type": "遍历算法"
+        },
+        {
+          "text": "冒泡排序",
+          "type": "排序算法"
+        },
+        {
+          "text": "快速排序",
+          "type": "排序算法"
+        },
+        {
+          "text": "深度",
+          "type": "性能指标"
+        },
+        {
+          "text": "队列",
+          "type": "线性结构"
+        },
+        {
+          "text": "遍历",
+          "type": "基本操作"
+        },
+        {
+          "text": "链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "排序",
+          "type": "基本操作"
+        },
+        {
+          "text": "桶排序",
+          "type": "排序算法"
+        },
+        {
+          "text": "模拟链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "深度优先搜索",
+          "type": "算法策略"
+        },
+        {
+          "text": "广度优先搜索",
+          "type": "算法策略"
+        },
+        {
+          "text": "图的深度优先遍历",
+          "type": "遍历算法"
+        },
+        {
+          "text": "排序",
+          "type": "课程"
+        },
+        {
+          "text": "栈、队列、链表",
+          "type": "课程"
+        },
+        {
+          "text": "枚举",
+          "type": "课程"
+        },
+        {
+          "text": "搜索",
+          "type": "课程"
+        },
+        {
+          "text": "图的遍历",
+          "type": "课程"
+        }
+      ],
+      "relations": [
+        {
+          "subject": "快速排序",
+          "predicate": "optimizes",
+          "object": "冒泡排序"
+        },
+        {
+          "subject": "冒泡排序",
+          "predicate": "applied-in",
+          "object": "排序"
+        },
+        {
+          "subject": "快速排序",
+          "predicate": "applied-in",
+          "object": "排序"
+        },
+        {
+          "subject": "快速排序",
+          "predicate": "time-complexity-compare",
+          "object": "冒泡排序"
+        },
+        {
+          "subject": "排序",
+          "predicate": "contains",
+          "object": "桶排序"
+        },
+        {
+          "subject": "排序",
+          "predicate": "contains",
+          "object": "冒泡排序"
+        },
+        {
+          "subject": "排序",
+          "predicate": "contains",
+          "object": "快速排序"
+        },
+        {
+          "subject": "栈、队列、链表",
+          "predicate": "contains",
+          "object": "队列"
+        },
+        {
+          "subject": "栈、队列、链表",
+          "predicate": "contains",
+          "object": "链表"
+        },
+        {
+          "subject": "栈、队列、链表",
+          "predicate": "contains",
+          "object": "模拟链表"
+        },
+        {
+          "subject": "搜索",
+          "predicate": "contains",
+          "object": "深度优先搜索"
+        },
+        {
+          "subject": "搜索",
+          "predicate": "contains",
+          "object": "广度优先搜索"
+        },
+        {
+          "subject": "图的遍历",
+          "predicate": "contains",
+          "object": "图的深度优先遍历"
+        }
+      ]
+    },
+    "ahaAlgorithm_full.txt::ahaAlgorithm_page015": {
+      "entities": [
+        {
+          "text": "初始化",
+          "type": "基本操作"
+        },
+        {
+          "text": "数组",
+          "type": "存储结构"
+        },
+        {
+          "text": "下标",
+          "type": "核心概念"
+        },
+        {
+          "text": "排序",
+          "type": "基本操作"
+        },
+        {
+          "text": "数组",
+          "type": "数据结构"
+        },
+        {
+          "text": "排序",
+          "type": "核心概念"
+        }
+      ],
+      "relations": []
+    },
+    "ahaAlgorithm_full.txt::ahaAlgorithm_page016": {
+      "entities": [
+        {
+          "text": "初始化",
+          "type": "基本操作"
+        }
+      ],
+      "relations": []
+    },
+    "ahaAlgorithm_full.txt::ahaAlgorithm_page017": {
+      "entities": [
+        {
+          "text": "排序",
+          "type": "基本操作"
+        },
+        {
+          "text": "计数",
+          "type": "基本操作"
+        },
+        {
+          "text": "桶排序",
+          "type": "排序算法"
+        }
+      ],
+      "relations": []
+    },
+    "ahaAlgorithm_full.txt::ahaAlgorithm_page018": {
+      "entities": [
+        {
+          "text": "时间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "数组",
+          "type": "存储结构"
+        },
+        {
+          "text": "排序",
+          "type": "基本操作"
+        },
+        {
+          "text": "计数",
+          "type": "基本操作"
+        },
+        {
+          "text": "桶排序",
+          "type": "排序算法"
+        },
+        {
+          "text": "时间复杂度",
+          "type": "复杂度"
+        }
+      ],
+      "relations": [
+        {
+          "subject": "计数",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "桶排序",
+          "predicate": "uses",
+          "object": "数组"
+        },
+        {
+          "subject": "桶排序",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        }
+      ]
+    },
+    "ahaAlgorithm_full.txt::ahaAlgorithm_page019": {
+      "entities": [
+        {
+          "text": "O(m+n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "时间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "冒泡排序",
+          "type": "排序算法"
+        },
+        {
+          "text": "比较",
+          "type": "基本操作"
+        },
+        {
+          "text": "排序",
+          "type": "基本操作"
+        },
+        {
+          "text": "桶排序",
+          "type": "排序算法"
+        },
+        {
+          "text": "空间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "排序算法",
+          "type": "算法"
+        },
+        {
+          "text": "算法",
+          "type": "核心概念"
+        }
+      ],
+      "relations": [
+        {
+          "subject": "冒泡排序",
+          "predicate": "applied-in",
+          "object": "排序"
+        },
+        {
+          "subject": "桶排序",
+          "predicate": "is-a",
+          "object": "排序算法"
+        },
+        {
+          "subject": "冒泡排序",
+          "predicate": "is-a",
+          "object": "排序算法"
+        },
+        {
+          "subject": "排序算法",
+          "predicate": "is-a",
+          "object": "算法"
+        },
+        {
+          "subject": "桶排序",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "桶排序",
+          "predicate": "has-property",
+          "object": "空间复杂度"
+        },
+        {
+          "subject": "桶排序",
+          "predicate": "time-complexity-compare",
+          "object": "冒泡排序"
+        },
+        {
+          "subject": "桶排序",
+          "predicate": "space-complexity-compare",
+          "object": "冒泡排序"
+        }
+      ]
+    }
+  }
+}

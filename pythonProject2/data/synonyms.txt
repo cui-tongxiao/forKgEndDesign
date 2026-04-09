@@ -1,0 +1,1223 @@
+# 同义词表
+# 格式：标准名称 | 同义词1 | 同义词2 | ...
+# 用于实体名称归一化，统一实体表示
+
+# ========== 数据结构 ==========
+散列表 | 哈希表 | Hash表 | 哈希 | 散列
+线性表 | 顺序表 | 链表（当指代线性表时）
+栈 | 堆栈 | Stack
+队列 | 排队 | Queue
+串 | 字符串
+广义表 | 列表 | 线性表的推广 | LISP表
+列表 | 广义表 | LISP列表
+LISP | LISP语言 | 表处理语言
+原子 | atom | 原子元素 | 单个元素
+子表 | 子广义表 | 嵌套表
+空表 | 空广义表 | 空列表
+GetHead | 取表头 | 获取表头 | Head
+GetTail | 取表尾 | 获取表尾 | Tail
+表头 | 第一个元素 | 首元素
+表尾 | 剩余元素 | 除表头外的元素
+表结点 | 表节点 | 广义表结点
+原子结点 | 原子节点 | 原子元素结点
+头尾链表 | 头尾链表存储结构 | 头尾表示法
+扩展线性链表 | 扩展线性链表存储结构 | 扩展链表表示法
+GLNode | 广义表结点类型 | 广义表节点类型
+GList | 广义表类型 | 广义表指针类型
+ElemTag | 元素标志类型 | 标志类型
+ATOM | 原子标志 | 原子类型标志
+LIST | 列表标志 | 子表类型标志
+AtomType | 原子类型 | 原子值类型
+hp域 | 表头指针域 | 头指针域
+tp域 | 表尾指针域 | 尾指针域
+标志域 | tag域 | 标记域
+多层次结构 | 多层结构 | 嵌套结构
+递归的表 | 递归广义表 | 自引用表
+共享 | 共享引用 | 共享子表
+数组 | Array | 一维数组 | 多维数组 | n维数组（根据维度）
+数组元素 | 数组分量 | 数组项
+数组下标 | 下标 | 索引 | index
+维数 | 数组维数 | 维度数
+维界 | 数组维界 | 各维长度 | 维长度
+行序为主序 | 行序主序 | 以行序为主序 | 按行存储 | 行优先
+列序为主序 | 列序主序 | 以列序为主序 | 按列存储 | 列优先
+映像函数 | 映射函数 | 地址映射函数 | 存储位置函数
+基地址 | 基址 | 起始存储位置 | 起始地址 | LOC(0,0)
+基址 | 基地址 | 起始地址
+LOC | 存储位置 | 地址 | Location
+InitArray | 初始化数组 | 构造数组
+DestroyArray | 销毁数组 | 删除数组
+Value | 取值 | 获取数组元素值
+Assign | 赋值 | 设置数组元素值
+Array2 | 二维数组类型
+Array1 | 一维数组类型
+特殊矩阵 | 规律矩阵 | 规则矩阵
+对称矩阵 | 对称方阵 | n阶对称矩阵
+三角矩阵 | 三角方阵
+上三角矩阵 | 上三角方阵 | 上三角
+下三角矩阵 | 下三角方阵 | 下三角
+对角矩阵 | 对角方阵 | 带状矩阵
+三对角矩阵 | 三对角方阵 | 三对角带状矩阵
+稀疏矩阵 | 稀疏方阵
+主对角线 | 对角线 | 主对角
+下三角 | 下三角部分 | 下三角区域
+上三角 | 上三角部分 | 上三角区域
+压缩存储 | 压缩 | 压缩表示 | 压缩存储结构
+sa数组 | 压缩数组 | 一维压缩数组
+n阶矩阵 | n阶方阵 | n×n矩阵
+n阶对称矩阵 | n阶对称方阵
+n阶三角矩阵 | n阶三角方阵
+
+# ========== 广义表 ==========
+广义表 | 列表 | 线性表的推广 | LISP表
+列表 | 广义表 | LISP列表
+LISP | LISP语言 | 表处理语言
+原子 | atom | 原子元素 | 单个元素
+子表 | 子广义表 | 嵌套表
+空表 | 空广义表 | 空列表
+GetHead | 取表头 | 获取表头 | Head
+GetTail | 取表尾 | 获取表尾 | Tail
+表头 | 第一个元素 | 首元素
+表尾 | 剩余元素 | 除表头外的元素
+表结点 | 表节点 | 广义表结点
+原子结点 | 原子节点 | 原子元素结点
+头尾链表 | 头尾链表存储结构 | 头尾表示法
+扩展线性链表 | 扩展线性链表存储结构 | 扩展链表表示法
+GLNode | 广义表结点类型 | 广义表节点类型
+GList | 广义表类型 | 广义表指针类型
+ElemTag | 元素标志类型 | 标志类型
+ATOM | 原子标志 | 原子类型标志
+LIST | 列表标志 | 子表类型标志
+AtomType | 原子类型 | 原子值类型
+hp域 | 表头指针域 | 头指针域
+tp域 | 表尾指针域 | 尾指针域
+标志域 | tag域 | 标记域
+多层次结构 | 多层结构 | 嵌套结构
+递归的表 | 递归广义表 | 自引用表
+共享 | 共享引用 | 共享子表
+
+# ========== 树形结构 ==========
+树 | Tree | 树形结构 | 层次结构
+Tree | 树 | 树结构
+空树 | 空树结构 | 空树T
+根结点 | 根节点 | root | 根
+子树 | SubTree | 子树结构 | 子树集合
+SubTree | 子树 | 子树结构
+结点的度 | 节点度 | 结点的度数
+树的度 | 树的最大度 | 树度
+叶子 | 叶子结点 | 叶子节点 | 终端结点
+终端结点 | 叶子 | 叶子结点
+非终端结点 | 非终端节点 | 分支结点 | 内部结点
+分支结点 | 非终端结点 | 非叶子结点
+内部结点 | 非根非终端结点 | 内部节点
+双亲 | 父结点 | 父节点 | parent
+孩子 | 子结点 | 子节点 | child | children
+兄弟 | 兄弟结点 | 兄弟节点 | sibling
+祖先 | 祖先结点 | 祖先节点 | ancestor
+子孙 | 子孙结点 | 子孙节点 | descendant
+层次 | 层 | level | 层级
+堂兄弟 | 堂兄弟结点 | 堂兄弟节点 | cousin
+树的深度 | 树深度 | 树高度 | 深度 | 高度
+树的高度 | 树深度 | 树高度 | 深度 | 高度
+有序树 | 有序树结构
+无序树 | 无序树结构
+第一个孩子 | 最左孩子 | 第一个子结点
+最后一个孩子 | 最右孩子 | 最后一个子结点
+森林 | 树集合 | 树的集合 | Forest
+左子树 | 左子二叉树 | 左分支
+右子树 | 右子二叉树 | 右分支
+T1 | 第一棵子树 | 子树1
+T2 | 第二棵子树 | 子树2
+T3 | 第三棵子树 | 子树3
+T11 | 第一棵子树的第一个子树 | 子树1-1
+T12 | 第一棵子树的第二个子树 | 子树1-2
+嵌套集合 | 嵌套集合表示法 | 集合嵌套
+四入表示法 | 缩进表示法 | 目录表示法
+二叉树 | Binary Tree | 二叉结构
+Binary Tree | 二叉树 | 二叉结构
+满二叉树 | 满二叉结构 | 完全满二叉树
+完全二叉树 | 完全二叉结构 | 完全二叉树
+性质1 | 二叉树性质1 | 第i层最多结点数
+性质2 | 二叉树性质2 | 深度k最多结点数
+性质3 | 二叉树性质3 | 叶子结点与度为2结点关系
+性质4 | 完全二叉树性质4 | 完全二叉树深度
+性质5 | 完全二叉树性质5 | 完全二叉树结点关系
+n0 | 终端结点数 | 叶子结点数 | 度为0的结点数
+n1 | 度为1的结点数 | 单分支结点数
+n2 | 度为2的结点数 | 双分支结点数
+终端结点数 | n0 | 叶子结点数
+度为2的结点数 | n2 | 双分支结点数
+度为1的结点数 | n1 | 单分支结点数
+分支总数 | B | 分支数
+B | 分支总数 | 分支数
+层序编号 | 层序遍历编号 | 按层编号
+PARENT | 双亲函数 | 父结点函数
+LCHILD | 左孩子函数 | 左子结点函数
+RCHILD | 右孩子函数 | 右子结点函数
+SqBiTree | 顺序二叉树类型 | 顺序存储二叉树
+MAXTSIZE | 最大树大小 | 二叉树最大结点数
+TElemType | 树元素类型 | 二叉树元素类型
+顺序存储结构 | 顺序存储 | 数组存储
+链式存储结构 | 链式存储 | 链表存储
+二叉链表 | 二叉链式存储 | 二叉链表结构
+三叉链表 | 三叉链式存储 | 三叉链表结构
+BiTNode | 二叉树结点类型 | 二叉结点类型
+BiTree | 二叉树类型 | 二叉树指针类型
+lchild | 左孩子指针 | 左子树指针 | 左指针
+rchild | 右孩子指针 | 右子树指针 | 右指针
+空链域 | 空指针域 | 空链 | 空指针
+线索链表 | 线索二叉树链表 | 线索存储结构
+单支树 | 单分支树 | 链状树
+traversing binary tree | 遍历二叉树 | 二叉树遍历
+遍历二叉树 | traversing binary tree | 遍历树
+线性化 | 线性化过程 | 线性表示
+线性序列 | 线性排列 | 线性顺序
+DLR | 先序遍历 | 前序遍历 | 先根遍历
+LDR | 中序遍历 | 中根遍历
+LRD | 后序遍历 | 后根遍历
+先序遍历 | DLR | 前序遍历 | 先根遍历
+先根遍历 | 先序遍历 | DLR
+中序遍历 | LDR | 中根遍历
+中根遍历 | 中序遍历 | LDR
+后序遍历 | LRD | 后根遍历
+后根遍历 | 后序遍历 | LRD
+层序遍历 | 层次遍历 | 广度优先遍历
+层次遍历 | 层序遍历 | 广度优先遍历
+先序序列 | 先序遍历序列 | 前序序列
+中序序列 | 中序遍历序列
+后序序列 | 后序遍历序列
+前缀表示 | 前缀表达式 | 波兰式 | 前缀记法
+波兰式 | 前缀表示 | 前缀表达式
+中缀表示 | 中缀表达式 | 中缀记法
+后缀表示 | 后缀表达式 | 逆波兰式 | 后缀记法
+逆波兰式 | 后缀表示 | 后缀表达式
+表达式树 | 表达式二叉树 | expression tree
+InitExpTree | 初始化表达式树 | 创建表达式树
+CreateExpTree | 创建表达式树结点 | 建立表达式树结点
+EvaluateExpTree | 表达式树求值 | 计算表达式树
+EXPT栈 | 表达式树栈 | 表达式栈
+表达式树栈 | EXPT栈 | 表达式栈
+lvalue | 左值 | 左子树值
+rvalue | 右值 | 右子树值
+GetValue | 获取值 | 计算值
+theta | 运算符 | 操作符
+a | 左子树 | 第一个子树
+b | 右子树 | 第二个子树
+T | 树根 | 树指针
+ch | 字符 | 当前字符
+x | 临时变量 | 临时值
+中缀表达式 | 中缀式 | infix expression
+双目运算符 | 二元运算符 | binary operator
+运算符栈 | OPTR栈 | 操作符栈
+OPTR栈 | 运算符栈 | 操作符栈
+InitBiTree | 初始化二叉树 | 构造二叉树
+DestroyBiTree | 销毁二叉树 | 删除二叉树
+CreateBiTree | 创建二叉树 | 建立二叉树
+ClearBiTree | 清空二叉树 | 重置二叉树
+BiTreeEmpty | 判空 | 判断二叉树是否为空
+BiTreeDepth | 求二叉树深度 | 获取二叉树深度
+LeftChild | 左孩子 | 左子结点
+RightChild | 右孩子 | 右子结点
+LeftSibling | 左兄弟 | 左兄弟结点
+RightSibling | 右兄弟 | 右兄弟结点
+InsertChild | 插入子树 | 插入子结点
+DeleteChild | 删除子树 | 删除子结点
+PreOrderTraverse | 先序遍历 | 前序遍历
+InOrderTraverse | 中序遍历
+PostOrderTraverse | 后序遍历
+LevelOrderTraverse | 层序遍历 | 层次遍历
+InitTree | 初始化树 | 构造树
+DestroyTree | 销毁树 | 删除树
+CreateTree | 创建树 | 建立树
+ClearTree | 清空树 | 重置树
+TreeEmpty | 判空 | 判断树是否为空
+TreeDepth | 求树深度 | 获取树深度
+TraverseTree | 遍历树 | 访问树
+数据压缩 | 文件压缩 | 压缩技术
+等长编码 | 固定长度编码 | 定长编码
+不等长编码 | 变长编码 | 可变长度编码
+前缀编码 | 前缀码 | 无前缀编码
+编码前缀 | 编码的前缀 | 前缀码条件
+二进制编码 | 二进制码 | 0-1编码
+权值 | 权重 | 频率 | 出现次数
+左分支 | 左子树分支 | 左路径
+右分支 | 右子树分支 | 右路径
+叶子结点 | 叶子节点 | 终端结点
+路径 | 路径序列 | 从根到叶子的路径
+0序列 | 0的序列 | 左分支序列
+1序列 | 1的序列 | 右分支序列
+二叉排序树 | 二叉搜索树 | 二叉查找树 | BST
+平衡二叉树 | AVL树 | avl树
+哈夫曼树 | 赫夫曼树 | 最优树 | 最优二叉树
+最优树 | 最优二叉树 | 哈夫曼树
+最优二叉树 | 最优树 | 哈夫曼树
+路径 | 路径序列 | 从根到结点的路径
+路径长度 | 路径上的分支数 | 路径分支数
+树的路径长度 | 树路径长度 | 所有路径长度之和
+带权路径长度 | 加权路径长度 | WPL
+WPL | 带权路径长度 | 加权路径长度 | Weighted Path Length
+结点的带权路径长度 | 结点加权路径长度 | 权值×路径长度
+树的带权路径长度 | 树加权路径长度 | WPL
+权值 | 权重 | weight | 频率 | 出现次数
+w1 | 权值1 | 第一个权值
+w2 | 权值2 | 第二个权值
+wk | 权值k | 第k个权值
+lk | 路径长度k | 第k个路径长度
+哈夫曼算法 | 贪心算法 | 最优树构造算法
+HTNode | 哈夫曼树结点类型 | 哈夫曼树节点类型
+HuffmanTree | 哈夫曼树类型 | 哈夫曼树数组类型
+CreateHuffmanTree | 构造哈夫曼树 | 创建哈夫曼树
+Select | 选择函数 | 选择最小权值
+s1 | 第一个最小权值 | 最小权值1
+s2 | 第二个最小权值 | 最小权值2
+贪心算法 | 贪心法 | greedy algorithm
+前缀编码 | 前缀码 | 无前缀编码
+最优前缀编码 | 最优前缀码 | 最佳前缀编码
+HuffmanCode | 哈夫曼编码类型 | 哈夫曼编码表类型
+CreatHuffmanCode | 创建哈夫曼编码 | 生成哈夫曼编码
+HC | 编码表 | 哈夫曼编码表
+cd | 临时编码数组 | 编码临时数组
+start | 起始位置 | 编码起始位置
+c | 当前结点 | 当前字符下标
+f | 双亲结点 | 父结点下标
+编码 | 编码过程 | 文件编码
+译码 | 解码 | 文件译码
+编码表 | 哈夫曼编码表 | 前缀编码表
+前缀编码表 | 编码表 | 哈夫曼编码表
+HT | 哈夫曼树数组 | HuffmanTree数组
+HT的初态 | HT初始状态 | 哈夫曼树初态
+HT的终态 | HT终结状态 | 哈夫曼树终态
+weight | 权值 | 权重
+parent | 双亲 | 父结点下标
+lchild | 左孩子 | 左孩子下标
+rchild | 右孩子 | 右孩子下标
+i | 索引 | 下标
+m | 总结点数 | 2n-1
+n | 叶子结点数 | 字符数
+B树 | B减树 | B-树
+B+树 | B加树
+线索二叉树 | 二叉线索树 | Threaded Binary Tree
+Threaded Binary Tree | 线索二叉树 | 二叉线索树
+LTag | 左标志 | 左标志域
+RTag | 右标志 | 右标志域
+BiThrNode | 线索二叉树结点类型 | 线索二叉树节点类型
+BiThrTree | 线索二叉树类型 | 线索二叉树指针类型
+线索链表 | 线索存储结构 | 线索二叉树链表
+线索化 | 建立线索 | 构造线索
+中序线索化 | 中序遍历线索化 | 中序线索
+先序线索化 | 先序遍历线索化 | 先序线索
+后序线索化 | 后序遍历线索化 | 后序线索
+中序线索二叉树 | 中序线索树 | 中序线索化二叉树
+先序线索二叉树 | 先序线索树 | 先序线索化二叉树
+后序线索二叉树 | 后序线索树 | 后序线索化二叉树
+InThreading | 中序线索化子树 | 中序线索化函数
+InOrderThreading | 中序线索化 | 带头结点的中序线索化
+InOrderTraverse_Thr | 遍历中序线索二叉树 | 中序线索树遍历
+前驱 | 前驱结点 | predecessor
+后继 | 后继结点 | successor
+直接前驱 | 前驱 | 直接前驱结点
+直接后继 | 后继 | 直接后继结点
+pre | 前驱指针 | 前一个访问的结点
+p | 当前指针 | 当前访问的结点
+Thrt | 头结点指针 | 线索树头结点
+头结点 | 线索树头结点 | 双向线索链表头结点
+双向线索链表 | 双向线索 | 双向线索树
+递归遍历算法 | 递归算法 | 递归实现
+非递归遍历算法 | 非递归算法 | 迭代算法 | 非递归实现
+递归工作栈 | 递归栈 | 工作栈
+工作记录 | 栈记录 | 递归记录
+栈S | 栈 | 工作栈S
+根据遍历序列确定二叉树 | 由序列构造二叉树 | 序列重建二叉树
+先序序列 | 先序遍历序列 | 前序序列
+中序序列 | 中序遍历序列
+后序序列 | 后序遍历序列
+层次遍历序列 | 层序遍历序列 | 广度优先遍历序列
+CreateBiTree | 创建二叉树 | 建立二叉链表
+Copy | 复制二叉树 | 复制树
+Depth | 计算深度 | 求深度 | 二叉树深度
+NodeCount | 统计结点个数 | 计算结点数
+NewT | 新树 | 新二叉树
+统计叶结点个数 | 统计叶子结点个数 | 计算叶子数
+度为1的结点个数 | 单分支结点数 | 度为1的结点数
+度为2的结点个数 | 双分支结点数 | 度为2的结点数
+度为0的结点个数 | 叶子结点数 | 终端结点数
+完全二叉树 | 满二叉树（注意：满二叉树是完全二叉树的特殊情况）
+
+# ========== 图形结构 ==========
+图 | Graph | 图结构
+Graph | 图 | 图结构
+邻接矩阵 | Adjacency Matrix | AMGraph
+Adjacency Matrix | 邻接矩阵 | AMGraph
+AMGraph | 邻接矩阵类型 | 邻接矩阵图
+邻接表 | Adjacency List | ALGraph
+Adjacency List | 邻接表 | ALGraph
+ALGraph | 邻接表类型 | 邻接表图
+十字链表 | Orthogonal List | OLGraph
+Orthogonal List | 十字链表 | OLGraph
+OLGraph | 十字链表类型 | 十字链表图
+邻接多重表 | Adjacency Multilist | AMLGraph
+Adjacency Multilist | 邻接多重表 | AMLGraph
+AMLGraph | 邻接多重表类型 | 邻接多重表图
+ArcNode | 边结点类型 | 边节点类型
+VNode | 顶点结点类型 | 顶点节点类型
+AdjList | 邻接表类型 | 邻接表数组类型
+ArcBox | 弧结点类型 | 弧节点类型
+VexNode | 顶点结点类型 | 顶点节点类型
+EBox | 边结点类型 | 边节点类型
+VexBox | 顶点结点类型 | 顶点节点类型
+表头结点表 | 表头节点表 | 顶点表
+边表 | 边链表 | 边结点链表
+表头结点 | 表头节点 | 顶点结点
+边结点 | 边节点 | ArcNode
+逆邻接表 | 逆邻接链表 | 反向邻接表
+firstarc | 第一条边指针 | 首边指针
+nextarc | 下一条边指针 | 下一个边指针
+adjvex | 邻接点域 | 邻接顶点位置
+info | 信息域 | 边信息域
+tailvex | 尾域 | 弧尾位置
+headvex | 头域 | 弧头位置
+hlink | 弧头链 | 弧头相同链
+tlink | 弧尾链 | 弧尾相同链
+firstin | 第一条入弧 | 首入弧指针
+firstout | 第一条出弧 | 首出弧指针
+mark | 标志域 | 访问标记域
+ivex | 第一个顶点位置 | 第一个顶点索引
+jvex | 第二个顶点位置 | 第二个顶点索引
+ilink | 第一条边链 | 第一个顶点边链
+jlink | 第二条边链 | 第二个顶点边链
+firstedge | 第一条边 | 首边指针
+CreateUDN | 创建无向网 | 建立无向网
+CreateUDG | 创建无向图 | 建立无向图
+MaxInt | 极大值 | 最大值 | 32767
+MVNum | 最大顶点数 | 顶点数上限
+VerTexType | 顶点类型 | 顶点数据类型
+ArcType | 弧类型 | 边权值类型
+vexs | 顶点表 | 顶点数组
+arcs | 邻接矩阵 | 边矩阵
+vexnum | 顶点数 | 顶点个数
+arcnum | 边数 | 弧数 | 边的个数
+vertices | 顶点数组 | 顶点表
+xlist | 表头向量 | 顶点向量
+adjmulist | 邻接多重表 | 多重表数组
+edgenum | 边数 | 边的个数
+VisitIf | 访问标志类型 | 访问标记类型
+unvisited | 未访问 | 未访问过
+visited | 已访问 | 已访问过
+OtherInfo | 其他信息 | 边其他信息
+InfoType | 信息类型 | 边信息类型
+VertexType | 顶点类型 | 顶点数据类型
+w_ij | 边权值 | 边上的权值
+A[i][j] | 邻接矩阵元素 | 矩阵元素
+Garcs | 图的邻接矩阵 | 图的边矩阵
+对称边 | 对称弧 | 无向边对
+对称弧 | 对称边 | 无向弧对
+压缩存储 | 压缩表示 | 压缩存储结构
+下三角 | 下三角部分 | 下三角区域
+上三角 | 上三角部分 | 上三角区域
+带权图 | 加权图
+无权图 | 无向图（当无权重时）
+顶点 | 结点 | 节点
+边 | 弧（有向图中）
+有向边 | 弧
+无向边 | 边
+DFS | 深度优先搜索 | Depth First Search
+深度优先搜索 | DFS | Depth First Search
+Depth First Search | DFS | 深度优先搜索
+BFS | 广度优先搜索 | Breadth First Search
+广度优先搜索 | BFS | Breadth First Search
+Breadth First Search | BFS | 广度优先搜索
+DFS_AM | 邻接矩阵DFS | 邻接矩阵深度优先搜索
+DFS_AL | 邻接表DFS | 邻接表深度优先搜索
+visited数组 | 访问标志数组 | 访问标记数组
+访问标志数组 | visited数组 | 访问标记数组
+深度优先生成树 | DFS生成树 | 深度优先生成树
+广度优先生成树 | BFS生成树 | 广度优先生成树
+FirstAdjVex | 第一个邻接顶点 | 首邻接点
+NextAdjVex | 下一个邻接顶点 | 下一个邻接点
+DFSTraverse | 深度优先遍历 | DFS遍历
+BFSTraverse | 广度优先遍历 | BFS遍历
+最小生成树 | Minimum Cost Spanning Tree | MST
+Minimum Cost Spanning Tree | 最小生成树 | MST
+MST | 最小生成树 | Minimum Cost Spanning Tree
+MST性质 | 最小生成树性质 | MST property
+Prim算法 | 普里姆算法 | 普利姆算法
+普里姆算法 | Prim算法 | 普利姆算法
+Kruskal算法 | 克鲁斯卡尔算法 | 克鲁斯卡尔法
+克鲁斯卡尔算法 | Kruskal算法 | 克鲁斯卡尔法
+MiniSpanTree_Prim | 普里姆最小生成树 | Prim最小生成树
+MiniSpanTree_Kruskal | 克鲁斯卡尔最小生成树 | Kruskal最小生成树
+closedge | 封闭边数组 | 最小边数组
+lowcost | 最小代价 | 最小权值
+Edge | 边数组 | 边信息数组
+Head | 边的始点 | 边的起点
+Tail | 边的终点 | 边的终点
+Vexset | 顶点集合数组 | 连通分量数组
+vs1 | 连通分量1 | 第一个连通分量
+vs2 | 连通分量2 | 第二个连通分量
+Sort | 排序 | 边排序
+Min | 最小值 | 求最小值
+加点法 | 逐步加点 | 顶点增加法
+加边法 | 逐步加边 | 边增加法
+不同连通分量 | 不同分量 | 不同集合
+同一连通分量 | 同一分量 | 同一集合
+合并连通分量 | 合并分量 | 统一编号
+形成回路 | 产生回路 | 形成环
+不形成回路 | 不产生回路 | 不形成环
+稠密网 | 稠密图 | 边多的网
+稀疏网 | 稀疏图 | 边少的网
+最短路径 | 最短路径问题 | shortest path
+单源最短路径 | 单源点最短路径 | single source shortest path
+每一对顶点之间的最短路径 | 所有对最短路径 | all pairs shortest path
+Dijkstra算法 | 迪杰斯特拉算法 | 迪克斯特拉算法
+迪杰斯特拉算法 | Dijkstra算法 | 迪克斯特拉算法
+Floyd算法 | 弗洛伊德算法 | 弗洛依德算法
+弗洛伊德算法 | Floyd算法 | 弗洛依德算法
+ShortestPath_DIJ | 迪杰斯特拉最短路径 | Dijkstra最短路径
+ShortestPath_Floyd | 弗洛伊德最短路径 | Floyd最短路径
+S数组 | 确定集合数组 | 已确定最短路径数组
+D数组 | 距离数组 | 最短路径长度数组
+Path数组 | 路径数组 | 前驱数组
+Source | 源点 | 起点
+Destination | 终点 | 目标点
+中转次数 | 中转数 | 中间顶点数
+中转顶点 | 中间顶点 | 中转点
+中转路径 | 中间路径 | 经过中转的路径
+路径长度递增 | 按路径长度递增 | 长度递增顺序
+按路径长度递增 | 路径长度递增 | 长度递增顺序
+D[k] | 距离k | 最短路径长度k
+D[i] | 距离i | 最短路径长度i
+D[j] | 距离j | 最短路径长度j
+D[w] | 距离w | 最短路径长度w
+D[i][j] | 距离矩阵元素 | 最短路径长度矩阵
+Path[i] | 路径前驱i | 前驱顶点i
+Path[j] | 路径前驱j | 前驱顶点j
+Path[k] | 路径前驱k | 前驱顶点k
+Path[i][j] | 路径前驱矩阵 | 前驱矩阵元素
+S[v] | 确定集合v | 已确定v
+S[v0] | 确定集合v0 | 已确定v0
+S[vk] | 确定集合vk | 已确定vk
+min | 最小值 | 最小距离
+∞ | 无穷大 | 极大值 | MaxInt
+拓扑排序 | TopologicalSort | 拓扑序列排序
+TopologicalSort | 拓扑排序 | 拓扑序列排序
+AOV-网 | Activity On Vertex Network | 顶点表示活动的网
+Activity On Vertex Network | AOV-网 | 顶点表示活动的网
+AOE-网 | Activity On Edge | 边表示活动的网
+Activity On Edge | AOE-网 | 边表示活动的网
+DAG图 | 有向无环图 | Directed Acycline Graph
+有向无环图 | DAG图 | Directed Acycline Graph
+Directed Acycline Graph | DAG图 | 有向无环图
+活动 | Activity | 子工程
+Activity | 活动 | 子工程
+先决条件 | 前置条件 | 先修条件
+领先关系 | 优先关系 | 前驱关系
+优先关系 | 领先关系 | 前驱关系
+有向环 | 有向回路 | 有向圈
+拓扑有序序列 | 拓扑序列 | 拓扑排序序列
+拓扑序列 | 拓扑有序序列 | 拓扑排序序列
+无前驱的顶点 | 入度为零的顶点 | 无前驱顶点
+入度为零的顶点 | 无前驱的顶点 | 入度为零顶点
+indegree | 入度数组 | 入度表
+indegree[i] | 第i个顶点入度 | 顶点i的入度
+topo | 拓扑序列数组 | 拓扑排序数组
+topo[i] | 拓扑序列第i个 | 拓扑序列中第i个顶点
+topo[m] | 拓扑序列第m个 | 拓扑序列中第m个顶点
+FindInDegree | 求入度 | 计算入度
+关键路径 | Critical Path | 关键路径问题
+Critical Path | 关键路径 | 关键路径问题
+CriticalPath | 关键路径算法 | 关键路径函数
+关键活动 | 关键任务 | critical activity
+非关键活动 | 非关键任务 | non-critical activity
+事件 | event | 顶点事件
+ve(i) | 事件i最早发生时间 | 最早发生时间
+vl(i) | 事件i最迟发生时间 | 最迟发生时间
+e(i) | 活动i最早开始时间 | 最早开始时间
+l(i) | 活动i最晚开始时间 | 最迟开始时间
+ve数组 | 最早发生时间数组 | 最早时间数组
+vl数组 | 最迟发生时间数组 | 最迟时间数组
+ve[i] | 事件i最早发生时间 | 最早发生时间
+vl[i] | 事件i最迟发生时间 | 最迟发生时间
+ve[j] | 事件j最早发生时间 | 最早发生时间
+vl[j] | 事件j最迟发生时间 | 最迟发生时间
+ve[k] | 事件k最早发生时间 | 最早发生时间
+vl[k] | 事件k最迟发生时间 | 最迟发生时间
+最早发生时间 | ve(i) | ve[i]
+最迟发生时间 | vl(i) | vl[i]
+最早开始时间 | e(i) | e[i]
+最晚开始时间 | l(i) | l[i]
+最迟开始时间 | l(i) | l[i]
+时间余量 | 期限余量 | 时间缓冲
+期限余量 | 时间余量 | 时间缓冲
+持续时间 | 活动持续时间 | 活动时间
+w_{k,i} | 弧权值 | 边权值
+w_{i,k} | 弧权值 | 边权值
+w_{j,k} | 弧权值 | 边权值
+p->weight | 边权值 | 弧权值
+p->adjvex | 邻接点 | 邻接顶点序号
+p->nextarc | 下一条边 | 下一个边指针
+逆拓扑序列 | 逆拓扑顺序 | 反向拓扑序列
+逆拓扑顺序 | 逆拓扑序列 | 反向拓扑顺序
+拓扑顺序 | 拓扑次序 | 拓扑序列顺序
+从前向后 | 从前到后 | 正向
+从后向前 | 从后到前 | 反向
+汇点 | sink | 终点
+a1 | 活动1 | 第一个活动
+a2 | 活动2 | 第二个活动
+a3 | 活动3 | 第三个活动
+a4 | 活动4 | 第四个活动
+a5 | 活动5 | 第五个活动
+a6 | 活动6 | 第六个活动
+a7 | 活动7 | 第七个活动
+a8 | 活动8 | 第八个活动
+a9 | 活动9 | 第九个活动
+a10 | 活动10 | 第十个活动
+a11 | 活动11 | 第十一个活动
+ai | 活动i | 第i个活动
+C1 | 课程1 | 第一门课程
+C2 | 课程2 | 第二门课程
+C3 | 课程3 | 第三门课程
+C4 | 课程4 | 第四门课程
+C5 | 课程5 | 第五门课程
+C6 | 课程6 | 第六门课程
+C7 | 课程7 | 第七门课程
+C8 | 课程8 | 第八门课程
+C9 | 课程9 | 第九门课程
+C10 | 课程10 | 第十门课程
+C11 | 课程11 | 第十一门课程
+C12 | 课程12 | 第十二门课程
+
+# ========== 算法 ==========
+# 查找算法
+查找表 | 查找表结构 | 搜索表
+关键字 | 键 | key | Key
+主关键字 | 主键 | primary key | Primary Key
+次关键字 | 次键 | secondary key | Secondary Key
+动态查找表 | 动态搜索表 | 可修改查找表
+静态查找表 | 静态搜索表 | 不可修改查找表
+平均查找长度 | ASL | Average Search Length | 平均搜索长度
+顺序查找 | 线性查找 | Sequential Search | Search_Seq
+监视哨 | Sentinel | 哨兵 | 监视单元
+折半查找 | 二分查找 | Binary Search | Search_Bin
+low | 下界 | 下边界 | 查找区间下界
+high | 上界 | 上边界 | 查找区间上界
+mid | 中间位置 | 中点 | 查找区间中点
+判定树 | 判定二叉树 | 决策树 | 折半查找判定树
+外部结点 | 外结点 | 方形结点 | 失败结点
+内部结点 | 内结点 | 圆形结点 | 成功结点
+分块查找 | 索引顺序查找 | Blocking Search | 分块搜索
+ASL_bs | 分块查找平均查找长度 | 分块查找ASL
+Lb | 查找索引表平均查找长度 | 块查找长度
+Lw | 块内查找平均查找长度 | 块内查找长度
+b | 块数 | 分块数 | 子表个数
+s | 块内记录数 | 每块记录数 | 子表长度
+二叉排序树 | 二叉搜索树 | 二叉查找树 | BST | Binary Sort Tree
+SearchBST | 二叉排序树查找 | BST查找 | 二叉搜索树查找
+InsertBST | 二叉排序树插入 | BST插入 | 二叉搜索树插入
+CreatBST | 二叉排序树创建 | BST创建 | 二叉搜索树创建
+DeleteBST | 二叉排序树删除 | BST删除 | 二叉搜索树删除
+平衡二叉树 | Balanced Binary Tree | AVL树 | 平衡二叉搜索树
+平衡因子 | BF | Balance Factor | 平衡度
+最小不平衡子树 | 最小失衡子树 | 最近不平衡子树
+LL型 | LL型调整 | 左左型 | 左单旋
+RR型 | RR型调整 | 右右型 | 右单旋
+LR型 | LR型调整 | 左右型 | 左右双旋
+RL型 | RL型调整 | 右左型 | 右左双旋
+旋转操作 | 旋转 | 平衡旋转 | 树旋转
+B-树 | B-tree | B树 | m阶B-树
+BTNode | B-树结点 | B树结点 | B树节点类型
+BTree | B-树类型 | B树类型 | B树指针类型
+SearchBTree | B-树查找 | B树查找 | B树搜索
+InsertBTree | B-树插入 | B树插入 | B树添加
+split | 分裂 | 结点分裂 | 节点分裂
+NewRoot | 新建根 | 创建新根 | 生成新根
+失败结点 | 失败节点 | 叶子结点 | 外部结点
+关键字向量 | 关键字数组 | key数组 | key向量
+子树指针向量 | 子树指针数组 | ptr数组 | ptr向量
+记录指针向量 | 记录指针数组 | recptr数组 | recptr向量
+B+树 | B+tree | B加树 | B正树
+两个头指针 | 双头指针 | 根指针和最小关键字指针
+散列表 | 哈希表 | Hash表 | 哈希 | 散列
+散列函数 | Hash函数 | 哈希函数 | 散列映射 | 哈希映射
+Hash Search | 散列查找 | 哈希查找 | 杂凑法 | 散列法
+散列地址 | 哈希地址 | Hash地址 | H(key)
+冲突 | 碰撞 | collision | 哈希冲突
+同义词 | 同义词关键字 | synonym | 冲突关键字
+开放地址法 | 开放定址法 | open addressing | 开放寻址法
+链地址法 | 链式地址法 | chaining | 拉链法
+线性探测法 | 线性探测 | linear probing | 线性寻址法
+二次探测法 | 二次探测 | quadratic probing | 平方探测法
+伪随机探测法 | 伪随机探测 | pseudo-random probing | 随机探测法
+探测 | 探测过程 | probing | 查找空位
+增量序列 | 探测增量序列 | di序列 | 探测步长序列
+二次聚集 | 堆积 | secondary clustering | 二次冲突聚集
+堆积 | 二次聚集 | clustering | 冲突聚集
+同义词链表 | 同义词链 | synonym chain | 冲突链表
+装填因子 | α | load factor | 装载因子
+α | 装填因子 | load factor | 装载因子
+数字分析法 | 数字分析 | digit analysis | 位分析法
+平方取中法 | 平方取中 | mid-square | 中平方法
+折叠法 | 折迭法 | folding | 折叠叠加
+移位叠加 | 移位加法 | shift-add | 移位叠加法
+边界叠加 | 边界折叠 | boundary folding | 边界叠加法
+除留余数法 | 除法散列法 | division method | 取模法 | H(key)=key%p
+质数 | 素数 | prime | 素数
+NULLKEY | 空关键字 | 空键 | 空标记
+SearchHash | 散列表查找 | 哈希表查找 | 散列查找函数
+H0 | 初始散列地址 | 初始哈希地址 | H(key)
+Hi | 第i次探测地址 | 探测i次后的地址 | 散列地址i
+
+# 排序算法
+排序 | Sorting | 排列 | 整理
+非递减 | 非递减顺序 | 非降序 | 升序（当允许相等时）
+非递增 | 非递增顺序 | 非升序 | 降序（当允许相等时）
+关键字序列 | 关键字数组 | key序列 | 待排序序列
+有序序列 | 有序序列 | sorted sequence | 已排序序列
+稳定性 | 排序稳定性 | 稳定 | stable
+稳定排序 | 稳定算法 | stable sort | 稳定排序算法
+不稳定排序 | 不稳定算法 | unstable sort | 不稳定排序算法
+内部排序 | 内存排序 | internal sort | 内排序
+外部排序 | 外存排序 | external sort | 外排序
+有序序列区 | 有序区 | ordered region | 已排序区
+无序序列区 | 无序区 | unordered region | 未排序区
+一趟排序 | 一轮排序 | one pass | 一次排序
+插入类 | 插入类排序 | insertion class | 插入型
+交换类 | 交换类排序 | exchange class | 交换型
+选择类 | 选择类排序 | selection class | 选择型
+归并类 | 归并类排序 | merge class | 归并型
+分配类 | 分配类排序 | distribution class | 分配型
+直接插入排序 | Straight Insertion Sort | InsertSort | 插入排序
+折半插入排序 | Binary Insertion Sort | BInsertSort | 二分插入排序
+希尔排序 | Shell's Sort | 缩小增量排序 | Diminishing Increment Sort | ShellSort | ShellInsert
+缩小增量排序 | Diminishing Increment Sort | Shell's Sort | 希尔排序
+Diminishing Increment Sort | 缩小增量排序 | Shell's Sort | 希尔排序
+ShellSort | 希尔排序 | Shell's Sort | ShellInsert主函数
+ShellInsert | 希尔插入 | 一趟希尔排序 | 增量dk的希尔排序
+dk | 增量 | increment | 希尔排序增量
+增量序列 | 增量数组 | increment sequence | dt数组
+冒泡排序 | Bubble Sort | BubbleSort | 起泡排序 | 气泡排序
+Bubble Sort | 冒泡排序 | BubbleSort | 起泡排序
+BubbleSort | 冒泡排序 | Bubble Sort | 起泡排序函数
+m | 趟数 | pass number | 排序趟数
+flag | 标志 | 交换标志 | 是否交换标志
+t | 临时变量 | temp | 交换临时变量
+RedType | 记录类型 | Record Type | 排序记录类型
+SqList | 顺序表类型 | Sequential List | 排序表类型
+r[MAXSIZE+1] | 记录数组 | 记录存储数组 | 待排序数组
+length | 表长 | 记录个数 | 数组长度
+MAXSIZE | 最大长度 | 最大容量 | 数组最大长度
+KeyType | 关键字类型 | 键类型 | 排序关键字类型
+InfoType | 其他信息类型 | 附加信息类型 | 记录其他域类型
+执行时间 | 运行时间 | 时间开销 | 排序时间
+辅助空间 | 额外空间 | 辅助存储空间 | 额外存储空间
+比较次数 | 比较数 | 关键字比较次数 | 比较次数统计
+移动次数 | 移动数 | 记录移动次数 | 移动次数统计
+时间复杂度 | 时间开销 | 执行时间 | 运行时间
+空间复杂度 | 空间开销 | 内存占用 | 存储开销
+最好情况 | 最佳情况 | best case | 最优情况
+最坏情况 | 最差情况 | worst case | 最劣情况
+平均情况 | 平均 | average case | 一般情况
+初始状态 | 初始排列 | initial state | 原始状态
+随机分布 | 随机排列 | random distribution | 随机状态
+比较排序 | 基于比较的排序
+非比较排序 | 非基于比较的排序
+顺序表 | 顺序存储 | 顺序分配 | sequential storage
+链表 | 链式存储 | 链式分配 | linked storage
+链表排序 | 链式排序 | 链表上的排序 | linked list sort
+地址排序 | 地址向量排序 | 间接排序 | address sort
+地址向量 | 地址数组 | address array | 指针数组
+
+# 快速排序
+快速排序 | Quick Sort | QuickSort | Partition | QSort | 起泡排序改进
+QuickSort | 快速排序 | Quick Sort | Partition | QSort
+Partition | 划分 | 一趟快速排序 | 划分操作
+QSort | 快速排序主体 | 递归排序主体 | QuickSort主体
+枢轴 | pivotkey | pivotloc | 支点 | pivot | 基准元素
+pivotkey | 枢轴关键字 | 枢轴关键字值 | pivot key
+pivotloc | 枢轴位置 | pivot location | 枢轴最终位置
+支点 | 枢轴 | pivot | 基准点
+左子表 | 左子树 | 左子序列 | left subtable | 前半部分
+右子表 | 右子树 | 右子序列 | right subtable | 后半部分
+递归树 | 递归调用树 | recursion tree | 快速排序递归树
+三者取中 | 三数取中 | 三个记录取中 | median-of-three
+单支树 | 单枝树 | 链状树 | single branch tree | 线性树
+
+# 简单选择排序
+简单选择排序 | Simple Selection Sort | SelectSort | 直接选择排序
+Simple Selection Sort | 简单选择排序 | SelectSort | 直接选择排序
+SelectSort | 简单选择排序函数 | SelectSort算法 | 简单选择排序实现
+直接选择排序 | 简单选择排序 | Simple Selection Sort | SelectSort
+
+# 树形选择排序
+树形选择排序 | Tree Selection Sort | 锦标赛排序 | Tournament Sort
+Tree Selection Sort | 树形选择排序 | 锦标赛排序 | Tournament Sort
+锦标赛排序 | Tournament Sort | 树形选择排序 | Tree Selection Sort
+Tournament Sort | 锦标赛排序 | 树形选择排序 | Tree Selection Sort
+传递关系 | 传递性 | 关系的可传递性 | transitive relation
+
+# 堆排序
+堆排序 | Heap Sort | HeapSort | 树形选择排序的改进
+Heap Sort | 堆排序 | HeapSort | 树形选择排序
+HeapSort | 堆排序函数 | HeapSort算法 | 堆排序实现
+HeapAdjust | 筛选法调整堆 | 堆调整 | 筛选法 | sift down
+CreatHeap | 建初堆 | 建堆 | 堆的初始化 | heap construction
+筛选法 | 过筛子 | sift down | 向下筛选 | HeapAdjust
+建初堆 | CreatHeap | 建堆 | 堆的初始化 | 构造堆
+调整堆 | HeapAdjust | 筛选法 | 堆调整 | 重新调整堆
+建新堆 | 重新调整堆 | 重建堆 | 调整新堆
+堆顶元素 | 堆顶记录 | 根结点元素 | heap top | top element
+堆顶记录 | 堆顶元素 | 根结点记录 | top record
+大根堆 | 最大堆 | 大顶堆 | max heap | 堆顶取最大值
+小根堆 | 最小堆 | 小顶堆 | min heap | 堆顶取最小值
+最小堆 | 小根堆 | 小顶堆 | min heap
+最大堆 | 大根堆 | 大顶堆 | max heap
+完全二叉树 | complete binary tree | 堆的树形结构
+非终端结点 | 分支结点 | 内部结点 | non-terminal node | 非叶结点
+终端结点 | 叶子结点 | 叶结点 | terminal node | leaf node
+
+# 归并排序
+归并排序 | Merging Sort | MergeSort | Merge | MSort | 2-路归并
+Merging Sort | 归并排序 | MergeSort | 2-路归并排序
+MergeSort | 归并排序函数 | MergeSort算法 | 归并排序实现
+Merge | 归并 | 合并有序序列 | merge operation
+MSort | 归并排序主体 | 递归归并排序 | MSort算法
+2-路归并 | 二路归并 | 两路归并 | two-way merge | 2-way merge
+有序子序列 | 有序子表 | ordered subsequence | sorted subsequence
+有序子表 | 有序子序列 | ordered sublist | sorted sublist
+相邻两个有序子序列 | 相邻有序序列 | 相邻有序表 | adjacent ordered sequences
+多路归并 | multi-way merge | k路归并
+一分为二 | 分成两部分 | 划分为两个 | divide into two | split in half
+递归归并 | 递归排序 | recursive merge | recursive sort
+
+# 基数排序
+基数排序 | Radix Sorting | RadixSort | 分配类排序 | 链式基数排序
+Radix Sorting | 基数排序 | RadixSort | 分配类排序
+RadixSort | 基数排序函数 | RadixSort算法 | 基数排序实现
+Distribute | 分配 | 分配到队列 | distribute operation
+Collect | 收集 | 从队列收集 | collect operation | 收集操作
+分配 | Distribute | 分配到队列 | 分散 | distribution
+收集 | Collect | 从队列收集 | 汇集 | collection
+多关键字排序 | 复合关键字排序 | multi-key sort | composite key sort
+链式基数排序 | 链式基数排序 | 链式分配排序 | linked radix sort
+最低位优先法 | LSD | Least Significant Digit | 从低位开始
+最高位优先法 | MSD | Most Significant Digit | 从高位开始
+LSD | 最低位优先法 | Least Significant Digit | 从低位开始
+MSD | 最高位优先法 | Most Significant Digit | 从高位开始
+静态链表 | 静态链接表 | static linked list | SLCell | SLList
+SLCell | 静态链表结点 | 静态链表单元 | Static Linked Cell
+SLList | 静态链表类型 | 静态链表结构 | Static Linked List
+MAXNUM_KEY | 关键字项数最大值 | 最大关键字个数 | maximum number of keys
+RADIX | 基数 | 关键字取值范围 | radix | base
+MAX_SPACE | 最大空间 | 最大存储空间 | maximum space
+keynum | 关键字个数 | 关键字项数 | number of keys | d
+recnum | 记录个数 | 记录数量 | number of records | n
+ArrType | 指针数组类型 | 数组类型 | array type | f | e
+ord | 映射函数 | ord函数 | mapping function | ord function
+succ | 求后继函数 | succ函数 | successor function | succ function
+f[i] | 队列头指针 | 子表头指针 | queue front pointer | first pointer
+e[i] | 队列尾指针 | 子表尾指针 | queue rear pointer | end pointer
+分配类 | 分配类排序 | distribution class | 不需要比较的排序
+
+# 外部排序
+外部排序 | external sort | 外排序 | 外部文件排序
+external sort | 外部排序 | 外排序 | 外部文件排序
+归并段 | 顺串 | run | 段 | segment | 有序子文件
+顺串 | run | 归并段 | 段 | segment | 有序子文件
+run | 顺串 | 归并段 | 段 | segment
+段 | segment | 归并段 | 顺串 | run | 子文件
+segment | 段 | 归并段 | 顺串 | run
+2-路平衡归并 | 二路平衡归并 | 两路平衡归并 | two-way balanced merge
+k-路平衡归并 | k路平衡归并 | 多路平衡归并 | k-way balanced merge
+物理块 | physical block | 磁盘块 | block
+t_IS | 内部排序时间 | 排序时间均值 | internal sort time
+t_IO | 外存读写时间 | IO时间均值 | external IO time
+t_mg | 内部归并时间 | 归并时间 | merge time
+归并趟数 | 归并轮数 | merge passes | s
+s | 归并趟数 | 归并轮数 | merge passes
+败者树 | Tree of Loser | loser tree | ls | 败者树结构
+Tree of Loser | 败者树 | loser tree | ls
+胜者树 | Tree of Winner | winner tree | 胜者树结构
+Tree of Winner | 胜者树 | winner tree
+ls[0..4] | 败者树数组 | loser tree array | ls数组
+冠军 | champion | 最小关键字记录 | winner
+置换-选择排序 | Replacement-Selection Sorting | 置换选择排序 | 置换选择
+Replacement-Selection Sorting | 置换-选择排序 | 置换选择排序
+MINIMAX记录 | 最小关键字记录 | minimax record | minimum record
+FI | 输入文件 | input file | 初始待排文件
+FO | 输出文件 | output file | 初始归并段文件
+WA | 工作区 | WorkArea | 内存工作区 | work area
+WorkArea | 工作区 | WA | 内存工作区 | work area
+w | 工作区容量 | 工作区大小 | work area size | work area capacity
+RcdNode | 记录结点 | record node | 工作区记录结点
+RcdType | 记录类型 | record type | 记录数据类型
+rnum | 段号 | 归并段序号 | run number | 所属归并段序号
+段号 | rnum | 归并段序号 | run number
+扫雪机 | snow plow | 扫雪机类比 | 置换选择类比
+最佳归并树 | 最优归并树 | optimal merge tree | 哈夫曼归并树
+虚段 | 虚归并段 | virtual run | 长度为零的段
+m | 初始归并段个数 | 归并段数量 | number of initial runs
+k | 归并路数 | 归并的k路 | merge ways | k-way
+l | 归并段长度 | 段长度 | run length
+n3 | 度为3的结点数 | 三叉树度为3的结点 | nodes of degree 3
+n0 | 度为0的结点数 | 叶子结点数 | nodes of degree 0
+简单的排序方法 | 简单排序 | 基础排序 | simple sort methods
+先进的排序方法 | 高级排序 | 改进排序 | advanced sort methods
+
+# 图算法
+深度优先搜索 | DFS | 深度遍历
+广度优先搜索 | BFS | 宽度优先搜索 | 广度遍历
+六度空间理论 | 六度分割理论 | Six Degrees of Separation | 六度理论
+SixDegree_BFS | 六度空间验证算法 | 六度空间BFS算法 | 六度理论验证
+Visit_Num | 访问顶点数 | 六度顶点个数 | 路径长度不超过7的顶点个数
+150定律 | 150法则 | 150规则 | Stanley Milgram定律
+Dijkstra算法 | 迪杰斯特拉算法 | 单源最短路径算法
+Floyd算法 | 弗洛伊德算法 | 全源最短路径算法
+Prim算法 | 普里姆算法 | 最小生成树Prim算法
+Kruskal算法 | 克鲁斯卡尔算法 | 最小生成树Kruskal算法
+
+# 字符串算法
+KMP算法 | KMP匹配 | KMP算法匹配 | kmp算法
+KMP匹配 | KMP算法 | 快速模式匹配
+朴素串匹配 | 朴素匹配 | BF算法 | 暴力匹配
+BF算法 | 朴素算法 | Brute-Force算法 | 暴力匹配算法
+模式匹配 | 串匹配 | 字符串匹配 | pattern matching
+串匹配 | 模式匹配 | 字符串匹配
+StringMatch | 串匹配算法 | 模式匹配算法
+BFMatch | BF算法 | 朴素匹配算法
+KMPMatch | KMP算法 | 快速匹配算法
+Index_KMP | KMP算法实现 | KMP匹配算法 | KMP算法函数
+next函数 | next数组 | next值 | next函数值
+nextval | nextval函数 | nextval数组 | next函数修正值 | next修正值
+get_next | 计算next函数 | 求next函数值 | 计算next数组
+get_nextval | 计算nextval函数 | 求nextval函数值 | 计算nextval数组
+部分匹配 | 部分匹配结果 | 已匹配部分
+滑动 | 向右滑动 | 模式滑动 | 模式串滑动
+失配 | 字符比较不等 | 匹配失败 | 比较不等
+指针回溯 | i指针回溯 | 回溯指针 | 主串指针回溯
+i指针 | 主串指针 | 主串指示器
+j指针 | 模式指针 | 模式串指针 | 模式指示器
+Virus_detection | 病毒感染检测算法 | 病毒检测算法
+病毒感染检测 | 病毒检测 | DNA序列匹配
+DNA序列 | DNA序列数据 | 遗传序列
+环状序列 | 环形序列 | 循环序列
+线性序列 | 直线序列 | 顺序序列
+
+# ========== 复杂度 ==========
+时间复杂度 | 时间开销 | 执行时间 | 运行时间
+空间复杂度 | 空间开销 | 内存占用 | 存储开销
+大O表示法 | 大O | O表示法 | 渐进复杂度
+
+# ========== 存储结构 ==========
+顺序存储 | 顺序分配 | 连续存储
+链式存储 | 链式分配 | 非连续存储
+索引存储 | 索引分配
+散列存储 | 哈希存储 | 散列分配
+
+# ========== 辅助结构 ==========
+哨兵 | 监视哨 | 哨兵结点
+败者树 | 败者树结构
+优先队列 | 优先级队列 | 堆（当指代优先队列时）
+大根堆 | 最大堆 | 大顶堆
+小根堆 | 最小堆 | 小顶堆
+
+# ========== 课程相关 ==========
+C语言程序设计 | C语言 | C程序设计 | C程序
+算法设计与分析 | 算法分析 | 算法设计
+数据结构 | 数据结构与算法 | 数据结构课程
+
+# ========== 学术资源 ==========
+Donald E. Knuth | Knuth | 高德纳 | Donald Knuth
+《The Art of Computer Programming》 | 《计算机程序设计艺术》 | TAOCP
+《算法导论》 | 《Introduction to Algorithms》 | CLRS
+
+# ========== 操作术语 ==========
+插入 | 添加 | 增加
+删除 | 移除 | 去掉
+查找 | 搜索 | 检索
+排序 | 排列 | 整理
+遍历 | 访问 | 扫描
+
+# ========== 算法策略 ==========
+分治法 | 分治 | 分而治之
+减治法 | 减治
+动态规划 | 动态规划法 | DP
+贪心算法 | 贪心法 | 贪心策略
+回溯法 | 回溯算法 | 回溯
+分支限界法 | 分支限界 | 限界剪枝
+
+# ========== 问题场景 ==========
+表达式求值 | 表达式计算 | 表达式求解
+括号匹配 | 括号配对 | 括号检验
+最短路径 | 最短路径问题 | 路径规划
+最小生成树 | 最小生成树问题 | MST
+任务调度 | 作业调度 | 进程调度
+
+# ========== 工程场景 ==========
+学生成绩管理系统 | 成绩管理系统 | 学生管理系统
+图书借阅系统 | 图书管理系统 | 借阅系统
+社交网络 | 社交网络分析 | 社交图
+导航路径规划 | 路径导航 | 导航系统
+
+# ========== 扩展技术 ==========
+分布式系统 | 分布式计算 | 分布式
+图神经网络 | GNN | Graph Neural Network
+边缘计算 | 边缘智能 | Edge Computing
+
+# ========== 工具 ==========
+Neo4j | neo4j | 图数据库Neo4j
+NetworkX | networkx | Python NetworkX
+Gephi | gephi | 图可视化工具
+
+# ========== 其他术语 ==========
+数据元素 | 元素 | 记录 | 结点（在数据结构中）
+数据对象 | 对象 | 数据集合 | Data Object
+数据项 | Data Item | 数据项
+数据类型 | Data Type | 类型
+抽象数据类型 | ADT | Abstract Data Type
+逻辑结构 | 抽象结构 | 概念结构
+物理结构 | 存储结构 | 实现结构
+稳定性 | 排序稳定性 | 稳定
+频度 | 语句频度 | 执行频度 | Frequency Count
+渐近复杂度 | 渐进复杂度 | 渐近分析 | 渐近时间复杂度
+集合结构 | 集合
+网状结构 | 图状结构 | 图结构
+非线性结构 | 非线性
+结点 | 节点
+指针字段 | 指针域 | 指针
+后继指针 | 后继指针字段 | 下一个结点地址
+递归工作栈 | 递归栈 | 工作栈
+链队 | 链队列
+特殊矩阵 | 稀疏矩阵（当指特殊矩阵时）
+压缩存储 | 压缩
+类C语言 | 类C语言描述 | 类C
+结构化程序设计 | 结构化编程 | 结构化
+面向对象方法 | 面向对象 | OOP
+信息隐藏 | 封装
+概念层 | 抽象层 | 概念层
+实现层 | 实现层
+应用层 | 应用层
+常量阶 | O(1) | 常数阶
+线性阶 | O(n)
+平方阶 | O(n²) | O(n^2)
+立方阶 | O(n³) | O(n^3)
+对数阶 | O(logn) | O(log n) | O(log₂n)
+线性对数阶 | O(nlogn) | O(n log n)
+k次方阶 | O(nᵏ) | O(n^k) | 多项式阶
+指数阶 | O(2ⁿ) | O(2^n)
+最好时间复杂度 | 最好情况时间复杂度 | 最优时间复杂度
+最坏时间复杂度 | 最坏情况时间复杂度 | 最差时间复杂度
+平均时间复杂度 | 平均情况时间复杂度 | 期望时间复杂度
+渐近时间复杂度 | 渐进时间复杂度 | 时间复杂度
+渐近空间复杂度 | 渐进空间复杂度 | 空间复杂度 | Space Complexity
+增长率 | 增长速率 | 增长速度
+增长趋势 | 增长特性
+递归方程 | 递归关系式 | 递推关系
+平均查找长度 | ASL | Average Search Length | 平均搜索长度
+原地工作 | 原地排序 | 原地算法 | in-place
+顺序表 | Sequential List | SqList
+单链表 | 线性链表 | 单向链表 | LinkList
+链表 | 链式存储 | 链式结构
+首元结点 | 首元节点 | 首结点 | 第一个结点
+头结点 | 头节点 | 头节点
+头指针 | 表头指针
+数据域 | 数据部分
+指针域 | 指针部分 | 链域
+前插法 | 前插入法 | 头插法
+后插法 | 后插入法 | 尾插法
+尾指针 | 末尾指针
+前驱 | 前驱结点 | 前驱元素
+后继 | 后继结点 | 后继元素
+直接前驱 | 前一个元素
+直接后继 | 后一个元素
+随机存取 | 随机访问 | 直接存取
+顺序存取 | 顺序访问 | 顺序存取
+基地址 | 起始地址 | 基址
+起始位置 | 起始地址 | 开始位置
+顺序映像 | 顺序映射
+链式映像 | 链式映射
+线性表长度 | 表长 | 长度
+空表 | 空线性表 | 空链表
+一元多项式 | 多项式 | 单变量多项式
+稀疏多项式 | 稀疏多项式
+多项式系数 | 系数
+指数项 | 指数 | 幂次
+序偶关系 | 有序对关系
+图书信息管理系统 | 图书管理系统 | 图书管理系统
+ISBN | 国际标准书号 | 书号
+书名 | 图书名称
+价格 | 图书价格
+InitList | 初始化线性表 | 构造线性表
+DestroyList | 销毁线性表 | 删除线性表
+ClearList | 清空线性表 | 重置线性表
+ListEmpty | 判空 | 判断是否为空表
+ListLength | 求长度 | 获取长度
+GetElem | 取值 | 获取元素
+LocateElem | 查找 | 定位元素
+ListInsert | 插入 | 插入元素
+ListDelete | 删除 | 删除元素
+循环链表 | Circular Linked List | 循环单链表
+双向链表 | Double Linked List | 双链表
+DuLNode | 双向链表结点 | 双向链表节点
+DuLinkList | 双向链表类型 | 双向链表指针
+prior | prior指针 | 前驱指针 | 直接前驱指针
+存储密度 | 存储空间利用率 | 存储利用率
+有序表 | Ordered List | 有序线性表 | 有序链表
+线性表的合并 | 线性表合并 | 集合合并
+有序表的合并 | 有序表合并 | 归并 | 归并排序（当指合并时）
+MergeList | 线性表合并算法
+MergeList_Sq | 顺序有序表合并 | 顺序表归并
+MergeList_L | 链式有序表合并 | 链表归并
+ListInsert_DuL | 双向链表插入 | 双向链表插入操作
+ListDelete_DuL | 双向链表删除 | 双向链表删除操作
+CreatePolyn | 多项式创建 | 创建多项式链表
+AddPolyn | 多项式相加 | 多项式加法
+PNode | 多项式结点 | 多项式节点
+Polynomial | 多项式类型 | 多项式指针
+coef | 系数 | 多项式系数
+expn | 指数 | 指数项
+和多项式 | 结果多项式
+CreateList_H | 前插法创建 | 头插法创建
+CreateList_R | 后插法创建 | 尾插法创建
+栈 | stack | Stack | 堆栈
+栈顶 | top | 栈顶端
+栈底 | bottom | 栈底端
+空栈 | 空栈结构
+后进先出 | LIFO | Last In First Out | 后入先出
+先进先出 | FIFO | First In First Out | 先入先出
+入栈 | Push | 压栈 | 进栈
+出栈 | Pop | 弹栈 | 退栈
+栈顶指针 | top指针
+栈底指针 | base指针 | 基地址指针
+base | 栈底 | 基地址
+stacksize | 栈容量 | 栈大小
+SqStack | 顺序栈类型 | 顺序栈结构
+StackNode | 链栈结点 | 链栈节点
+LinkStack | 链栈类型 | 链栈指针
+SElemType | 栈元素类型
+循环队列 | 环形队列 | 环状队列
+链队 | 链队列 | 链式队列
+SqQueue | 顺序队列类型 | 顺序队列结构 | 循环队列结构
+LinkQueue | 链队列类型 | 链队列结构
+QNode | 队列结点 | 队列节点
+QueuePtr | 队列指针类型
+QElemType | 队列元素类型
+MAXQSIZE | 队列最大长度 | 队列最大容量
+假溢出 | 虚假溢出 | 伪溢出
+模运算 | 取模运算 | 模运算操作
+环状空间 | 环形空间 | 循环空间
+队空 | 队列为空 | 空队列
+队满 | 队列为满 | 满队列
+InitQueue | 初始化队列 | 构造队列
+DestroyQueue | 销毁队列 | 删除队列
+ClearQueue | 清空队列 | 重置队列
+QueueEmpty | 判空 | 判断队列是否为空
+QueueLength | 求队列长度 | 获取队列长度
+GetHead | 取队头 | 获取队头元素
+EnQueue | 入队 | 进队 | 插入队列
+DeQueue | 出队 | 退队 | 删除队列
+QueueTraverse | 遍历队列 | 访问队列
+Person | 人员 | 跳舞者 | 个人信息
+Mdancers | 男士队列 | 男队
+Fdancers | 女士队列 | 女队
+队列 | queue | Queue
+队头 | front | 队列头部 | 队列前端
+队尾 | rear | 队列尾部 | 队列后端
+入队 | 进队 | 插入队列
+出队 | 退队 | 删除队列
+队头元素 | 队列头部元素 | 队列第一个元素
+队尾元素 | 队列尾部元素 | 队列最后一个元素
+InitStack | 初始化栈 | 构造栈
+DestroyStack | 销毁栈 | 删除栈
+ClearStack | 清空栈 | 重置栈
+StackEmpty | 判空 | 判断栈是否为空
+StackLength | 求栈长 | 获取栈长度
+GetTop | 取栈顶 | 获取栈顶元素
+Push | 入栈 | 压栈 | 进栈
+Pop | 出栈 | 弹栈 | 退栈
+StackTraverse | 遍历栈 | 访问栈
+操作受限的线性表 | 受限线性表 | 限定性线性表
+限定性的数据结构 | 受限数据结构
+递归工作栈 | 递归栈 | 工作栈 | 递归调用栈
+活动记录 | 工作记录 | 调用记录
+递归函数 | 递归方法 | 递归算法
+分治法 | 分治 | 分而治之
+递归出口 | 递归终止条件 | 递归边界条件
+递归边界 | 递归终止条件 | 递归结束条件
+递归终止 | 递归结束 | 递归返回
+递归调用 | 自我调用 | 递归
+递归转非递归 | 递归转换为非递归 | 消除递归
+非递归算法 | 迭代算法 | 非递归实现
+隐式栈 | 隐式工作栈 | 系统栈
+模拟递归分解 | 模拟递归展开
+模拟递归求值 | 模拟递归计算
+Hanoi塔问题 | 汉诺塔问题 | Hanoi问题
+Hanoi塔 | 汉诺塔
+conversion | 数制转换 | 进制转换算法
+Matching | 括号匹配 | 括号配对算法
+EvaluateExpression | 表达式求值 | 表达式计算算法
+DancePartner | 舞伴配对 | 舞伴问题算法
+八皇后问题 | 八皇后 | 皇后问题
+迷宫问题 | 迷宫求解
+数制转换 | 进制转换 | 数值转换
+括号匹配 | 括号配对 | 括号检验
+表达式求值 | 表达式计算 | 表达式求解
+运算符优先法 | 算符优先法 | 运算符优先级法 | 算符优先级法
+算符优先算法 | 运算符优先算法 | 优先算法
+运算数栈 | 操作数栈 | 数栈
+运算符栈 | 操作符栈 | 符栈
+OPTR栈 | 运算符栈 | 算符栈
+OPND栈 | 操作数栈 | 运算数栈
+OPTR | 运算符栈 | 算符栈
+OPND | 操作数栈 | 运算数栈
+操作数 | operand | 运算数
+运算符 | operator | 操作符
+界限符 | delimiter | 分隔符
+算符 | 运算符 | 界限符
+优先关系 | 优先级关系 | 优先权关系
+优先权 | 优先级 | 优先级别
+优先级 | 优先级别 | 优先权
+左结合性 | 左结合 | 从左到右结合
+Precede | 优先关系函数 | 优先级比较函数
+Operate | 运算函数 | 二元运算函数
+In | 判断运算符函数 | 运算符判定函数
+舞伴问题 | 舞伴配对问题
+期待的急迫程度 | 期待急迫性 | 急迫程度
+期待的急迫性 | 期待急迫程度
+伪码 | 伪代码 | 伪语言
+预定义常量 | 常量定义
+Status类型 | Status | 状态类型
+ElemType | 元素类型 | 数据类型
+值调用 | 值传递 | 传值
+引用调用 | 引用传递 | 传引用
+引用参数 | 引用形参 | 引用
+动态分配 | 动态内存分配 | 分配
+动态释放 | 动态内存释放 | 释放
+函数结果状态代码 | 状态代码 | 返回值代码
+编码理论 | 编码
+存储装置 | 存储设备 | 存储器
+存取方法 | 访问方法 | 访问方式
+信息检索 | 检索 | 搜索
+有穷性 | 有限性
+确定性 | 明确性
+可行性 | 可实现性
+正确性 | 准确性
+可读性 | 易读性
+健壮性 | 鲁棒性 | 容错性
+高效性 | 效率
+事后统计法 | 事后分析法 | 统计法
+事前分析估算法 | 事前分析法 | 分析估算法
+矩阵乘积算法 | 矩阵乘法算法 | 矩阵相乘算法
+复数 | Complex | 复数类型
+实部 | 实数部分 | Realpart
+虚部 | 虚数部分 | Imagepart
+Create操作 | Create | 创建操作
+GetReal操作 | GetReal | 取实部操作
+GetImag操作 | GetImag | 取虚部操作
+Add操作 | Add | 加法操作
+Sub操作 | Sub | 减法操作
+案例引入 | 案例 | 引入案例
+案例分析与实现 | 案例分析 | 案例实现
+学生学籍管理系统 | 学籍管理系统 | 学生管理系统
+人机对弈 | 对弈 | 人机对战
+井字棋 | Tic-Tac-Toe
+网络工程图 | 工程图
+网络通信图 | 通信图

@@ -1,0 +1,266 @@
+{
+  "entities": [
+    {
+      "text": "单链表",
+      "type": "线性结构",
+      "start": 0,
+      "end": 3,
+      "confidence": 0.98
+    },
+    {
+      "text": "取值操作",
+      "type": "基本操作",
+      "start": 0,
+      "end": 4,
+      "confidence": 0.95
+    },
+    {
+      "text": "算法2.7",
+      "type": "算法",
+      "start": 0,
+      "end": 4,
+      "confidence": 0.96
+    },
+    {
+      "text": "时间复杂度",
+      "type": "复杂度",
+      "start": 0,
+      "end": 5,
+      "confidence": 0.99
+    },
+    {
+      "text": "O(n)",
+      "type": "复杂度",
+      "start": 0,
+      "end": 3,
+      "confidence": 0.99
+    },
+    {
+      "text": "按值查找",
+      "type": "基本操作",
+      "start": 0,
+      "end": 4,
+      "confidence": 0.95
+    },
+    {
+      "text": "算法2.8",
+      "type": "算法",
+      "start": 0,
+      "end": 4,
+      "confidence": 0.96
+    },
+    {
+      "text": "插入操作",
+      "type": "基本操作",
+      "start": 0,
+      "end": 4,
+      "confidence": 0.95
+    },
+    {
+      "text": "算法2.9",
+      "type": "算法",
+      "start": 0,
+      "end": 4,
+      "confidence": 0.96
+    },
+    {
+      "text": "删除操作",
+      "type": "基本操作",
+      "start": 0,
+      "end": 4,
+      "confidence": 0.95
+    },
+    {
+      "text": "算法2.10",
+      "type": "算法",
+      "start": 0,
+      "end": 5,
+      "confidence": 0.96
+    },
+    {
+      "text": "前插法",
+      "type": "算法策略",
+      "start": 0,
+      "end": 3,
+      "confidence": 0.94
+    },
+    {
+      "text": "算法2.11",
+      "type": "算法",
+      "start": 0,
+      "end": 5,
+      "confidence": 0.96
+    },
+    {
+      "text": "后插法",
+      "type": "算法策略",
+      "start": 0,
+      "end": 3,
+      "confidence": 0.94
+    },
+    {
+      "text": "算法2.12",
+      "type": "算法",
+      "start": 0,
+      "end": 5,
+      "confidence": 0.96
+    },
+    {
+      "text": "顺序表",
+      "type": "线性结构",
+      "start": 0,
+      "end": 3,
+      "confidence": 0.98
+    },
+    {
+      "text": "头结点",
+      "type": "核心概念",
+      "start": 0,
+      "end": 3,
+      "confidence": 0.93
+    },
+    {
+      "text": "链式存储结构",
+      "type": "存储结构",
+      "start": 0,
+      "end": 6,
+      "confidence": 0.97
+    },
+    {
+      "text": "动态结构",
+      "type": "核心概念",
+      "start": 0,
+      "end": 4,
+      "confidence": 0.92
+    },
+    {
+      "text": "线性表",
+      "type": "数据结构",
+      "start": 0,
+      "end": 3,
+      "confidence": 0.98
+    }
+  ],
+  "relations": [
+    {
+      "subject": "单链表",
+      "predicate": "is-a",
+      "object": "线性结构",
+      "confidence": 0.95
+    },
+    {
+      "subject": "算法2.7",
+      "predicate": "solves",
+      "object": "取值操作",
+      "confidence": 0.9
+    },
+    {
+      "subject": "算法2.7",
+      "predicate": "time-complexity-compare",
+      "object": "O(n)",
+      "confidence": 0.92
+    },
+    {
+      "subject": "算法2.8",
+      "predicate": "solves",
+      "object": "按值查找",
+      "confidence": 0.9
+    },
+    {
+      "subject": "算法2.8",
+      "predicate": "time-complexity-compare",
+      "object": "O(n)",
+      "confidence": 0.92
+    },
+    {
+      "subject": "算法2.9",
+      "predicate": "solves",
+      "object": "插入操作",
+      "confidence": 0.9
+    },
+    {
+      "subject": "算法2.9",
+      "predicate": "time-complexity-compare",
+      "object": "O(n)",
+      "confidence": 0.92
+    },
+    {
+      "subject": "算法2.10",
+      "predicate": "solves",
+      "object": "删除操作",
+      "confidence": 0.9
+    },
+    {
+      "subject": "算法2.10",
+      "predicate": "time-complexity-compare",
+      "object": "O(n)",
+      "confidence": 0.92
+    },
+    {
+      "subject": "算法2.11",
+      "predicate": "solves",
+      "object": "前插法",
+      "confidence": 0.9
+    },
+    {
+      "subject": "算法2.11",
+      "predicate": "time-complexity-compare",
+      "object": "O(n)",
+      "confidence": 0.92
+    },
+    {
+      "subject": "算法2.12",
+      "predicate": "solves",
+      "object": "后插法",
+      "confidence": 0.9
+    },
+    {
+      "subject": "算法2.12",
+      "predicate": "time-complexity-compare",
+      "object": "O(n)",
+      "confidence": 0.92
+    },
+    {
+      "subject": "单链表",
+      "predicate": "based-on",
+      "object": "链式存储结构",
+      "confidence": 0.93
+    },
+    {
+      "subject": "单链表",
+      "predicate": "alternative-to",
+      "object": "顺序表",
+      "confidence": 0.88
+    },
+    {
+      "subject": "前插法",
+      "predicate": "alternative-to",
+      "object": "后插法",
+      "confidence": 0.85
+    },
+    {
+      "subject": "链式存储结构",
+      "predicate": "is-a",
+      "object": "动态结构",
+      "confidence": 0.9
+    },
+    {
+      "subject": "单链表",
+      "predicate": "contains",
+      "object": "头结点",
+      "confidence": 0.87
+    },
+    {
+      "subject": "单链表",
+      "predicate": "is-a",
+      "object": "线性表",
+      "confidence": 0.94
+    },
+    {
+      "subject": "顺序表",
+      "predicate": "is-a",
+      "object": "线性表",
+      "confidence": 0.94
+    }
+  ]
+}

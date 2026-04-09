@@ -1,0 +1,19 @@
+{
+  "total_relations": 8852,
+  "distribution": {
+    "contains": 721,
+    "proposed-by": 424,
+    "defined-in": 122,
+    "is-a": 2329,
+    "used-in": 1501,
+    "depends-on": 511,
+    "example-of": 756,
+    "has-property": 876,
+    "analogous-to": 462,
+    "based-on": 603,
+    "produces": 408,
+    "invented-by": 34,
+    "not-used-in": 73,
+    "output-of": 32
+  }
+}

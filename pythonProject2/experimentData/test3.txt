@@ -1,0 +1,423 @@
+# 线性表之顺序表（完整详细版）
+## 一、线性表基础概念
+线性表是数据结构中最基础的线性结构，定义为：具有相同数据类型的 $n(n\geq0)$ 个元素的有限序列，记为 $L = (a_1, a_2, ..., a_i, ..., a_n)$。
+- 表头元素：$a_1$（无前驱元素）；
+- 表尾元素：$a_n$（无后继元素）；
+- 核心特性：除表头/表尾外，每个元素有且仅有一个前驱和一个后继，呈现“一对一”的逻辑关系；
+- 存储分类：线性表的逻辑结构可通过**顺序存储**（顺序表）或**链式存储**（链表）实现，顺序表是线性表的核心存储形式之一。
+
+## 二、顺序表的定义与核心特性
+### 1. 基本定义
+顺序表（Sequential List）是线性表的顺序存储结构，核心是用一组**地址连续的存储单元**依次存储线性表中的元素，使得逻辑上相邻的元素在物理存储位置上也相邻。
+
+### 2. 核心特性
+- 物理连续性：元素存储在连续的内存空间，可通过下标直接访问；
+- 逻辑与物理一致：元素的逻辑顺序与物理存储顺序完全相同；
+- 随机访问性：通过下标 $i$ 可在 $O(1)$ 时间内访问第 $i$ 个元素；
+- 容量固定/动态扩容：静态顺序表容量固定，动态顺序表可按需扩容。
+
+### 3. 两种结构形式
+#### （1）静态顺序表
+基于定长数组实现，容量在定义时确定，无法动态调整，仅适用于数据量固定的场景。
+```cpp
+#define MAX_SIZE 100  // 最大容量，按需定义
+typedef int SLDataType; // 数据类型，可替换为char、float等
+
+// 静态顺序表结构体定义
+typedef struct StaticSeqList {
+    SLDataType array[MAX_SIZE]; // 定长数组存储元素
+    size_t size;                // 有效元素个数（0 <= size <= MAX_SIZE）
+} StaticSeqList;
+```
+
+#### （2）动态顺序表
+基于动态开辟的数组实现，容量可通过扩容操作调整，是实际开发中最常用的形式。
+```cpp
+typedef int SLDataType; // 数据类型别名，便于统一修改
+
+// 动态顺序表结构体定义
+typedef struct DynamicSeqList {
+    SLDataType* array;  // 指向动态开辟数组的指针
+    int size;           // 有效元素个数
+    int capacity;       // 数组总容量（已开辟的内存空间大小）
+} SeqList; // 简写别名，后续统一使用SeqList指代动态顺序表
+```
+
+## 三、动态顺序表的完整实现（C语言）
+### 1. 前置准备与头文件引入
+```cpp
+#include <stdio.h>
+#include <stdlib.h>
+#include <assert.h>
+#include <stdbool.h>
+
+// 数据类型定义（可按需修改，如改为char、float）
+typedef int SLDataType;
+
+// 动态顺序表结构体
+typedef struct DynamicSeqList {
+    SLDataType* array;
+    int size;
+    int capacity;
+} SeqList;
+```
+
+### 2. 核心操作实现
+#### （1）初始化
+功能：将顺序表初始化为空状态，指针置空，有效元素数和容量置0。
+```cpp
+/**
+ * 初始化顺序表
+ * @param psl 指向顺序表的指针（需保证非空）
+ */
+void SeqListInit(SeqList* psl) {
+    assert(psl != NULL); // 断言：防止传入空指针
+    
+    psl->array = NULL;   // 动态数组指针初始化为空
+    psl->size = 0;       // 有效元素数初始化为0
+    psl->capacity = 0;   // 容量初始化为0
+}
+```
+
+#### （2）销毁
+功能：释放动态开辟的内存，避免内存泄漏，恢复顺序表初始状态。
+```cpp
+/**
+ * 销毁顺序表
+ * @param psl 指向顺序表的指针
+ */
+void SeqListDestroy(SeqList* psl) {
+    assert(psl != NULL);
+    
+    if (psl->array != NULL) {
+        free(psl->array); // 释放动态数组内存
+        psl->array = NULL; // 指针置空，避免野指针
+    }
+    psl->size = 0;       // 有效元素数置0
+    psl->capacity = 0;   // 容量置0
+}
+```
+
+#### （3）容量检查与扩容
+功能：检查当前有效元素数是否等于容量，若满则扩容（默认翻倍，初始容量为4），是插入操作的前置步骤。
+```cpp
+/**
+ * 检查并扩容顺序表
+ * @param psl 指向顺序表的指针
+ */
+void SeqListCheckCapacity(SeqList* psl) {
+    assert(psl != NULL);
+    
+    // 有效元素数等于容量时，需要扩容
+    if (psl->size == psl->capacity) {
+        // 确定新容量：初始为4，后续翻倍
+        int newCapacity = (psl->capacity == 0) ? 4 : psl->capacity * 2;
+        
+        // 重新分配内存（realloc：空指针时等价于malloc）
+        SLDataType* newArray = (SLDataType*)realloc(psl->array, newCapacity * sizeof(SLDataType));
+        if (newArray == NULL) { // 内存分配失败处理
+            perror("realloc failed"); // 打印错误信息
+            exit(EXIT_FAILURE);       // 终止程序
+        }
+        
+        // 更新顺序表的数组指针和容量
+        psl->array = newArray;
+        psl->capacity = newCapacity;
+    }
+}
+```
+
+#### （4）打印输出
+功能：遍历顺序表，打印所有有效元素，便于调试和验证操作结果。
+```cpp
+/**
+ * 打印顺序表所有元素
+ * @param psl 指向顺序表的指针
+ */
+void SeqListPrint(SeqList* psl) {
+    assert(psl != NULL);
+    
+    if (psl->size == 0) { // 空表提示
+        printf("SeqList is empty\n");
+        return;
+    }
+    
+    // 遍历打印每个元素
+    for (int i = 0; i < psl->size; i++) {
+        printf("%d ", psl->array[i]);
+    }
+    printf("\n");
+}
+```
+
+#### （5）尾插操作
+功能：在顺序表的末尾插入新元素，是最常用的插入方式之一。
+```cpp
+/**
+ * 尾插：在顺序表末尾插入元素
+ * @param psl 指向顺序表的指针
+ * @param value 要插入的元素值
+ */
+void SeqListPushBack(SeqList* psl, SLDataType value) {
+    assert(psl != NULL);
+    
+    // 先检查容量，不足则扩容
+    SeqListCheckCapacity(psl);
+    
+    // 末尾位置插入元素，有效元素数+1
+    psl->array[psl->size] = value;
+    psl->size++;
+}
+```
+
+#### （6）头插操作
+功能：在顺序表的头部插入新元素，需将原有元素全部后移一位。
+```cpp
+/**
+ * 头插：在顺序表头部插入元素
+ * @param psl 指向顺序表的指针
+ * @param value 要插入的元素值
+ */
+void SeqListPushFront(SeqList* psl, SLDataType value) {
+    assert(psl != NULL);
+    
+    // 检查容量，不足则扩容
+    SeqListCheckCapacity(psl);
+    
+    // 原有元素从后往前依次后移一位（避免覆盖）
+    for (int i = psl->size - 1; i >= 0; i--) {
+        psl->array[i + 1] = psl->array[i];
+    }
+    
+    // 头部插入新元素，有效元素数+1
+    psl->array[0] = value;
+    psl->size++;
+}
+```
+
+#### （7）尾删操作
+功能：删除顺序表末尾的元素，只需将有效元素数减1（逻辑删除，物理空间保留）。
+```cpp
+/**
+ * 尾删：删除顺序表末尾的元素
+ * @param psl 指向顺序表的指针
+ */
+void SeqListPopBack(SeqList* psl) {
+    assert(psl != NULL);
+    assert(psl->size > 0); // 断言：空表不能删除
+    
+    // 有效元素数减1，逻辑上删除末尾元素
+    psl->size--;
+}
+```
+
+#### （8）头删操作
+功能：删除顺序表头部的元素，需将后续元素全部前移一位。
+```cpp
+/**
+ * 头删：删除顺序表头部的元素
+ * @param psl 指向顺序表的指针
+ */
+void SeqListPopFront(SeqList* psl) {
+    assert(psl != NULL);
+    assert(psl->size > 0); // 空表不能删除
+    
+    // 后续元素依次前移一位，覆盖头部元素
+    for (int i = 1; i < psl->size; i++) {
+        psl->array[i - 1] = psl->array[i];
+    }
+    
+    // 有效元素数减1
+    psl->size--;
+}
+```
+
+#### （9）指定位置插入
+功能：在顺序表的指定下标位置插入元素，是头插/尾插的通用形式。
+```cpp
+/**
+ * 指定位置插入元素
+ * @param psl 指向顺序表的指针
+ * @param pos 插入位置（下标，0 <= pos <= size）
+ * @param value 要插入的元素值
+ */
+void SeqListInsert(SeqList* psl, int pos, SLDataType value) {
+    assert(psl != NULL);
+    // 断言：插入位置合法（pos可以等于size，等价于尾插）
+    assert(pos >= 0 && pos <= psl->size);
+    
+    // 检查容量，不足则扩容
+    SeqListCheckCapacity(psl);
+    
+    // 从pos位置开始，原有元素后移一位
+    for (int i = psl->size - 1; i >= pos; i--) {
+        psl->array[i + 1] = psl->array[i];
+    }
+    
+    // 插入新元素，有效元素数+1
+    psl->array[pos] = value;
+    psl->size++;
+}
+```
+
+#### （10）指定位置删除
+功能：删除顺序表指定下标位置的元素。
+```cpp
+/**
+ * 指定位置删除元素
+ * @param psl 指向顺序表的指针
+ * @param pos 要删除的元素下标（0 <= pos < size）
+ */
+void SeqListErase(SeqList* psl, int pos) {
+    assert(psl != NULL);
+    // 断言：删除位置合法
+    assert(pos >= 0 && pos < psl->size);
+    
+    // 从pos+1位置开始，元素前移一位，覆盖待删除元素
+    for (int i = pos + 1; i < psl->size; i++) {
+        psl->array[i - 1] = psl->array[i];
+    }
+    
+    // 有效元素数减1
+    psl->size--;
+}
+```
+
+#### （11）按值查找
+功能：查找指定值的元素，返回其下标；未找到则返回-1。
+```cpp
+/**
+ * 按值查找元素
+ * @param psl 指向顺序表的指针
+ * @param value 要查找的元素值
+ * @return 找到返回下标，未找到返回-1
+ */
+int SeqListFind(SeqList* psl, SLDataType value) {
+    assert(psl != NULL);
+    
+    // 遍历顺序表，比对元素值
+    for (int i = 0; i < psl->size; i++) {
+        if (psl->array[i] == value) {
+            return i; // 找到，返回下标
+        }
+    }
+    
+    return -1; // 未找到
+}
+```
+
+#### （12）获取表长
+功能：返回顺序表的有效元素个数。
+```cpp
+/**
+ * 获取顺序表有效元素个数
+ * @param psl 指向顺序表的指针
+ * @return 有效元素数
+ */
+int SeqListSize(SeqList* psl) {
+    assert(psl != NULL);
+    return psl->size;
+}
+```
+
+#### （13）判空操作
+功能：判断顺序表是否为空（有效元素数为0）。
+```cpp
+/**
+ * 判断顺序表是否为空
+ * @param psl 指向顺序表的指针
+ * @return 空返回true，非空返回false
+ */
+bool SeqListIsEmpty(SeqList* psl) {
+    assert(psl != NULL);
+    return psl->size == 0;
+}
+```
+
+### 3. 测试示例
+```cpp
+int main() {
+    // 1. 初始化顺序表
+    SeqList sl;
+    SeqListInit(&sl);
+    
+    // 2. 尾插元素：1,2,3,4
+    SeqListPushBack(&sl, 1);
+    SeqListPushBack(&sl, 2);
+    SeqListPushBack(&sl, 3);
+    SeqListPushBack(&sl, 4);
+    printf("尾插后：");
+    SeqListPrint(&sl); // 输出：1 2 3 4
+    
+    // 3. 头插元素：0
+    SeqListPushFront(&sl, 0);
+    printf("头插后：");
+    SeqListPrint(&sl); // 输出：0 1 2 3 4
+    
+    // 4. 尾删元素
+    SeqListPopBack(&sl);
+    printf("尾删后：");
+    SeqListPrint(&sl); // 输出：0 1 2 3
+    
+    // 5. 头删元素
+    SeqListPopFront(&sl);
+    printf("头删后：");
+    SeqListPrint(&sl); // 输出：1 2 3
+    
+    // 6. 指定位置插入：下标1插入9
+    SeqListInsert(&sl, 1, 9);
+    printf("下标1插入9后：");
+    SeqListPrint(&sl); // 输出：1 9 2 3
+    
+    // 7. 指定位置删除：下标1
+    SeqListErase(&sl, 1);
+    printf("删除下标1后：");
+    SeqListPrint(&sl); // 输出：1 2 3
+    
+    // 8. 按值查找：2
+    int pos = SeqListFind(&sl, 2);
+    if (pos != -1) {
+        printf("找到元素2，下标：%d\n", pos); // 输出：1
+    }
+    
+    // 9. 获取表长
+    printf("顺序表长度：%d\n", SeqListSize(&sl)); // 输出：3
+    
+    // 10. 判空
+    printf("顺序表是否为空：%s\n", SeqListIsEmpty(&sl) ? "是" : "否"); // 输出：否
+    
+    // 11. 销毁顺序表
+    SeqListDestroy(&sl);
+    
+    return 0;
+}
+```
+
+## 四、顺序表的优缺点与适用场景
+### 1. 优点
+- 随机访问：通过下标可直接访问任意元素，时间复杂度 $O(1)$；
+- 存储密度高：无需额外存储指针，内存利用率高；
+- 实现简单：核心操作逻辑直观，开发成本低。
+
+### 2. 缺点
+- 插入/删除效率低：头部/中间插入/删除需移动元素，时间复杂度 $O(n)$；
+- 扩容成本高：扩容需重新分配内存、拷贝数据，且会产生内存碎片；
+- 空间浪费：动态扩容通常按倍数增长（如2倍），易出现“已扩容但未使用”的闲置空间；
+- 内存连续：需要连续的内存空间，数据量较大时可能分配失败。
+
+### 3. 适用场景
+- 数据量固定、极少修改（仅查询/尾插/尾删）；
+- 对随机访问要求高，插入/删除操作少；
+- 内存空间充足，可接受一定的空间浪费。
+
+## 五、顺序表的问题与改进思路
+顺序表的核心痛点是“插入/删除效率低”和“扩容成本高”，针对这些问题：
+1. 若数据频繁插入/删除，优先选择**链表**（链式存储），避免元素移动；
+2. 若需兼顾随机访问和动态扩容，可优化扩容策略（如按1.5倍扩容，减少空间浪费）；
+3. 若数据量极大且需连续存储，可提前预估容量，避免频繁扩容。
+
+## 总结
+1. 顺序表是线性表的顺序存储结构，核心特性是“物理连续、随机访问”；
+2. 动态顺序表通过扩容解决静态表容量固定的问题，是实际开发的主流选择；
+3. 顺序表优势在随机访问，劣势在插入/删除和扩容，需根据场景选择是否使用；
+4. 核心操作中，头插/头删/指定位置插入/删除的时间复杂度为 $O(n)$，其余基础操作（尾插/尾删/查找/判空等）为 $O(1)$ 或 $O(n)$（查找）。

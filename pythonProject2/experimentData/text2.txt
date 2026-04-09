@@ -1,0 +1,460 @@
+### 图的核心基础概念
+1. 图的定义：图 $G=(V,E)$ 由顶点集 $V$ 和边集 $E$ 组成。每条边对应点对 $(v,w)$（$v,w \in V$），点对有序为**有向图**，无序为**无向图**。
+2. 邻接点：若顶点 $v$ 与 $w$ 间存在边，则称 $v$ 与 $w$ 邻接。
+3. 权：与边相关的数值。
+4. 路径：顶点 $v_1$ 到 $v_k$ 的顶点序列 $v_1,v_2,\dots,v_k$。
+5. 连通图：无向图中任意两个顶点间都存在路径。
+6. 完全图：任意两个顶点间都存在边的图。
+7. 稀疏图/稠密图：边数量少为稀疏图，接近完全图为稠密图。
+
+### 1. 深度优先遍历（DFS）
+#### 核心思想
+类似树的先序遍历，优先向深度探索，访问完一个顶点的所有邻接顶点后回溯。
+- 步骤：
+  1. 访问起始顶点 $v$ 并标记；
+  2. 选择 $v$ 未访问的邻接点 $w$ 作为新起点，递归遍历；
+  3. 非连通图需遍历所有连通分量，借助 `Visit[]` 数组标记访问状态（1=已访问，0=未访问）。
+
+#### 邻接矩阵实现（DFS）
+```cpp
+#include <iostream>
+#define maxn 20
+using namespace std;
+
+// 顶点类型
+typedef struct VexType {
+    int code;    // 顶点编号
+    char data;   // 顶点信息
+} VexType;
+
+// 邻接矩阵类型
+typedef struct Graph {
+    int arcs[maxn][maxn]; // 邻接矩阵
+    int vexnum, arcnum;   // 顶点数、边数
+    VexType vexs[maxn];   // 顶点信息
+    int type;             // 1=无向图，2=有向图
+} Graph;
+
+int Visit[maxn] = {0}; // 访问标记数组
+
+// 创建图（邻接矩阵）
+void Create_Graph(Graph& G) {
+    cout << "请输入图的类型（1.无向图 2.有向图）:";
+    cin >> G.type;
+    cout << "顶点的个数:";
+    cin >> G.vexnum;
+    cout << "请输入各顶点的名称:";
+    for (int i = 0; i < G.vexnum; i++) {
+        cin >> G.vexs[i].data;
+        G.vexs[i].code = i;
+    }
+    // 邻接矩阵初始化
+    for (int i = 0; i < G.vexnum; i++)
+        for (int j = 0; j < G.vexnum; j++)
+            G.arcs[i][j] = 0;
+    
+    cout << "请输入边的个数:";
+    cin >> G.arcnum;
+    cout << "请输入各边起点和终点的编号及权重：" << endl;
+    int x, y, w;
+    for (int i = 0; i < G.arcnum; i++) {
+        cin >> x >> y >> w;
+        if (G.type == 1) { // 无向图对称赋值
+            G.arcs[x][y] = w;
+            G.arcs[y][x] = w;
+        } else {
+            G.arcs[x][y] = w;
+        }
+    }
+}
+
+// 递归实现DFS
+void DFS(Graph G, int n) {
+    Visit[n] = 1;
+    cout << G.vexs[n].data;
+    for (int i = 0; i < G.vexnum; i++) {
+        // 遍历未访问的邻接点
+        if (!Visit[i] && (G.arcs[n][i] > 0 || G.arcs[i][n] > 0)) {
+            DFS(G, i);
+        }
+    }
+}
+
+// 遍历所有连通分量
+void DFS_Graph(Graph G) {
+    for (int i = 0; i < G.vexnum; i++) Visit[i] = 0;
+    for (int i = 0; i < G.vexnum; i++)
+        if (!Visit[i]) DFS(G, i);
+}
+
+int main() {
+    Graph G;
+    Create_Graph(G);
+    cout << "DFS:";
+    DFS_Graph(G);
+    cout << endl;
+    return 0;
+}
+```
+
+#### 邻接表实现（DFS）
+```cpp
+#include <iostream>
+#include <queue>
+#define SIZE 20
+#define NEWSIZE 20
+using namespace std;
+
+// 边结点结构
+typedef struct ArcNode {
+    int adjvex;          // 终点编号
+    int weight;          // 权值
+    struct ArcNode* nextarc; // 下一条边
+} ArcNode;
+
+// 顶点结构
+typedef struct VexNode {
+    char data;
+    ArcNode* firstarc;   // 第一条边
+} VexNode;
+
+// 邻接表结构
+typedef struct Graph {
+    VexNode* VNode;      // 邻接表
+    int vexnum, arcnum;  // 顶点数、边数
+    int type;            // 1=无向图，2=有向图
+    int size;            // 邻接表大小
+} Graph;
+
+int* Visit; // 访问标记数组
+
+// 创建图（邻接表）
+void Create_Graph(Graph& G) {
+    cout << "请输入图的类型（1.无向图 2.有向图）:";
+    cin >> G.type;
+    cout << "顶点的个数:";
+    cin >> G.vexnum;
+    
+    // 动态分配邻接表空间
+    G.VNode = (VexNode*)malloc(SIZE * sizeof(VexNode));
+    G.size = SIZE;
+    while (G.size < G.vexnum) {
+        G.VNode = (VexNode*)realloc(G.VNode, (G.size + NEWSIZE) * sizeof(VexNode));
+        G.size += NEWSIZE;
+    }
+    Visit = (int*)malloc((G.size + 10) * sizeof(int));
+    
+    // 初始化顶点
+    cout << "请输入各顶点的名称:";
+    for (int i = 0; i < G.vexnum; i++) {
+        cin >> G.VNode[i].data;
+        G.VNode[i].firstarc = NULL;
+    }
+    
+    cout << "请输入边的个数:";
+    cin >> G.arcnum;
+    cout << "请输入各边起点和终点的编号及权重：" << endl;
+    int x, y, w;
+    ArcNode* p, * q;
+    for (int i = 0; i < G.arcnum; i++) {
+        cin >> x >> y >> w;
+        // 创建边结点
+        p = (ArcNode*)malloc(sizeof(ArcNode));
+        p->nextarc = NULL;
+        p->adjvex = y;
+        p->weight = w;
+        
+        // 插入到链表末尾
+        q = G.VNode[x].firstarc;
+        if (q == NULL) {
+            G.VNode[x].firstarc = p;
+        } else {
+            while (q->nextarc != NULL) q = q->nextarc;
+            q->nextarc = p;
+        }
+        
+        // 无向图添加对称边
+        if (G.type == 1) {
+            p = (ArcNode*)malloc(sizeof(ArcNode));
+            p->nextarc = NULL;
+            p->adjvex = x;
+            p->weight = w;
+            q = G.VNode[y].firstarc;
+            if (q == NULL) {
+                G.VNode[y].firstarc = p;
+            } else {
+                while (q->nextarc != NULL) q = q->nextarc;
+                q->nextarc = p;
+            }
+        }
+    }
+}
+
+// 递归实现DFS
+void DFS(Graph G, int n) {
+    Visit[n] = 1;
+    cout << G.VNode[n].data;
+    ArcNode* p = G.VNode[n].firstarc;
+    while (p) {
+        if (!Visit[p->adjvex]) {
+            DFS(G, p->adjvex);
+        }
+        p = p->nextarc;
+    }
+}
+
+// 遍历所有连通分量
+void DFS_Graph(Graph G) {
+    for (int i = 0; i < G.vexnum; i++) Visit[i] = 0;
+    for (int i = 0; i < G.vexnum; i++)
+        if (!Visit[i]) DFS(G, i);
+}
+
+int main() {
+    Graph G;
+    Create_Graph(G);
+    cout << "DFS:";
+    DFS_Graph(G);
+    cout << endl;
+    return 0;
+}
+```
+
+### 2. 广度优先遍历（BFS）
+#### 核心思想
+类似树的层序遍历，按层次访问顶点，借助队列实现。
+- 步骤：
+  1. 访问起始顶点 $v$ 并标记，入队；
+  2. 队头顶点出队，依次访问其未标记的邻接点，标记后入队；
+  3. 重复步骤2直到队空，非连通图需遍历所有连通分量。
+
+#### 邻接矩阵实现（BFS）
+```cpp
+#include <iostream>
+#include <queue>
+#define maxn 20
+using namespace std;
+
+// 顶点类型
+typedef struct VexType {
+    int code;    // 顶点编号
+    char data;   // 顶点信息
+} VexType;
+
+// 邻接矩阵类型
+typedef struct Graph {
+    int arcs[maxn][maxn]; // 邻接矩阵
+    int vexnum, arcnum;   // 顶点数、边数
+    VexType vexs[maxn];   // 顶点信息
+    int type;             // 1=无向图，2=有向图
+} Graph;
+
+int Visit[maxn] = {0}; // 访问标记数组
+
+// 创建图（邻接矩阵）
+void Create_Graph(Graph& G) {
+    cout << "请输入图的类型（1.无向图 2.有向图）:";
+    cin >> G.type;
+    cout << "顶点的个数:";
+    cin >> G.vexnum;
+    cout << "请输入各顶点的名称:";
+    for (int i = 0; i < G.vexnum; i++) {
+        cin >> G.vexs[i].data;
+        G.vexs[i].code = i;
+    }
+    // 邻接矩阵初始化
+    for (int i = 0; i < G.vexnum; i++)
+        for (int j = 0; j < G.vexnum; j++)
+            G.arcs[i][j] = 0;
+    
+    cout << "请输入边的个数:";
+    cin >> G.arcnum;
+    cout << "请输入各边起点和终点的编号及权重：" << endl;
+    int x, y, w;
+    for (int i = 0; i < G.arcnum; i++) {
+        cin >> x >> y >> w;
+        if (G.type == 1) { // 无向图对称赋值
+            G.arcs[x][y] = w;
+            G.arcs[y][x] = w;
+        } else {
+            G.arcs[x][y] = w;
+        }
+    }
+}
+
+// 队列实现BFS
+void BFS(Graph G, int n) {
+    queue<int> Q;
+    Visit[n] = 1;
+    cout << G.vexs[n].data;
+    Q.push(n);
+    while (!Q.empty()) {
+        n = Q.front();
+        Q.pop();
+        for (int i = 0; i < G.vexnum; i++) {
+            if (!Visit[i] && (G.arcs[n][i] > 0 || G.arcs[i][n] > 0)) {
+                Visit[i] = 1;
+                cout << G.vexs[i].data;
+                Q.push(i);
+            }
+        }
+    }
+}
+
+// 遍历所有连通分量
+void BFS_Graph(Graph G) {
+    for (int i = 0; i < G.vexnum; i++) Visit[i] = 0;
+    for (int i = 0; i < G.vexnum; i++)
+        if (!Visit[i]) BFS(G, i);
+}
+
+int main() {
+    Graph G;
+    Create_Graph(G);
+    cout << "BFS:";
+    BFS_Graph(G);
+    cout << endl;
+    return 0;
+}
+```
+
+#### 邻接表实现（BFS）
+```cpp
+#include <iostream>
+#include <queue>
+#define SIZE 20
+#define NEWSIZE 20
+using namespace std;
+
+// 边结点结构
+typedef struct ArcNode {
+    int adjvex;          // 终点编号
+    int weight;          // 权值
+    struct ArcNode* nextarc; // 下一条边
+} ArcNode;
+
+// 顶点结构
+typedef struct VexNode {
+    char data;
+    ArcNode* firstarc;   // 第一条边
+} VexNode;
+
+// 邻接表结构
+typedef struct Graph {
+    VexNode* VNode;      // 邻接表
+    int vexnum, arcnum;  // 顶点数、边数
+    int type;            // 1=无向图，2=有向图
+    int size;            // 邻接表大小
+} Graph;
+
+int* Visit; // 访问标记数组
+
+// 创建图（邻接表）
+void Create_Graph(Graph& G) {
+    cout << "请输入图的类型（1.无向图 2.有向图）:";
+    cin >> G.type;
+    cout << "顶点的个数:";
+    cin >> G.vexnum;
+    
+    // 动态分配邻接表空间
+    G.VNode = (VexNode*)malloc(SIZE * sizeof(VexNode));
+    G.size = SIZE;
+    while (G.size < G.vexnum) {
+        G.VNode = (VexNode*)realloc(G.VNode, (G.size + NEWSIZE) * sizeof(VexNode));
+        G.size += NEWSIZE;
+    }
+    Visit = (int*)malloc((G.size + 10) * sizeof(int));
+    
+    // 初始化顶点
+    cout << "请输入各顶点的名称:";
+    for (int i = 0; i < G.vexnum; i++) {
+        cin >> G.VNode[i].data;
+        G.VNode[i].firstarc = NULL;
+    }
+    
+    cout << "请输入边的个数:";
+    cin >> G.arcnum;
+    cout << "请输入各边起点和终点的编号及权重：" << endl;
+    int x, y, w;
+    ArcNode* p, * q;
+    for (int i = 0; i < G.arcnum; i++) {
+        cin >> x >> y >> w;
+        // 创建边结点
+        p = (ArcNode*)malloc(sizeof(ArcNode));
+        p->nextarc = NULL;
+        p->adjvex = y;
+        p->weight = w;
+        
+        // 插入到链表末尾
+        q = G.VNode[x].firstarc;
+        if (q == NULL) {
+            G.VNode[x].firstarc = p;
+        } else {
+            while (q->nextarc != NULL) q = q->nextarc;
+            q->nextarc = p;
+        }
+        
+        // 无向图添加对称边
+        if (G.type == 1) {
+            p = (ArcNode*)malloc(sizeof(ArcNode));
+            p->nextarc = NULL;
+            p->adjvex = x;
+            p->weight = w;
+            q = G.VNode[y].firstarc;
+            if (q == NULL) {
+                G.VNode[y].firstarc = p;
+            } else {
+                while (q->nextarc != NULL) q = q->nextarc;
+                q->nextarc = p;
+            }
+        }
+    }
+}
+
+// 队列实现BFS
+void BFS(Graph G, int n) {
+    queue<int> Q;
+    Visit[n] = 1;
+    cout << G.VNode[n].data;
+    Q.push(n);
+    while (!Q.empty()) {
+        n = Q.front();
+        Q.pop();
+        ArcNode* p = G.VNode[n].firstarc;
+        while (p) {
+            if (!Visit[p->adjvex]) {
+                Visit[p->adjvex] = 1;
+                cout << G.VNode[p->adjvex].data;
+                Q.push(p->adjvex);
+            }
+            p = p->nextarc;
+        }
+    }
+}
+
+// 遍历所有连通分量
+void BFS_Graph(Graph G) {
+    for (int i = 0; i < G.vexnum; i++) Visit[i] = 0;
+    for (int i = 0; i < G.vexnum; i++)
+        if (!Visit[i]) BFS(G, i);
+}
+
+int main() {
+    Graph G;
+    Create_Graph(G);
+    cout << "BFS:";
+    BFS_Graph(G);
+    cout << endl;
+    return 0;
+}
+```
+
+### 关键复杂度与特性
+1. 时间复杂度：邻接矩阵DFS/BFS为 $O(n^2)$（$n$ 为顶点数），邻接表为 $O(n+e)$（$e$ 为边数）；
+2. 空间复杂度：DFS依赖递归栈（最坏 $O(n)$），BFS依赖队列（最坏 $O(n)$）；
+3. 邻接表优势：空间效率更高（尤其稀疏图），但实现复杂度略高；邻接矩阵优势：访问邻接点更直接，实现简单。
+
+### 总结
+1. 图的遍历核心：DFS（递归+栈，深度优先）、BFS（队列，层次优先），均需 `Visit[]` 标记访问状态，非连通图需遍历所有连通分量。
+2. 存储方式选择：稀疏图优先邻接表（空间/时间更优），稠密图可选用邻接矩阵（实现简单）。
+3. 无向图处理：邻接矩阵/邻接表需为对称边赋值，有向图仅需处理单向边。

@@ -1,0 +1,17 @@
+{
+  "total_files": 55,
+  "entity_types": 10,
+  "relation_types": 14,
+  "entity_samples": {
+    "train": 2575,
+    "val": 368,
+    "test": 736,
+    "total": 3679
+  },
+  "relation_samples": {
+    "train": 2045,
+    "val": 293,
+    "test": 585,
+    "total": 2923
+  }
+}

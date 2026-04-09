@@ -1,0 +1,2946 @@
+[
+  {
+    "text": "最短路径",
+    "entity_text": "树",
+    "entity_type": "树形结构",
+    "start": 0,
+    "end": 1,
+    "file": "page_006_010.txt"
+  },
+  {
+    "text": "表6.1",
+    "entity_text": "图6.19(a)",
+    "entity_type": "图结构",
+    "start": 204,
+    "end": 213,
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "图7.16",
+    "entity_text": "查找",
+    "entity_type": "算法",
+    "start": 41,
+    "end": 43,
+    "file": "page_211_215.txt"
+  },
+  {
+    "text": "后插法创建单链表",
+    "entity_text": "计数器",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_041_045.txt"
+  },
+  {
+    "text": "移动次数",
+    "entity_text": "记录",
+    "entity_type": "核心概念",
+    "start": 5,
+    "end": 7,
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "i",
+    "entity_text": "插入排序",
+    "entity_type": "算法",
+    "start": 424,
+    "end": 428,
+    "file": "page_241_245.txt"
+  },
+  {
+    "text": "O(n)",
+    "entity_text": "栈顶元素",
+    "entity_type": "核心概念",
+    "start": 111,
+    "end": 115,
+    "file": "page_081_085.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "RL型",
+    "entity_type": "算法",
+    "start": 50,
+    "end": 53,
+    "file": "page_236_240.txt"
+  },
+  {
+    "text": "取队头元素",
+    "entity_text": "front",
+    "entity_type": "核心概念",
+    "start": 15,
+    "end": 20,
+    "file": "page_076_080.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "entity_text": "初始化",
+    "entity_type": "算法",
+    "start": 48,
+    "end": 51,
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "ls[1]",
+    "entity_text": "静态链表",
+    "entity_type": "数据结构",
+    "start": 0,
+    "end": 0,
+    "file": "page_266_270.txt"
+  },
+  {
+    "text": "右子树",
+    "entity_text": "结点",
+    "entity_type": "树形结构",
+    "start": 43,
+    "end": 45,
+    "file": "page_206_210.txt"
+  },
+  {
+    "text": "双层循环",
+    "entity_text": "O(n)",
+    "entity_type": "性能指标",
+    "start": 0,
+    "end": 0,
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "i",
+    "entity_text": "直接插入排序",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 6,
+    "file": "page_241_245.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "entity_text": "拆分",
+    "entity_type": "算法",
+    "start": 44,
+    "end": 46,
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "索引表",
+    "entity_text": "双亲结点",
+    "entity_type": "核心概念",
+    "start": 19,
+    "end": 23,
+    "file": "page_271_275.txt"
+  },
+  {
+    "text": "类C语言",
+    "entity_text": "类",
+    "entity_type": "核心概念",
+    "start": 344,
+    "end": 345,
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "删除",
+    "entity_text": "查找函数SearchBTree",
+    "entity_type": "算法",
+    "start": 130,
+    "end": 150,
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "森林",
+    "entity_text": "线索",
+    "entity_type": "核心概念",
+    "start": 262,
+    "end": 264,
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "右子树",
+    "entity_text": "分块查找",
+    "entity_type": "算法",
+    "start": 8,
+    "end": 12,
+    "file": "page_206_210.txt"
+  },
+  {
+    "text": "Lw",
+    "entity_text": "链式结构",
+    "entity_type": "线性结构",
+    "start": 422,
+    "end": 426,
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "entity_text": "终点",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 2,
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "树高",
+    "entity_text": "邻接表",
+    "entity_type": "数据结构",
+    "start": 156,
+    "end": 159,
+    "file": "page_191_195.txt"
+  },
+  {
+    "text": "Fi",
+    "entity_text": "叶子",
+    "entity_type": "核心概念",
+    "start": 39,
+    "end": 41,
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "计数器",
+    "entity_text": "邻接表",
+    "entity_type": "图结构",
+    "start": 0,
+    "end": 0,
+    "file": "page_036_040.txt"
+  },
+  {
+    "text": "移动次数",
+    "entity_text": "Algo-SelectionSort-LinkList",
+    "entity_type": "算法",
+    "start": 21,
+    "end": 46,
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "右子树",
+    "entity_text": "算法 7.4",
+    "entity_type": "算法",
+    "start": 256,
+    "end": 262,
+    "file": "page_206_210.txt"
+  },
+  {
+    "text": "i",
+    "entity_text": "冒泡排序",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 4,
+    "file": "page_241_245.txt"
+  },
+  {
+    "text": "叶子结点",
+    "entity_text": "图8.6",
+    "entity_type": "著作",
+    "start": 0,
+    "end": 4,
+    "file": "page_251_255.txt"
+  },
+  {
+    "text": "渐近阶",
+    "entity_text": "data",
+    "entity_type": "核心概念",
+    "start": 17,
+    "end": 21,
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "entity_text": "最早发生时间",
+    "entity_type": "核心概念",
+    "start": 218,
+    "end": 224,
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "entity_text": "事件",
+    "entity_type": "核心概念",
+    "start": 199,
+    "end": 201,
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "C语言",
+    "entity_text": "时间复杂度",
+    "entity_type": "性能指标",
+    "start": 456,
+    "end": 461,
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "算法4.4",
+    "entity_text": "next",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 4,
+    "file": "page_101_105.txt"
+  },
+  {
+    "text": "Fi",
+    "entity_text": "S2",
+    "entity_type": "线性结构",
+    "start": 279,
+    "end": 281,
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "交换",
+    "entity_text": "时间复杂度",
+    "entity_type": "性能指标",
+    "start": 318,
+    "end": 323,
+    "file": "page_256_260.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "QueueEmpty",
+    "entity_type": "算法",
+    "start": 324,
+    "end": 334,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "森林",
+    "entity_text": "先序遍历",
+    "entity_type": "算法",
+    "start": 4,
+    "end": 8,
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "O(n)",
+    "entity_text": "取队头元素",
+    "entity_type": "算法",
+    "start": 615,
+    "end": 620,
+    "file": "page_081_085.txt"
+  },
+  {
+    "text": "类C语言",
+    "entity_text": "顺序存储结构",
+    "entity_type": "数据结构",
+    "start": 220,
+    "end": 226,
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "entity_text": "List",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 4,
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "entity_text": "GetReal",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 7,
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "森林",
+    "entity_text": "空间复杂度",
+    "entity_type": "性能指标",
+    "start": 188,
+    "end": 193,
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "算法4.4",
+    "entity_text": "S",
+    "entity_type": "数据结构",
+    "start": 426,
+    "end": 427,
+    "file": "page_101_105.txt"
+  },
+  {
+    "text": "森林",
+    "entity_text": "O(n)",
+    "entity_type": "性能指标",
+    "start": 182,
+    "end": 186,
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "entity_text": "平方取中",
+    "entity_type": "算法",
+    "start": 128,
+    "end": 132,
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "树高",
+    "entity_text": "关键路径",
+    "entity_type": "核心概念",
+    "start": 140,
+    "end": 144,
+    "file": "page_191_195.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "entity_text": "有向环",
+    "entity_type": "图结构",
+    "start": 140,
+    "end": 143,
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "表6.1",
+    "entity_text": "连通分量",
+    "entity_type": "核心概念",
+    "start": 37,
+    "end": 41,
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "移动次数",
+    "entity_text": "单链表",
+    "entity_type": "线性结构",
+    "start": 0,
+    "end": 3,
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "贪心算法",
+    "entity_text": "结点",
+    "entity_type": "核心概念",
+    "start": 56,
+    "end": 58,
+    "file": "page_141_145.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "乘",
+    "entity_type": "核心概念",
+    "start": 128,
+    "end": 129,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "人工智能",
+    "entity_text": "n维数组",
+    "entity_type": "数据结构",
+    "start": 78,
+    "end": 83,
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "叶子",
+    "entity_type": "核心概念",
+    "start": 24,
+    "end": 26,
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "渐近阶",
+    "entity_text": "GetTop",
+    "entity_type": "算法",
+    "start": 40,
+    "end": 46,
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "entity_text": "length",
+    "entity_type": "核心概念",
+    "start": 394,
+    "end": 400,
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "逆波兰式",
+    "entity_text": "存储结构",
+    "entity_type": "核心概念",
+    "start": 7,
+    "end": 11,
+    "file": "page_126_130.txt"
+  },
+  {
+    "text": "深度",
+    "entity_text": "后序序列",
+    "entity_type": "算法",
+    "start": 9,
+    "end": 13,
+    "file": "page_131_135.txt"
+  },
+  {
+    "text": "ADT Graph",
+    "entity_text": "SNS",
+    "entity_type": "核心概念",
+    "start": 394,
+    "end": 397,
+    "file": "page_156_160.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "entity_text": "关键活动",
+    "entity_type": "核心概念",
+    "start": 414,
+    "end": 418,
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "关系运算符",
+    "entity_type": "核心概念",
+    "start": 69,
+    "end": 74,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "CreatePolyn",
+    "entity_text": "SqList",
+    "entity_type": "数据结构",
+    "start": 69,
+    "end": 75,
+    "file": "page_051_055.txt"
+  },
+  {
+    "text": "类C语言",
+    "entity_text": "队列",
+    "entity_type": "线性结构",
+    "start": 45,
+    "end": 47,
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "entity_text": "delete",
+    "entity_type": "核心概念",
+    "start": 528,
+    "end": 534,
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "有向图",
+    "entity_text": "主串",
+    "entity_type": "核心概念",
+    "start": 228,
+    "end": 230,
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "人工智能",
+    "entity_text": "n 阶矩阵",
+    "entity_type": "数据结构",
+    "start": 0,
+    "end": 0,
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "entity_text": "v1",
+    "entity_type": "核心概念",
+    "start": 259,
+    "end": 261,
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "路径长度",
+    "entity_text": "OPTR栈",
+    "entity_type": "数据结构",
+    "start": 56,
+    "end": 62,
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "深度",
+    "entity_text": "BiTree",
+    "entity_type": "数据结构",
+    "start": 156,
+    "end": 162,
+    "file": "page_131_135.txt"
+  },
+  {
+    "text": "算法4.4",
+    "entity_text": "next[1]",
+    "entity_type": "核心概念",
+    "start": 28,
+    "end": 34,
+    "file": "page_101_105.txt"
+  },
+  {
+    "text": "Search_Seq",
+    "entity_text": "线性表",
+    "entity_type": "线性结构",
+    "start": 28,
+    "end": 31,
+    "file": "page_196_200.txt"
+  },
+  {
+    "text": "路径长度",
+    "entity_text": "后序序列",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 4,
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "移动次数",
+    "entity_text": "快速查找",
+    "entity_type": "算法",
+    "start": 83,
+    "end": 87,
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "有向图",
+    "entity_text": "取表头",
+    "entity_type": "算法",
+    "start": 268,
+    "end": 271,
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "表6.1",
+    "entity_text": "DFS_AM",
+    "entity_type": "算法",
+    "start": 184,
+    "end": 190,
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "entity_text": "vl",
+    "entity_type": "核心概念",
+    "start": 62,
+    "end": 64,
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "平衡因子",
+    "entity_type": "核心概念",
+    "start": 714,
+    "end": 718,
+    "file": "page_236_240.txt"
+  },
+  {
+    "text": "树高",
+    "entity_text": "电话",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_191_195.txt"
+  },
+  {
+    "text": "逆波兰式",
+    "entity_text": "先序遍历",
+    "entity_type": "算法",
+    "start": 200,
+    "end": 204,
+    "file": "page_126_130.txt"
+  },
+  {
+    "text": "旋转操作",
+    "entity_text": "parent",
+    "entity_type": "核心概念",
+    "start": 144,
+    "end": 150,
+    "file": "page_216_220.txt"
+  },
+  {
+    "text": "森林",
+    "entity_text": "线性表",
+    "entity_type": "线性结构",
+    "start": 383,
+    "end": 386,
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "entity_text": "多项式",
+    "entity_type": "核心概念",
+    "start": 3,
+    "end": 6,
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "计数器",
+    "entity_text": "物理相邻",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_036_040.txt"
+  },
+  {
+    "text": "效率",
+    "entity_text": "结点大小",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "O (m × n)",
+    "entity_text": "链表",
+    "entity_type": "线性结构",
+    "start": 430,
+    "end": 432,
+    "file": "page_046_050.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "字符栈",
+    "entity_type": "数据结构",
+    "start": 0,
+    "end": 0,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "人工智能",
+    "entity_text": "FORTRAN",
+    "entity_type": "著作",
+    "start": 0,
+    "end": 7,
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "有向图",
+    "entity_text": "多层次的结构",
+    "entity_type": "核心概念",
+    "start": 156,
+    "end": 162,
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "计数器",
+    "entity_text": "空表",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_036_040.txt"
+  },
+  {
+    "text": "topo[i]",
+    "entity_text": "D^(3)",
+    "entity_type": "核心概念",
+    "start": 48,
+    "end": 53,
+    "file": "page_181_185.txt"
+  },
+  {
+    "text": "效率",
+    "entity_text": "链表存储结构",
+    "entity_type": "线性结构",
+    "start": 191,
+    "end": 197,
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "Fi",
+    "entity_text": "K",
+    "entity_type": "核心概念",
+    "start": 28,
+    "end": 29,
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "平衡二叉排序树",
+    "entity_type": "树形结构",
+    "start": 114,
+    "end": 121,
+    "file": "page_236_240.txt"
+  },
+  {
+    "text": "森林",
+    "entity_text": "算法5.8",
+    "entity_type": "算法",
+    "start": 19,
+    "end": 25,
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "变型树",
+    "entity_type": "树形结构",
+    "start": 182,
+    "end": 185,
+    "file": "page_236_240.txt"
+  },
+  {
+    "text": "双层循环",
+    "entity_text": "k 次方阶 O (nk)",
+    "entity_type": "性能指标",
+    "start": 0,
+    "end": 0,
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "B-树",
+    "entity_type": "树形结构",
+    "start": 304,
+    "end": 307,
+    "file": "page_236_240.txt"
+  },
+  {
+    "text": "Fi",
+    "entity_text": "二维数组",
+    "entity_type": "线性结构",
+    "start": 224,
+    "end": 228,
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "ADT Graph",
+    "entity_text": "150定律",
+    "entity_type": "核心概念",
+    "start": 226,
+    "end": 231,
+    "file": "page_156_160.txt"
+  },
+  {
+    "text": "渐近阶",
+    "entity_text": "TraverseList",
+    "entity_type": "算法",
+    "start": 40,
+    "end": 52,
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "entity_text": "修改",
+    "entity_type": "算法",
+    "start": 135,
+    "end": 137,
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "entity_text": "存储密度",
+    "entity_type": "性能指标",
+    "start": 295,
+    "end": 299,
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "ls[1]",
+    "entity_text": "根结点",
+    "entity_type": "核心概念",
+    "start": 341,
+    "end": 344,
+    "file": "page_266_270.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "entity_text": "OVERFLOW",
+    "entity_type": "核心概念",
+    "start": 84,
+    "end": 92,
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "类C语言",
+    "entity_text": "操作系统",
+    "entity_type": "核心概念",
+    "start": 184,
+    "end": 188,
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "双层循环",
+    "entity_text": "循环",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "删除",
+    "entity_text": "根结点",
+    "entity_type": "核心概念",
+    "start": 100,
+    "end": 103,
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "删除",
+    "entity_text": "F结点",
+    "entity_type": "树形结构",
+    "start": 151,
+    "end": 154,
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "算法4.4",
+    "entity_text": "主串",
+    "entity_type": "数据结构",
+    "start": 96,
+    "end": 98,
+    "file": "page_101_105.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "entity_text": "数组",
+    "entity_type": "数据结构",
+    "start": 0,
+    "end": 2,
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "取队头元素",
+    "entity_text": "尾指针",
+    "entity_type": "核心概念",
+    "start": 44,
+    "end": 47,
+    "file": "page_076_080.txt"
+  },
+  {
+    "text": "Lw",
+    "entity_text": "程序设计技巧",
+    "entity_type": "核心概念",
+    "start": 232,
+    "end": 239,
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "topo[i]",
+    "entity_text": "直接前驱",
+    "entity_type": "核心概念",
+    "start": 355,
+    "end": 359,
+    "file": "page_181_185.txt"
+  },
+  {
+    "text": "Fi",
+    "entity_text": "族谱",
+    "entity_type": "核心概念",
+    "start": 357,
+    "end": 359,
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "森林",
+    "entity_text": "rchild",
+    "entity_type": "核心概念",
+    "start": 530,
+    "end": 536,
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "森林",
+    "entity_text": "二叉树",
+    "entity_type": "树形结构",
+    "start": 3,
+    "end": 6,
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "交换排序",
+    "entity_text": "缩小增量排序",
+    "entity_type": "算法",
+    "start": 317,
+    "end": 323,
+    "file": "page_246_250.txt"
+  },
+  {
+    "text": "后插法创建单链表",
+    "entity_text": "线性表",
+    "entity_type": "线性结构",
+    "start": 142,
+    "end": 145,
+    "file": "page_041_045.txt"
+  },
+  {
+    "text": "效率",
+    "entity_text": "DestroyString",
+    "entity_type": "算法",
+    "start": 131,
+    "end": 144,
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "索引表",
+    "entity_text": "内存",
+    "entity_type": "数据结构",
+    "start": 136,
+    "end": 138,
+    "file": "page_271_275.txt"
+  },
+  {
+    "text": "topo[i]",
+    "entity_text": "直接后继",
+    "entity_type": "核心概念",
+    "start": 363,
+    "end": 367,
+    "file": "page_181_185.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "entity_text": "Sub",
+    "entity_type": "算法",
+    "start": 324,
+    "end": 327,
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "贪心算法",
+    "entity_text": "带权路径长度",
+    "entity_type": "性能指标",
+    "start": 199,
+    "end": 205,
+    "file": "page_141_145.txt"
+  },
+  {
+    "text": "Fi",
+    "entity_text": "A~Z",
+    "entity_type": "核心概念",
+    "start": 114,
+    "end": 117,
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "CreatePolyn",
+    "entity_text": "pb_last",
+    "entity_type": "核心概念",
+    "start": 232,
+    "end": 239,
+    "file": "page_051_055.txt"
+  },
+  {
+    "text": "树高",
+    "entity_text": "路径",
+    "entity_type": "图结构",
+    "start": 0,
+    "end": 0,
+    "file": "page_191_195.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "队列",
+    "entity_type": "数据结构",
+    "start": 27,
+    "end": 29,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "C语言",
+    "entity_text": "GetTop",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 6,
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "entity_text": "连通分量",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 4,
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "删除",
+    "entity_text": "查找",
+    "entity_type": "算法",
+    "start": 124,
+    "end": 126,
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "图7.16",
+    "entity_text": "高度",
+    "entity_type": "性能指标",
+    "start": 240,
+    "end": 242,
+    "file": "page_211_215.txt"
+  },
+  {
+    "text": "ADT BinaryTree",
+    "entity_text": "二叉树",
+    "entity_type": "树形结构",
+    "start": 220,
+    "end": 223,
+    "file": "page_121_125.txt"
+  },
+  {
+    "text": "有向图",
+    "entity_text": "模式匹配算法",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 0,
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "有向图",
+    "entity_text": "模式匹配",
+    "entity_type": "算法",
+    "start": 534,
+    "end": 538,
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "指针",
+    "entity_type": "核心概念",
+    "start": 72,
+    "end": 74,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "图7.16",
+    "entity_text": "RR型",
+    "entity_type": "算法",
+    "start": 142,
+    "end": 145,
+    "file": "page_211_215.txt"
+  },
+  {
+    "text": "Search_Seq",
+    "entity_text": "无向网",
+    "entity_type": "图结构",
+    "start": 0,
+    "end": 3,
+    "file": "page_196_200.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "非递归算法",
+    "entity_type": "算法",
+    "start": 13,
+    "end": 18,
+    "file": "page_236_240.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "entity_text": "一元多项式",
+    "entity_type": "核心概念",
+    "start": 10,
+    "end": 15,
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "Lw",
+    "entity_text": "指针",
+    "entity_type": "核心概念",
+    "start": 14,
+    "end": 16,
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "entity_text": "v0",
+    "entity_type": "核心概念",
+    "start": 39,
+    "end": 41,
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "旋转操作",
+    "entity_text": "平衡",
+    "entity_type": "性能指标",
+    "start": 114,
+    "end": 116,
+    "file": "page_216_220.txt"
+  },
+  {
+    "text": "计数器",
+    "entity_text": "首元结点",
+    "entity_type": "数据结构",
+    "start": 0,
+    "end": 0,
+    "file": "page_036_040.txt"
+  },
+  {
+    "text": "Graph",
+    "entity_text": "data",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 4,
+    "file": "page_166_170.txt"
+  },
+  {
+    "text": "效率",
+    "entity_text": "模式匹配",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 4,
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "O(n)",
+    "entity_text": "Matching",
+    "entity_type": "算法",
+    "start": 56,
+    "end": 64,
+    "file": "page_081_085.txt"
+  },
+  {
+    "text": "人工智能",
+    "entity_text": "存储结构",
+    "entity_type": "核心概念",
+    "start": 34,
+    "end": 38,
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "边界叠加",
+    "entity_text": "B-树",
+    "entity_type": "树形结构",
+    "start": 0,
+    "end": 3,
+    "file": "page_226_230.txt"
+  },
+  {
+    "text": "删除",
+    "entity_text": "3阶",
+    "entity_type": "核心概念",
+    "start": 140,
+    "end": 142,
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "编译原理",
+    "entity_type": "核心概念",
+    "start": 7,
+    "end": 11,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "entity_text": "topo[i]",
+    "entity_type": "核心概念",
+    "start": 257,
+    "end": 264,
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "移动次数",
+    "entity_text": "Algo-ThreeColorSort",
+    "entity_type": "算法",
+    "start": 13,
+    "end": 32,
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "森林",
+    "entity_text": "线索二叉树",
+    "entity_type": "树形结构",
+    "start": 0,
+    "end": 4,
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "路径长度",
+    "entity_text": "层次遍历",
+    "entity_type": "算法",
+    "start": 216,
+    "end": 220,
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "entity_text": "非关键活动",
+    "entity_type": "核心概念",
+    "start": 430,
+    "end": 435,
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "图7.16",
+    "entity_text": "LL型",
+    "entity_type": "算法",
+    "start": 618,
+    "end": 621,
+    "file": "page_211_215.txt"
+  },
+  {
+    "text": "ADT Graph",
+    "entity_text": "网",
+    "entity_type": "图结构",
+    "start": 734,
+    "end": 735,
+    "file": "page_156_160.txt"
+  },
+  {
+    "text": "人工智能",
+    "entity_text": "sa[k]",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "索引表",
+    "entity_text": "败者树",
+    "entity_type": "数据结构",
+    "start": 4,
+    "end": 7,
+    "file": "page_271_275.txt"
+  },
+  {
+    "text": "Fi",
+    "entity_text": "算法设计题",
+    "entity_type": "算法",
+    "start": 78,
+    "end": 83,
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "Fi",
+    "entity_text": "S3",
+    "entity_type": "线性结构",
+    "start": 283,
+    "end": 285,
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "Graph",
+    "entity_text": "访问标志数组",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 5,
+    "file": "page_166_170.txt"
+  },
+  {
+    "text": "删除",
+    "entity_text": "插入",
+    "entity_type": "算法",
+    "start": 218,
+    "end": 220,
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "森林",
+    "entity_text": "线索二叉树",
+    "entity_type": "数据结构",
+    "start": 210,
+    "end": 215,
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "删除",
+    "entity_text": "NewRoot",
+    "entity_type": "算法",
+    "start": 350,
+    "end": 357,
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "旋转操作",
+    "entity_text": "recptr",
+    "entity_type": "核心概念",
+    "start": 211,
+    "end": 217,
+    "file": "page_216_220.txt"
+  },
+  {
+    "text": "Lw",
+    "entity_text": "索引表",
+    "entity_type": "数据结构",
+    "start": 195,
+    "end": 198,
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "entity_text": "n",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "人工智能",
+    "entity_text": "三角矩阵",
+    "entity_type": "数据结构",
+    "start": 0,
+    "end": 0,
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "边界叠加",
+    "entity_text": "散列函数",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 4,
+    "file": "page_226_230.txt"
+  },
+  {
+    "text": "循环语句",
+    "entity_text": "稀疏多项式",
+    "entity_type": "核心概念",
+    "start": 340,
+    "end": 345,
+    "file": "page_026_030.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "entity_text": "带权有向网",
+    "entity_type": "图结构",
+    "start": 0,
+    "end": 5,
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "Lw",
+    "entity_text": "根结点",
+    "entity_type": "树形结构",
+    "start": 0,
+    "end": 3,
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "Lw",
+    "entity_text": "ASL",
+    "entity_type": "性能指标",
+    "start": 348,
+    "end": 351,
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "C语言",
+    "entity_text": "FIFO",
+    "entity_type": "核心概念",
+    "start": 357,
+    "end": 361,
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "贪心算法",
+    "entity_text": "双亲表示法",
+    "entity_type": "数据结构",
+    "start": 39,
+    "end": 44,
+    "file": "page_141_145.txt"
+  },
+  {
+    "text": "旋转操作",
+    "entity_text": "旋转操作",
+    "entity_type": "算法",
+    "start": 33,
+    "end": 37,
+    "file": "page_216_220.txt"
+  },
+  {
+    "text": "路径长度",
+    "entity_text": "EXPT",
+    "entity_type": "数据结构",
+    "start": 368,
+    "end": 372,
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "人工智能",
+    "entity_text": "人工智能",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 4,
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "逆波兰式",
+    "entity_text": "后序遍历",
+    "entity_type": "算法",
+    "start": 212,
+    "end": 216,
+    "file": "page_126_130.txt"
+  },
+  {
+    "text": "交换排序",
+    "entity_text": "Shell's Sort",
+    "entity_type": "算法",
+    "start": 301,
+    "end": 313,
+    "file": "page_246_250.txt"
+  },
+  {
+    "text": "旋转操作",
+    "entity_text": "子树指针",
+    "entity_type": "核心概念",
+    "start": 195,
+    "end": 199,
+    "file": "page_216_220.txt"
+  },
+  {
+    "text": "循环语句",
+    "entity_text": "算法",
+    "entity_type": "算法",
+    "start": 7,
+    "end": 9,
+    "file": "page_026_030.txt"
+  },
+  {
+    "text": "topo[i]",
+    "entity_text": "有向无环图",
+    "entity_type": "数据结构",
+    "start": 8,
+    "end": 13,
+    "file": "page_181_185.txt"
+  },
+  {
+    "text": "类C语言",
+    "entity_text": "图",
+    "entity_type": "数据结构",
+    "start": 535,
+    "end": 536,
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "entity_text": "迪杰斯特拉",
+    "entity_type": "人物",
+    "start": 0,
+    "end": 4,
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "逆波兰式",
+    "entity_text": "链式存储",
+    "entity_type": "数据结构",
+    "start": 459,
+    "end": 463,
+    "file": "page_126_130.txt"
+  },
+  {
+    "text": "森林",
+    "entity_text": "二叉链表",
+    "entity_type": "数据结构",
+    "start": 324,
+    "end": 328,
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "topo[i]",
+    "entity_text": "时间复杂度",
+    "entity_type": "性能指标",
+    "start": 0,
+    "end": 0,
+    "file": "page_181_185.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "entity_text": "ShortestPath_DIJ",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 0,
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "表6.1",
+    "entity_text": "稠密网",
+    "entity_type": "图结构",
+    "start": 1010,
+    "end": 1013,
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "双层循环",
+    "entity_text": "常量阶",
+    "entity_type": "核心概念",
+    "start": 324,
+    "end": 327,
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "空格串",
+    "entity_text": "队列",
+    "entity_type": "数据结构",
+    "start": 6,
+    "end": 8,
+    "file": "page_091_095.txt"
+  },
+  {
+    "text": "渐近阶",
+    "entity_text": "Fact(0)",
+    "entity_type": "算法",
+    "start": 63,
+    "end": 70,
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "文件译码",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 4,
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "渐近阶",
+    "entity_text": "函数调用",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "计数器",
+    "entity_text": "平均次数",
+    "entity_type": "性能指标",
+    "start": 0,
+    "end": 0,
+    "file": "page_036_040.txt"
+  },
+  {
+    "text": "取队头元素",
+    "entity_text": "顺序表",
+    "entity_type": "数据结构",
+    "start": 510,
+    "end": 513,
+    "file": "page_076_080.txt"
+  },
+  {
+    "text": "旋转操作",
+    "entity_text": "LL 型",
+    "entity_type": "算法",
+    "start": 23,
+    "end": 27,
+    "file": "page_216_220.txt"
+  },
+  {
+    "text": "topo[i]",
+    "entity_text": "顶点表示活动的网",
+    "entity_type": "数据结构",
+    "start": 310,
+    "end": 318,
+    "file": "page_181_185.txt"
+  },
+  {
+    "text": "Fi",
+    "entity_text": "空串",
+    "entity_type": "核心概念",
+    "start": 88,
+    "end": 90,
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "entity_text": "H(key)=key%13",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 14,
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "移动次数",
+    "entity_text": "链式基数排序",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 6,
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "entity_text": "C 语言",
+    "entity_type": "核心概念",
+    "start": 548,
+    "end": 552,
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "树高",
+    "entity_text": "O(n + e)",
+    "entity_type": "性能指标",
+    "start": 118,
+    "end": 126,
+    "file": "page_191_195.txt"
+  },
+  {
+    "text": "删除",
+    "entity_text": "m阶B-树",
+    "entity_type": "数据结构",
+    "start": 210,
+    "end": 217,
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "循环语句",
+    "entity_text": "抽象数据类型",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_026_030.txt"
+  },
+  {
+    "text": "Lw",
+    "entity_text": "有序表",
+    "entity_type": "数据结构",
+    "start": 75,
+    "end": 78,
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "表6.1",
+    "entity_text": "普里姆",
+    "entity_type": "人物",
+    "start": 77,
+    "end": 80,
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "类C语言",
+    "entity_text": "基本操作",
+    "entity_type": "核心概念",
+    "start": 66,
+    "end": 70,
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "算法4.4",
+    "entity_text": "SString",
+    "entity_type": "数据结构",
+    "start": 414,
+    "end": 421,
+    "file": "page_101_105.txt"
+  },
+  {
+    "text": "索引表",
+    "entity_text": "n",
+    "entity_type": "性能指标",
+    "start": 104,
+    "end": 105,
+    "file": "page_271_275.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "OPND",
+    "entity_type": "数据结构",
+    "start": 15,
+    "end": 19,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "右子树",
+    "entity_text": "O(log2n)",
+    "entity_type": "性能指标",
+    "start": 39,
+    "end": 47,
+    "file": "page_206_210.txt"
+  },
+  {
+    "text": "类C语言",
+    "entity_text": "类C语言",
+    "entity_type": "著作",
+    "start": 27,
+    "end": 31,
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "后插法创建单链表",
+    "entity_text": "O(n)",
+    "entity_type": "性能指标",
+    "start": 0,
+    "end": 0,
+    "file": "page_041_045.txt"
+  },
+  {
+    "text": "Graph",
+    "entity_text": "连通图",
+    "entity_type": "图结构",
+    "start": 354,
+    "end": 357,
+    "file": "page_166_170.txt"
+  },
+  {
+    "text": "ls[1]",
+    "entity_text": "外部排序所需总的时间",
+    "entity_type": "性能指标",
+    "start": 340,
+    "end": 350,
+    "file": "page_266_270.txt"
+  },
+  {
+    "text": "Graph",
+    "entity_text": "hlink",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 5,
+    "file": "page_166_170.txt"
+  },
+  {
+    "text": "贪心算法",
+    "entity_text": "结点的带权路径长度",
+    "entity_type": "核心概念",
+    "start": 330,
+    "end": 340,
+    "file": "page_141_145.txt"
+  },
+  {
+    "text": "后插法创建单链表",
+    "entity_text": "Algo-ListInsert_Link",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 0,
+    "file": "page_041_045.txt"
+  },
+  {
+    "text": "有向图",
+    "entity_text": "人的DNA",
+    "entity_type": "核心概念",
+    "start": 329,
+    "end": 334,
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "entity_text": "邻接表",
+    "entity_type": "数据结构",
+    "start": 183,
+    "end": 186,
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "Graph",
+    "entity_text": "顶点结点",
+    "entity_type": "核心概念",
+    "start": 120,
+    "end": 124,
+    "file": "page_166_170.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "表5.1(b)",
+    "entity_type": "著作",
+    "start": 186,
+    "end": 194,
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "entity_text": "顺序存储结构",
+    "entity_type": "核心概念",
+    "start": 224,
+    "end": 231,
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "ADT BinaryTree",
+    "entity_text": "RightChild",
+    "entity_type": "算法",
+    "start": 404,
+    "end": 414,
+    "file": "page_121_125.txt"
+  },
+  {
+    "text": "算法4.4",
+    "entity_text": "Pratt",
+    "entity_type": "人物",
+    "start": 0,
+    "end": 5,
+    "file": "page_101_105.txt"
+  },
+  {
+    "text": "图7.16",
+    "entity_text": "图7.14",
+    "entity_type": "著作",
+    "start": 94,
+    "end": 99,
+    "file": "page_211_215.txt"
+  },
+  {
+    "text": "边界叠加",
+    "entity_text": "杂凑法",
+    "entity_type": "算法",
+    "start": 202,
+    "end": 205,
+    "file": "page_226_230.txt"
+  },
+  {
+    "text": "i",
+    "entity_text": "平均情况",
+    "entity_type": "性能指标",
+    "start": 334,
+    "end": 338,
+    "file": "page_241_245.txt"
+  },
+  {
+    "text": "O (m × n)",
+    "entity_text": "算法2.13",
+    "entity_type": "算法",
+    "start": 615,
+    "end": 621,
+    "file": "page_046_050.txt"
+  },
+  {
+    "text": "有向图",
+    "entity_text": "表结点",
+    "entity_type": "数据结构",
+    "start": 44,
+    "end": 47,
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "删除",
+    "entity_text": "高度",
+    "entity_type": "性能指标",
+    "start": 357,
+    "end": 359,
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "渐近阶",
+    "entity_text": "活动记录",
+    "entity_type": "核心概念",
+    "start": 14,
+    "end": 18,
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "cd",
+    "entity_type": "数据结构",
+    "start": 232,
+    "end": 234,
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "人工智能",
+    "entity_text": "矩阵",
+    "entity_type": "数据结构",
+    "start": 0,
+    "end": 0,
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "树高",
+    "entity_text": "边结点",
+    "entity_type": "图结构",
+    "start": 61,
+    "end": 64,
+    "file": "page_191_195.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "entity_text": "n",
+    "entity_type": "核心概念",
+    "start": 215,
+    "end": 216,
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "entity_text": "线性表",
+    "entity_type": "数据结构",
+    "start": 10,
+    "end": 13,
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "平衡调整方法",
+    "entity_type": "算法",
+    "start": 26,
+    "end": 32,
+    "file": "page_236_240.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "entity_text": "权值",
+    "entity_type": "核心概念",
+    "start": 21,
+    "end": 23,
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "计数器",
+    "entity_text": "逻辑相邻",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_036_040.txt"
+  },
+  {
+    "text": "树高",
+    "entity_text": "非连通无向图",
+    "entity_type": "图结构",
+    "start": 18,
+    "end": 24,
+    "file": "page_191_195.txt"
+  },
+  {
+    "text": "效率",
+    "entity_text": "模式",
+    "entity_type": "核心概念",
+    "start": 357,
+    "end": 359,
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "数据文件",
+    "entity_type": "核心概念",
+    "start": 152,
+    "end": 156,
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "f",
+    "entity_type": "核心概念",
+    "start": 525,
+    "end": 526,
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "计数器",
+    "entity_text": "LinkList",
+    "entity_type": "数据结构",
+    "start": 0,
+    "end": 0,
+    "file": "page_036_040.txt"
+  },
+  {
+    "text": "类C语言",
+    "entity_text": "栈",
+    "entity_type": "数据结构",
+    "start": 525,
+    "end": 526,
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "后插法创建单链表",
+    "entity_text": "前插法创建单链表",
+    "entity_type": "算法",
+    "start": 64,
+    "end": 72,
+    "file": "page_041_045.txt"
+  },
+  {
+    "text": "表6.1",
+    "entity_text": "例6.1",
+    "entity_type": "核心概念",
+    "start": 189,
+    "end": 194,
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "空格串",
+    "entity_text": "入栈",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 2,
+    "file": "page_091_095.txt"
+  },
+  {
+    "text": "移动次数",
+    "entity_text": "O(1)",
+    "entity_type": "性能指标",
+    "start": 0,
+    "end": 0,
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "entity_text": "顺序表",
+    "entity_type": "数据结构",
+    "start": 120,
+    "end": 123,
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "删除",
+    "entity_text": "图7.26",
+    "entity_type": "著作",
+    "start": 290,
+    "end": 296,
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "类C语言",
+    "entity_text": "C++",
+    "entity_type": "著作",
+    "start": 8,
+    "end": 11,
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "路径长度",
+    "entity_text": "先序序列",
+    "entity_type": "核心概念",
+    "start": 615,
+    "end": 619,
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "数据压缩",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 4,
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "类C语言",
+    "entity_text": "数据项",
+    "entity_type": "核心概念",
+    "start": 88,
+    "end": 91,
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "效率",
+    "entity_text": "正文串",
+    "entity_type": "核心概念",
+    "start": 345,
+    "end": 348,
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "表6.1",
+    "entity_text": "最小代价生成树",
+    "entity_type": "算法",
+    "start": 498,
+    "end": 506,
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "链队",
+    "entity_type": "数据结构",
+    "start": 0,
+    "end": 2,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "叶子结点",
+    "entity_text": "数组",
+    "entity_type": "数据结构",
+    "start": 456,
+    "end": 458,
+    "file": "page_251_255.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "entity_text": "带权的有向无环图",
+    "entity_type": "图结构",
+    "start": 184,
+    "end": 193,
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "叶子结点",
+    "entity_text": "七趟排序",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 4,
+    "file": "page_251_255.txt"
+  },
+  {
+    "text": "双层循环",
+    "entity_text": "定理 1.1",
+    "entity_type": "核心概念",
+    "start": 176,
+    "end": 181,
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "索引表",
+    "entity_text": "归并树",
+    "entity_type": "数据结构",
+    "start": 445,
+    "end": 448,
+    "file": "page_271_275.txt"
+  },
+  {
+    "text": "逆波兰式",
+    "entity_text": "一般二叉树",
+    "entity_type": "树形结构",
+    "start": 11,
+    "end": 16,
+    "file": "page_126_130.txt"
+  },
+  {
+    "text": "C语言",
+    "entity_text": "StackTraverse",
+    "entity_type": "算法",
+    "start": 78,
+    "end": 91,
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "移动次数",
+    "entity_text": "稳定性",
+    "entity_type": "性能指标",
+    "start": 100,
+    "end": 103,
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "表6.1",
+    "entity_text": "y",
+    "entity_type": "图结构",
+    "start": 27,
+    "end": 28,
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "Search_Seq",
+    "entity_text": "数据元素",
+    "entity_type": "核心概念",
+    "start": 47,
+    "end": 51,
+    "file": "page_196_200.txt"
+  },
+  {
+    "text": "树高",
+    "entity_text": "非线性数据结构",
+    "entity_type": "核心概念",
+    "start": 409,
+    "end": 416,
+    "file": "page_191_195.txt"
+  },
+  {
+    "text": "双层循环",
+    "entity_text": "渐近空间复杂度",
+    "entity_type": "性能指标",
+    "start": 49,
+    "end": 56,
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "图7.16",
+    "entity_text": "平衡二叉树",
+    "entity_type": "数据结构",
+    "start": 25,
+    "end": 30,
+    "file": "page_211_215.txt"
+  },
+  {
+    "text": "CreatePolyn",
+    "entity_text": "LinkList",
+    "entity_type": "数据结构",
+    "start": 101,
+    "end": 109,
+    "file": "page_051_055.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "entity_text": "平均查找长度",
+    "entity_type": "性能指标",
+    "start": 59,
+    "end": 65,
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "entity_text": "a2",
+    "entity_type": "核心概念",
+    "start": 338,
+    "end": 340,
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "渐近阶",
+    "entity_text": "Push",
+    "entity_type": "算法",
+    "start": 10,
+    "end": 14,
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "渐近阶",
+    "entity_text": "递归算法",
+    "entity_type": "算法",
+    "start": 153,
+    "end": 157,
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "Graph",
+    "entity_text": "有向图",
+    "entity_type": "图结构",
+    "start": 491,
+    "end": 494,
+    "file": "page_166_170.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "队列",
+    "entity_type": "线性结构",
+    "start": 0,
+    "end": 2,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "ADT Graph",
+    "entity_text": "电子游戏社区",
+    "entity_type": "核心概念",
+    "start": 161,
+    "end": 167,
+    "file": "page_156_160.txt"
+  },
+  {
+    "text": "类 C 语言",
+    "entity_text": "外部排序",
+    "entity_type": "算法",
+    "start": 181,
+    "end": 185,
+    "file": "page_001_005.txt"
+  },
+  {
+    "text": "边界叠加",
+    "entity_text": "表长",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 2,
+    "file": "page_226_230.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "entity_text": "结构体",
+    "entity_type": "数据结构",
+    "start": 528,
+    "end": 531,
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "CreatePolyn",
+    "entity_text": "指数",
+    "entity_type": "核心概念",
+    "start": 35,
+    "end": 37,
+    "file": "page_051_055.txt"
+  },
+  {
+    "text": "右子树",
+    "entity_text": "二叉排序树",
+    "entity_type": "数据结构",
+    "start": 3,
+    "end": 8,
+    "file": "page_206_210.txt"
+  },
+  {
+    "text": "效率",
+    "entity_text": "串值",
+    "entity_type": "核心概念",
+    "start": 8,
+    "end": 10,
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "有向图",
+    "entity_text": "数组",
+    "entity_type": "数据结构",
+    "start": 0,
+    "end": 0,
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "entity_text": "随机存取",
+    "entity_type": "核心概念",
+    "start": 483,
+    "end": 487,
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "逆波兰式",
+    "entity_text": "叶子结点",
+    "entity_type": "核心概念",
+    "start": 488,
+    "end": 492,
+    "file": "page_126_130.txt"
+  },
+  {
+    "text": "渐近阶",
+    "entity_text": "递归出口",
+    "entity_type": "核心概念",
+    "start": 414,
+    "end": 418,
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "Search_Seq",
+    "entity_text": "折半查找",
+    "entity_type": "算法",
+    "start": 392,
+    "end": 396,
+    "file": "page_196_200.txt"
+  },
+  {
+    "text": "逆波兰式",
+    "entity_text": "根结点",
+    "entity_type": "核心概念",
+    "start": 58,
+    "end": 61,
+    "file": "page_126_130.txt"
+  },
+  {
+    "text": "贪心算法",
+    "entity_text": "二叉链表",
+    "entity_type": "数据结构",
+    "start": 542,
+    "end": 546,
+    "file": "page_141_145.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "算法 3.22",
+    "entity_type": "算法",
+    "start": 22,
+    "end": 28,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "算符优先算法",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 5,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "Lw",
+    "entity_text": "SSTable",
+    "entity_type": "数据结构",
+    "start": 48,
+    "end": 55,
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "树高",
+    "entity_text": "强连通图",
+    "entity_type": "图结构",
+    "start": 476,
+    "end": 480,
+    "file": "page_191_195.txt"
+  },
+  {
+    "text": "效率",
+    "entity_text": "病毒感染检测",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 6,
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "哈夫曼树",
+    "entity_type": "数据结构",
+    "start": 15,
+    "end": 19,
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "有向图",
+    "entity_text": "链式存储结构",
+    "entity_type": "核心概念",
+    "start": 398,
+    "end": 404,
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "Lw",
+    "entity_text": "循环变量",
+    "entity_type": "核心概念",
+    "start": 25,
+    "end": 29,
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "entity_text": "循环链表",
+    "entity_type": "线性结构",
+    "start": 334,
+    "end": 338,
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "路径长度",
+    "entity_text": "叶子结点",
+    "entity_type": "核心概念",
+    "start": 48,
+    "end": 52,
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "路径长度",
+    "entity_text": "后序线索树",
+    "entity_type": "树形结构",
+    "start": 0,
+    "end": 5,
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "后插法创建单链表",
+    "entity_text": "单链表",
+    "entity_type": "线性结构",
+    "start": 0,
+    "end": 0,
+    "file": "page_041_045.txt"
+  },
+  {
+    "text": "C语言",
+    "entity_text": "遍历",
+    "entity_type": "算法",
+    "start": 265,
+    "end": 267,
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "移动次数",
+    "entity_text": "交换",
+    "entity_type": "核心概念",
+    "start": 21,
+    "end": 23,
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "人工智能",
+    "entity_text": "矩阵",
+    "entity_type": "核心概念",
+    "start": 378,
+    "end": 380,
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "文件系统的索引",
+    "entity_type": "核心概念",
+    "start": 191,
+    "end": 198,
+    "file": "page_236_240.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "entity_text": "ListInsert",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 10,
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "森林",
+    "entity_text": "pre",
+    "entity_type": "核心概念",
+    "start": 81,
+    "end": 84,
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "entity_text": "逆拓扑次序",
+    "entity_type": "算法",
+    "start": 84,
+    "end": 89,
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "有向图",
+    "entity_text": "GetHead",
+    "entity_type": "算法",
+    "start": 272,
+    "end": 279,
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "交换",
+    "entity_text": "左孩子结点",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 5,
+    "file": "page_256_260.txt"
+  },
+  {
+    "text": "渐近阶",
+    "entity_text": "顺序表",
+    "entity_type": "数据结构",
+    "start": 80,
+    "end": 83,
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "topo[i]",
+    "entity_text": "最短路径",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 4,
+    "file": "page_181_185.txt"
+  },
+  {
+    "text": "移动次数",
+    "entity_text": "单链表",
+    "entity_type": "数据结构",
+    "start": 0,
+    "end": 3,
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "索引表",
+    "entity_text": "3叉树",
+    "entity_type": "树形结构",
+    "start": 378,
+    "end": 381,
+    "file": "page_271_275.txt"
+  },
+  {
+    "text": "索引表",
+    "entity_text": "败者树",
+    "entity_type": "树形结构",
+    "start": 0,
+    "end": 3,
+    "file": "page_271_275.txt"
+  },
+  {
+    "text": "LocateVex",
+    "entity_text": "逆邻接表",
+    "entity_type": "数据结构",
+    "start": 280,
+    "end": 284,
+    "file": "page_161_165.txt"
+  },
+  {
+    "text": "O (m × n)",
+    "entity_text": "n",
+    "entity_type": "核心概念",
+    "start": 45,
+    "end": 46,
+    "file": "page_046_050.txt"
+  },
+  {
+    "text": "类C语言",
+    "entity_text": "C++",
+    "entity_type": "核心概念",
+    "start": 340,
+    "end": 343,
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "图7.16",
+    "entity_text": "删除",
+    "entity_type": "算法",
+    "start": 5,
+    "end": 7,
+    "file": "page_211_215.txt"
+  },
+  {
+    "text": "渐近阶",
+    "entity_text": "顺序栈",
+    "entity_type": "数据结构",
+    "start": 0,
+    "end": 3,
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "循环语句",
+    "entity_text": "插入",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 0,
+    "file": "page_026_030.txt"
+  },
+  {
+    "text": "CreatePolyn",
+    "entity_text": "指针",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_051_055.txt"
+  },
+  {
+    "text": "边界叠加",
+    "entity_text": "折叠法",
+    "entity_type": "算法",
+    "start": 0,
+    "end": 3,
+    "file": "page_226_230.txt"
+  },
+  {
+    "text": "人工智能",
+    "entity_text": "Basic",
+    "entity_type": "著作",
+    "start": 0,
+    "end": 5,
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "C语言",
+    "entity_text": "next",
+    "entity_type": "核心概念",
+    "start": 45,
+    "end": 49,
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "算法4.4",
+    "entity_text": "字符比较",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_101_105.txt"
+  },
+  {
+    "text": "删除",
+    "entity_text": "85",
+    "entity_type": "核心概念",
+    "start": 175,
+    "end": 177,
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "索引表",
+    "entity_text": "环形路",
+    "entity_type": "核心概念",
+    "start": 140,
+    "end": 143,
+    "file": "page_271_275.txt"
+  },
+  {
+    "text": "循环语句",
+    "entity_text": "顺序存储结构",
+    "entity_type": "核心概念",
+    "start": 294,
+    "end": 300,
+    "file": "page_026_030.txt"
+  },
+  {
+    "text": "CreatePolyn",
+    "entity_text": "空间复杂度",
+    "entity_type": "性能指标",
+    "start": 0,
+    "end": 0,
+    "file": "page_051_055.txt"
+  },
+  {
+    "text": "C语言",
+    "entity_text": "top",
+    "entity_type": "核心概念",
+    "start": 265,
+    "end": 268,
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "entity_text": "算法",
+    "entity_type": "算法",
+    "start": 6,
+    "end": 8,
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "索引表",
+    "entity_text": "最佳归并树",
+    "entity_type": "树形结构",
+    "start": 365,
+    "end": 370,
+    "file": "page_271_275.txt"
+  },
+  {
+    "text": "O(n)",
+    "entity_text": "八进制数",
+    "entity_type": "核心概念",
+    "start": 80,
+    "end": 84,
+    "file": "page_081_085.txt"
+  },
+  {
+    "text": "路径长度",
+    "entity_text": "叶结点",
+    "entity_type": "核心概念",
+    "start": 268,
+    "end": 271,
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "DancePartner",
+    "entity_type": "算法",
+    "start": 156,
+    "end": 168,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "entity_text": "GetImag",
+    "entity_type": "算法",
+    "start": 210,
+    "end": 217,
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "C语言",
+    "entity_text": "运算符栈",
+    "entity_type": "数据结构",
+    "start": 387,
+    "end": 391,
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "C语言",
+    "entity_text": "StackTraverse",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 13,
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "渐近阶",
+    "entity_text": "头结点",
+    "entity_type": "核心概念",
+    "start": 44,
+    "end": 47,
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "Search_Seq",
+    "entity_text": "逆邻接表",
+    "entity_type": "数据结构",
+    "start": 0,
+    "end": 4,
+    "file": "page_196_200.txt"
+  },
+  {
+    "text": "Search_Seq",
+    "entity_text": "散列表",
+    "entity_type": "数据结构",
+    "start": 34,
+    "end": 37,
+    "file": "page_196_200.txt"
+  },
+  {
+    "text": "渐近阶",
+    "entity_text": "队列",
+    "entity_type": "线性结构",
+    "start": 64,
+    "end": 66,
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "交换排序",
+    "entity_text": "交换排序",
+    "entity_type": "核心概念",
+    "start": 40,
+    "end": 44,
+    "file": "page_246_250.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "entity_text": "时间",
+    "entity_type": "核心概念",
+    "start": 217,
+    "end": 219,
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "交换排序",
+    "entity_text": "链式存储结构",
+    "entity_type": "数据结构",
+    "start": 69,
+    "end": 75,
+    "file": "page_246_250.txt"
+  },
+  {
+    "text": "ADT BinaryTree",
+    "entity_text": "xr",
+    "entity_type": "核心概念",
+    "start": 33,
+    "end": 35,
+    "file": "page_121_125.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "entity_text": "H(79)=1",
+    "entity_type": "核心概念",
+    "start": 476,
+    "end": 483,
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "entity_text": "抽象数据类型",
+    "entity_type": "核心概念",
+    "start": 10,
+    "end": 16,
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "算法",
+    "entity_text": "平衡二叉树",
+    "entity_type": "树形结构",
+    "start": 297,
+    "end": 302,
+    "file": "page_236_240.txt"
+  },
+  {
+    "text": "旋转操作",
+    "entity_text": "平衡二叉树",
+    "entity_type": "树形结构",
+    "start": 0,
+    "end": 5,
+    "file": "page_216_220.txt"
+  },
+  {
+    "text": "运算规则",
+    "entity_text": "语法错误",
+    "entity_type": "核心概念",
+    "start": 430,
+    "end": 434,
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "Lw",
+    "entity_text": "哨兵",
+    "entity_type": "核心概念",
+    "start": 156,
+    "end": 158,
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "类C语言",
+    "entity_text": "《算法 + 数据结构 = 程序》",
+    "entity_type": "著作",
+    "start": 355,
+    "end": 368,
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "叶子结点",
+    "entity_text": "稳定",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 2,
+    "file": "page_251_255.txt"
+  },
+  {
+    "text": "人工智能",
+    "entity_text": "零元",
+    "entity_type": "核心概念",
+    "start": 0,
+    "end": 0,
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "Search_Seq",
+    "entity_text": "次关键字",
+    "entity_type": "核心概念",
+    "start": 50,
+    "end": 54,
+    "file": "page_196_200.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "entity_text": "存储单元",
+    "entity_type": "核心概念",
+    "start": 340,
+    "end": 344,
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "删除",
+    "entity_text": "叶子结点",
+    "entity_type": "核心概念",
+    "start": 116,
+    "end": 120,
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "ls[1]",
+    "entity_text": "胜者树",
+    "entity_type": "树形结构",
+    "start": 202,
+    "end": 205,
+    "file": "page_266_270.txt"
+  },
+  {
+    "text": "算法4.4",
+    "entity_text": "O(n×m)",
+    "entity_type": "性能指标",
+    "start": 0,
+    "end": 6,
+    "file": "page_101_105.txt"
+  }
+]

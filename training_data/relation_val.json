@@ -1,0 +1,2053 @@
+[
+  {
+    "text": "计数器",
+    "subject": "单链表",
+    "predicate": "is-a",
+    "object": "线性结构",
+    "file": "page_036_040.txt"
+  },
+  {
+    "text": "Fi",
+    "subject": "对称矩阵",
+    "predicate": "contains",
+    "object": "下三角形",
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "subject": "ElemType",
+    "predicate": "defined-in",
+    "object": "类 C 语言",
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "双层循环",
+    "subject": "常量阶",
+    "predicate": "is-a",
+    "object": "时间复杂度",
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "topo[i]",
+    "subject": "邻接矩阵",
+    "predicate": "contains",
+    "object": "D[i][j]",
+    "file": "page_181_185.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "subject": "ListInsert",
+    "predicate": "used-in",
+    "object": "线性表",
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "Graph",
+    "subject": "DFS",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_166_170.txt"
+  },
+  {
+    "text": "叶子结点",
+    "subject": "例8.4",
+    "predicate": "example-of",
+    "object": "快速排序",
+    "file": "page_251_255.txt"
+  },
+  {
+    "text": "表6.1",
+    "subject": "普里姆算法",
+    "predicate": "defined-in",
+    "object": "算法6.8",
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "右子树",
+    "subject": "二叉排序树",
+    "predicate": "contains",
+    "object": "插入",
+    "file": "page_206_210.txt"
+  },
+  {
+    "text": "深度",
+    "subject": "先序遍历",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_131_135.txt"
+  },
+  {
+    "text": "边界叠加",
+    "subject": "B+树",
+    "predicate": "is-a",
+    "object": "B-树",
+    "file": "page_226_230.txt"
+  },
+  {
+    "text": "右子树",
+    "subject": "二叉排序树",
+    "predicate": "has-property",
+    "object": "平均查找长度",
+    "file": "page_206_210.txt"
+  },
+  {
+    "text": "移动次数",
+    "subject": "选择排序",
+    "predicate": "is-a",
+    "object": "排序方法",
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "subject": "线性探测法",
+    "predicate": "defined-in",
+    "object": "图7.29",
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "渐近阶",
+    "subject": "顺序栈",
+    "predicate": "is-a",
+    "object": "顺序表",
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "空格串",
+    "subject": "单链表",
+    "predicate": "is-a",
+    "object": "线性结构",
+    "file": "page_091_095.txt"
+  },
+  {
+    "text": "LocateVex",
+    "subject": "无向网",
+    "predicate": "is-a",
+    "object": "图结构",
+    "file": "page_161_165.txt"
+  },
+  {
+    "text": "双层循环",
+    "subject": "递归算法",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "类C语言",
+    "subject": "数据元素",
+    "predicate": "is-a",
+    "object": "核心概念",
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "ADT Graph",
+    "subject": "六度空间理论",
+    "predicate": "is-a",
+    "object": "核心概念",
+    "file": "page_156_160.txt"
+  },
+  {
+    "text": "叶子结点",
+    "subject": "SelectSort",
+    "predicate": "defined-in",
+    "object": "算法描述",
+    "file": "page_251_255.txt"
+  },
+  {
+    "text": "ADT Graph",
+    "subject": "图",
+    "predicate": "used-in",
+    "object": "图论",
+    "file": "page_156_160.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "subject": "顺序表",
+    "predicate": "contains",
+    "object": "SqList",
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "O(n)",
+    "subject": "链队出队操作",
+    "predicate": "is-a",
+    "object": "出队操作",
+    "file": "page_081_085.txt"
+  },
+  {
+    "text": "类C语言",
+    "subject": "非线性结构",
+    "predicate": "contains",
+    "object": "无向图",
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "subject": "ADT-Complex",
+    "predicate": "contains",
+    "object": "Add",
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "渐近阶",
+    "subject": "GetTop",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "双层循环",
+    "subject": "最坏时间复杂度",
+    "predicate": "is-a",
+    "object": "时间复杂度",
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "逆波兰式",
+    "subject": "三叉链表",
+    "predicate": "is-a",
+    "object": "链式存储结构",
+    "file": "page_126_130.txt"
+  },
+  {
+    "text": "Fi",
+    "subject": "KMP算法",
+    "predicate": "is-a",
+    "object": "模式匹配",
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "双层循环",
+    "subject": "时间复杂度",
+    "predicate": "has-property",
+    "object": "最坏时间复杂度",
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "O(n)",
+    "subject": "空间复杂度",
+    "predicate": "example-of",
+    "object": "O(log n)",
+    "file": "page_081_085.txt"
+  },
+  {
+    "text": "移动次数",
+    "subject": "三颜色砾石排序",
+    "predicate": "used-in",
+    "object": "顺序放置",
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "subject": "链表",
+    "predicate": "is-a",
+    "object": "线性结构",
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "subject": "ASL_succ",
+    "predicate": "example-of",
+    "object": "平均查找长度",
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "边界叠加",
+    "subject": "散列查找法",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_226_230.txt"
+  },
+  {
+    "text": "边界叠加",
+    "subject": "移位叠加",
+    "predicate": "contains",
+    "object": "折叠法",
+    "file": "page_226_230.txt"
+  },
+  {
+    "text": "运算规则",
+    "subject": "链队",
+    "predicate": "is-a",
+    "object": "链式表示",
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "类C语言",
+    "subject": "队列",
+    "predicate": "is-a",
+    "object": "线性表",
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "LocateVex",
+    "subject": "邻接表",
+    "predicate": "contains",
+    "object": "表头结点表",
+    "file": "page_161_165.txt"
+  },
+  {
+    "text": "树高",
+    "subject": "时间复杂度",
+    "predicate": "example-of",
+    "object": "O(n+e)",
+    "file": "page_191_195.txt"
+  },
+  {
+    "text": "Lw",
+    "subject": "递归程序",
+    "predicate": "used-in",
+    "object": "折半查找",
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "subject": "初始化",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "subject": "时间复杂度",
+    "predicate": "is-a",
+    "object": "O(e log2e)",
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "ls[1]",
+    "subject": "SLList",
+    "predicate": "is-a",
+    "object": "数据结构",
+    "file": "page_266_270.txt"
+  },
+  {
+    "text": "右子树",
+    "subject": "折半查找",
+    "predicate": "has-property",
+    "object": "判定树",
+    "file": "page_206_210.txt"
+  },
+  {
+    "text": "ADT Graph",
+    "subject": "六度分割理论",
+    "predicate": "is-a",
+    "object": "六度空间理论",
+    "file": "page_156_160.txt"
+  },
+  {
+    "text": "逆波兰式",
+    "subject": "先序遍历",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_126_130.txt"
+  },
+  {
+    "text": "双层循环",
+    "subject": "时间复杂度",
+    "predicate": "has-property",
+    "object": "平均时间复杂度",
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "类C语言",
+    "subject": "非线性结构",
+    "predicate": "is-a",
+    "object": "核心概念",
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "算法",
+    "subject": "B-树",
+    "predicate": "is-a",
+    "object": "平衡的多叉树",
+    "file": "page_236_240.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "subject": "H(key)=key%13",
+    "predicate": "example-of",
+    "object": "散列函数",
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "移动次数",
+    "subject": "Algo-ThreeColorSort",
+    "predicate": "example-of",
+    "object": "三颜色砾石排序",
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "运算规则",
+    "subject": "算法3.22",
+    "predicate": "has-property",
+    "object": "时间复杂度",
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "算法4.4",
+    "subject": "next函数",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_101_105.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "subject": "链式存储结构",
+    "predicate": "used-in",
+    "object": "线性表",
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "路径长度",
+    "subject": "表达式树",
+    "predicate": "contains",
+    "object": "运算符",
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "有向图",
+    "subject": "BF算法",
+    "predicate": "is-a",
+    "object": "模式匹配算法",
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "移动次数",
+    "subject": "直接插入排序",
+    "predicate": "is-a",
+    "object": "排序",
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "渐近阶",
+    "subject": "顺序栈",
+    "predicate": "has-property",
+    "object": "栈满",
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "subject": "平均查找长度",
+    "predicate": "has-property",
+    "object": "装填因子",
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "Search_Seq",
+    "subject": "平均查找长度",
+    "predicate": "is-a",
+    "object": "性能指标",
+    "file": "page_196_200.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "subject": "default",
+    "predicate": "is-a",
+    "object": "switch",
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "算法",
+    "subject": "哈夫曼编码",
+    "predicate": "defined-in",
+    "object": "哈夫曼编码表",
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "人工智能",
+    "subject": "对称矩阵",
+    "predicate": "has-property",
+    "object": "n 阶矩阵",
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "森林",
+    "subject": "线索二叉树",
+    "predicate": "has-property",
+    "object": "时间复杂度",
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "表6.1",
+    "subject": "普里姆算法",
+    "predicate": "contains",
+    "object": "U",
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "ADT BinaryTree",
+    "subject": "二叉树",
+    "predicate": "has-property",
+    "object": "递归",
+    "file": "page_121_125.txt"
+  },
+  {
+    "text": "图7.16",
+    "subject": "查找",
+    "predicate": "has-property",
+    "object": "时间复杂度",
+    "file": "page_211_215.txt"
+  },
+  {
+    "text": "计数器",
+    "subject": "结点",
+    "predicate": "contains",
+    "object": "指针域",
+    "file": "page_036_040.txt"
+  },
+  {
+    "text": "效率",
+    "subject": "插入",
+    "predicate": "used-in",
+    "object": "串的链式存储",
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "subject": "迪杰斯特拉算法",
+    "predicate": "contains",
+    "object": "S[i]",
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "subject": "ElemType",
+    "predicate": "example-of",
+    "object": "float",
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "交换排序",
+    "subject": "希尔排序",
+    "predicate": "proposed-by",
+    "object": "D.L.Shell",
+    "file": "page_246_250.txt"
+  },
+  {
+    "text": "边界叠加",
+    "subject": "冲突",
+    "predicate": "has-property",
+    "object": "散列表",
+    "file": "page_226_230.txt"
+  },
+  {
+    "text": "i",
+    "subject": "排序",
+    "predicate": "contains",
+    "object": "二叉排序树",
+    "file": "page_241_245.txt"
+  },
+  {
+    "text": "有向图",
+    "subject": "串",
+    "predicate": "contains",
+    "object": "链式存储",
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "subject": "克鲁斯卡尔算法",
+    "predicate": "has-property",
+    "object": "时间复杂度",
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "subject": "S",
+    "predicate": "contains",
+    "object": "v0",
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "运算规则",
+    "subject": "DancePartner",
+    "predicate": "is-a",
+    "object": "舞伴问题",
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "ADT BinaryTree",
+    "subject": "不等长编码",
+    "predicate": "is-a",
+    "object": "编码",
+    "file": "page_121_125.txt"
+  },
+  {
+    "text": "逆波兰式",
+    "subject": "后序遍历",
+    "predicate": "used-in",
+    "object": "二叉树",
+    "file": "page_126_130.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "subject": "加法",
+    "predicate": "used-in",
+    "object": "多项式",
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "移动次数",
+    "subject": "单链表",
+    "predicate": "is-a",
+    "object": "数据结构",
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "逆波兰式",
+    "subject": "二叉树",
+    "predicate": "contains",
+    "object": "分支",
+    "file": "page_126_130.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "subject": "克鲁斯卡尔算法",
+    "predicate": "has-property",
+    "object": "加法",
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "算法4.4",
+    "subject": "主串",
+    "predicate": "used-in",
+    "object": "KMP算法",
+    "file": "page_101_105.txt"
+  },
+  {
+    "text": "双层循环",
+    "subject": "线性对数阶 O (nlogn)",
+    "predicate": "is-a",
+    "object": "性能指标",
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "subject": "算法效率分析",
+    "predicate": "used-in",
+    "object": "事前分析估算法",
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "移动次数",
+    "subject": "计数排序",
+    "predicate": "defined-in",
+    "object": "SeqList",
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "O (m × n)",
+    "subject": "循环链表",
+    "predicate": "is-a",
+    "object": "数据结构",
+    "file": "page_046_050.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "subject": "顺序表",
+    "predicate": "is-a",
+    "object": "线性结构",
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "O (m × n)",
+    "subject": "顺序表",
+    "predicate": "has-property",
+    "object": "存储密度",
+    "file": "page_046_050.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "subject": "v6",
+    "predicate": "is-a",
+    "object": "图结构",
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "算法",
+    "subject": "CreatHuffmanCode",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "C语言",
+    "subject": "栈",
+    "predicate": "has-property",
+    "object": "出栈",
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "subject": "删除操作",
+    "predicate": "used-in",
+    "object": "线性表",
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "subject": "Edge",
+    "predicate": "has-property",
+    "object": "权值",
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "表6.1",
+    "subject": "最小生成树",
+    "predicate": "defined-in",
+    "object": "邻接矩阵",
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "Fi",
+    "subject": "二叉树",
+    "predicate": "is-a",
+    "object": "数据结构",
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "右子树",
+    "subject": "查找",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_206_210.txt"
+  },
+  {
+    "text": "Lw",
+    "subject": "二叉树",
+    "predicate": "is-a",
+    "object": "树形结构",
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "subject": "算法",
+    "predicate": "has-property",
+    "object": "健壮性",
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "ADT BinaryTree",
+    "subject": "PostOrderTraverse",
+    "predicate": "defined-in",
+    "object": "ADT BinaryTree",
+    "file": "page_121_125.txt"
+  },
+  {
+    "text": "树高",
+    "subject": "六度空间理论",
+    "predicate": "proposed-by",
+    "object": "登肯·瓦兹",
+    "file": "page_191_195.txt"
+  },
+  {
+    "text": "后插法创建单链表",
+    "subject": "结点",
+    "predicate": "has-property",
+    "object": "指针域",
+    "file": "page_041_045.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "subject": "克鲁斯卡尔算法",
+    "predicate": "used-in",
+    "object": "非连通图",
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "CreatePolyn",
+    "subject": "MergeList_L",
+    "predicate": "example-of",
+    "object": "归并",
+    "file": "page_051_055.txt"
+  },
+  {
+    "text": "深度",
+    "subject": "计算二叉树的深度",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_131_135.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "subject": "Polynomial",
+    "predicate": "contains",
+    "object": "coef",
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "C语言",
+    "subject": "队列",
+    "predicate": "is-a",
+    "object": "线性表",
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "交换排序",
+    "subject": "空间复杂度",
+    "predicate": "is-a",
+    "object": "O(1)",
+    "file": "page_246_250.txt"
+  },
+  {
+    "text": "表6.1",
+    "subject": "普里姆算法",
+    "predicate": "proposed-by",
+    "object": "普里姆",
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "移动次数",
+    "subject": "排序方法",
+    "predicate": "has-property",
+    "object": "稳定性",
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "循环语句",
+    "subject": "时间复杂度",
+    "predicate": "has-property",
+    "object": "平方阶",
+    "file": "page_026_030.txt"
+  },
+  {
+    "text": "有向图",
+    "subject": "病毒感染检测",
+    "predicate": "contains",
+    "object": "BF算法",
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "渐近阶",
+    "subject": "八皇后问题",
+    "predicate": "example-of",
+    "object": "递归求解",
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "类C语言",
+    "subject": "链式存储结构",
+    "predicate": "used-in",
+    "object": "指针类型",
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "类C语言",
+    "subject": "树结构",
+    "predicate": "example-of",
+    "object": "逻辑结构",
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "O(n)",
+    "subject": "Matching",
+    "predicate": "has-property",
+    "object": "空间复杂度",
+    "file": "page_081_085.txt"
+  },
+  {
+    "text": "i",
+    "subject": "《计算机程序设计艺术》",
+    "predicate": "contains",
+    "object": "排序和查找",
+    "file": "page_241_245.txt"
+  },
+  {
+    "text": "Graph",
+    "subject": "深度优先搜索",
+    "predicate": "used-in",
+    "object": "无向图",
+    "file": "page_166_170.txt"
+  },
+  {
+    "text": "深度",
+    "subject": "递归工作栈",
+    "predicate": "is-a",
+    "object": "数据结构",
+    "file": "page_131_135.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "subject": "顺序表",
+    "predicate": "has-property",
+    "object": "O(1)",
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "subject": "高效性",
+    "predicate": "contains",
+    "object": "空间复杂度",
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "交换排序",
+    "subject": "希尔排序",
+    "predicate": "example-of",
+    "object": "直接插入排序",
+    "file": "page_246_250.txt"
+  },
+  {
+    "text": "移动次数",
+    "subject": "败者树",
+    "predicate": "used-in",
+    "object": "外部排序",
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "CreatePolyn",
+    "subject": "LB",
+    "predicate": "contains",
+    "object": "pb",
+    "file": "page_051_055.txt"
+  },
+  {
+    "text": "森林",
+    "subject": "InThreading",
+    "predicate": "used-in",
+    "object": "线索二叉树",
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "算法",
+    "subject": "哈夫曼编码",
+    "predicate": "defined-in",
+    "object": "哈夫曼树",
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "渐近阶",
+    "subject": "顺序栈",
+    "predicate": "contains",
+    "object": "栈顶指针",
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "subject": "ElemType",
+    "predicate": "example-of",
+    "object": "char",
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "移动次数",
+    "subject": "多路平衡归并",
+    "predicate": "is-a",
+    "object": "归并方法",
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "i",
+    "subject": "排序算法",
+    "predicate": "has-property",
+    "object": "评价指标",
+    "file": "page_241_245.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "subject": "合并",
+    "predicate": "used-in",
+    "object": "线性表",
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "算法",
+    "subject": "哈夫曼编码",
+    "predicate": "used-in",
+    "object": "文件编码",
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "取队头元素",
+    "subject": "递归算法",
+    "predicate": "used-in",
+    "object": "递归工作栈",
+    "file": "page_076_080.txt"
+  },
+  {
+    "text": "渐近阶",
+    "subject": "递归工作栈",
+    "predicate": "used-in",
+    "object": "递归",
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "subject": "v1",
+    "predicate": "is-a",
+    "object": "图结构",
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "subject": "二次探测法",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "有向图",
+    "subject": "GetHead",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "效率",
+    "subject": "SString",
+    "predicate": "is-a",
+    "object": "串",
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "效率",
+    "subject": "模式匹配",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "空格串",
+    "subject": "栈",
+    "predicate": "contains",
+    "object": "顺序存储",
+    "file": "page_091_095.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "subject": "链地址法",
+    "predicate": "example-of",
+    "object": "例7.2",
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "图7.16",
+    "subject": "二叉排序树",
+    "predicate": "has-property",
+    "object": "高度",
+    "file": "page_211_215.txt"
+  },
+  {
+    "text": "算法",
+    "subject": "哈夫曼编码",
+    "predicate": "defined-in",
+    "object": "算法5.11",
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "有向图",
+    "subject": "广义表",
+    "predicate": "contains",
+    "object": "表结点",
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "Graph",
+    "subject": "邻接多重表",
+    "predicate": "has-property",
+    "object": "存储量",
+    "file": "page_166_170.txt"
+  },
+  {
+    "text": "有向图",
+    "subject": "病毒感染检测",
+    "predicate": "has-property",
+    "object": "环状",
+    "file": "page_111_115.txt"
+  },
+  {
+    "text": "O (m × n)",
+    "subject": "时间复杂度",
+    "predicate": "example-of",
+    "object": "O(n)",
+    "file": "page_046_050.txt"
+  },
+  {
+    "text": "循环语句",
+    "subject": "排序",
+    "predicate": "used-in",
+    "object": "图书信息管理系统",
+    "file": "page_026_030.txt"
+  },
+  {
+    "text": "交换排序",
+    "subject": "直接插入排序",
+    "predicate": "has-property",
+    "object": "空间复杂度",
+    "file": "page_246_250.txt"
+  },
+  {
+    "text": "空格串",
+    "subject": "队列",
+    "predicate": "used-in",
+    "object": "打印数据缓冲区",
+    "file": "page_091_095.txt"
+  },
+  {
+    "text": "路径长度",
+    "subject": "哈夫曼树",
+    "predicate": "has-property",
+    "object": "树中两个权值最小的结点一定是兄弟结点",
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "路径长度",
+    "subject": "树",
+    "predicate": "contains",
+    "object": "孩子兄弟表示法",
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "交换",
+    "subject": "堆",
+    "predicate": "has-property",
+    "object": "堆顶",
+    "file": "page_256_260.txt"
+  },
+  {
+    "text": "删除",
+    "subject": "B-树",
+    "predicate": "contains",
+    "object": "根结点",
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "运算规则",
+    "subject": "顺序的循环队列",
+    "predicate": "has-property",
+    "object": "队尾",
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "叶子结点",
+    "subject": "三者取中",
+    "predicate": "used-in",
+    "object": "快速排序",
+    "file": "page_251_255.txt"
+  },
+  {
+    "text": "Lw",
+    "subject": "折半查找",
+    "predicate": "example-of",
+    "object": "例 7.1",
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "C语言",
+    "subject": "栈",
+    "predicate": "contains",
+    "object": "链式存储结构",
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "叶子结点",
+    "subject": "快速排序",
+    "predicate": "used-in",
+    "object": "顺序结构",
+    "file": "page_251_255.txt"
+  },
+  {
+    "text": "topo[i]",
+    "subject": "D数组",
+    "predicate": "defined-in",
+    "object": "弗洛伊德算法",
+    "file": "page_181_185.txt"
+  },
+  {
+    "text": "ADT BinaryTree",
+    "subject": "root",
+    "predicate": "has-property",
+    "object": "二叉树",
+    "file": "page_121_125.txt"
+  },
+  {
+    "text": "树高",
+    "subject": "深度优先搜索",
+    "predicate": "used-in",
+    "object": "图",
+    "file": "page_191_195.txt"
+  },
+  {
+    "text": "topo[i]",
+    "subject": "Path",
+    "predicate": "has-property",
+    "object": "迪杰斯特拉算法",
+    "file": "page_181_185.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "subject": "二次探测法",
+    "predicate": "defined-in",
+    "object": "图7.29",
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "subject": "链表",
+    "predicate": "has-property",
+    "object": "O(n)",
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "CreatePolyn",
+    "subject": "链式有序表",
+    "predicate": "is-a",
+    "object": "线性表",
+    "file": "page_051_055.txt"
+  },
+  {
+    "text": "树高",
+    "subject": "非连通无向图",
+    "predicate": "has-property",
+    "object": "边",
+    "file": "page_191_195.txt"
+  },
+  {
+    "text": "算法4.4",
+    "subject": "时间复杂度",
+    "predicate": "example-of",
+    "object": "O(m)",
+    "file": "page_101_105.txt"
+  },
+  {
+    "text": "交换",
+    "subject": "完全二叉树",
+    "predicate": "has-property",
+    "object": "右孩子结点",
+    "file": "page_256_260.txt"
+  },
+  {
+    "text": "CreatePolyn",
+    "subject": "多项式的创建",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_051_055.txt"
+  },
+  {
+    "text": "索引表",
+    "subject": "置换-选择排序",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_271_275.txt"
+  },
+  {
+    "text": "CreatePolyn",
+    "subject": "LA",
+    "predicate": "contains",
+    "object": "pa",
+    "file": "page_051_055.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "subject": "Algo-InitList",
+    "predicate": "example-of",
+    "object": "List",
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "右子树",
+    "subject": "二叉排序树",
+    "predicate": "used-in",
+    "object": "无序序列",
+    "file": "page_206_210.txt"
+  },
+  {
+    "text": "贪心算法",
+    "subject": "森林与二叉树的转换",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_141_145.txt"
+  },
+  {
+    "text": "ASL_unsucc",
+    "subject": "线性探测法",
+    "predicate": "is-a",
+    "object": "处理冲突的方法",
+    "file": "page_231_235.txt"
+  },
+  {
+    "text": "路径长度",
+    "subject": "二叉树",
+    "predicate": "contains",
+    "object": "右子树",
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "O(n)",
+    "subject": "Pop",
+    "predicate": "used-in",
+    "object": "S",
+    "file": "page_081_085.txt"
+  },
+  {
+    "text": "Lw",
+    "subject": "判定树",
+    "predicate": "contains",
+    "object": "内部结点",
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "subject": "AOE-网",
+    "predicate": "contains",
+    "object": "关键路径",
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "双层循环",
+    "subject": "渐近空间复杂度",
+    "predicate": "is-a",
+    "object": "空间复杂度",
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "类C语言",
+    "subject": "C语言",
+    "predicate": "contains",
+    "object": "数组",
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "效率",
+    "subject": "Concat",
+    "predicate": "used-in",
+    "object": "串",
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "表6.1",
+    "subject": "深度优先遍历",
+    "predicate": "used-in",
+    "object": "邻接表",
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "循环语句",
+    "subject": "线性表",
+    "predicate": "contains",
+    "object": "指数",
+    "file": "page_026_030.txt"
+  },
+  {
+    "text": "ls[1]",
+    "subject": "归并",
+    "predicate": "used-in",
+    "object": "merge过程",
+    "file": "page_266_270.txt"
+  },
+  {
+    "text": "类C语言",
+    "subject": "线性结构",
+    "predicate": "example-of",
+    "object": "逻辑结构",
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "Lw",
+    "subject": "顺序查找",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "subject": "线性表",
+    "predicate": "is-a",
+    "object": "线性结构",
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "贪心算法",
+    "subject": "结点",
+    "predicate": "has-property",
+    "object": "数据域",
+    "file": "page_141_145.txt"
+  },
+  {
+    "text": "类 C 语言",
+    "subject": "数据结构",
+    "predicate": "defined-in",
+    "object": "李冬梅",
+    "file": "page_001_005.txt"
+  },
+  {
+    "text": "渐近阶",
+    "subject": "顺序栈",
+    "predicate": "example-of",
+    "object": "线性结构",
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "效率",
+    "subject": "BF算法",
+    "predicate": "has-property",
+    "object": "最好情况",
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "效率",
+    "subject": "ClearString",
+    "predicate": "used-in",
+    "object": "串",
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "后插法创建单链表",
+    "subject": "链表",
+    "predicate": "has-property",
+    "object": "动态结构",
+    "file": "page_041_045.txt"
+  },
+  {
+    "text": "ADT BinaryTree",
+    "subject": "Assign",
+    "predicate": "used-in",
+    "object": "树",
+    "file": "page_121_125.txt"
+  },
+  {
+    "text": "空格串",
+    "subject": "串",
+    "predicate": "has-property",
+    "object": "子串",
+    "file": "page_091_095.txt"
+  },
+  {
+    "text": "取队头元素",
+    "subject": "DeQueue",
+    "predicate": "example-of",
+    "object": "循环队列的出队",
+    "file": "page_076_080.txt"
+  },
+  {
+    "text": "删除",
+    "subject": "图7.26",
+    "predicate": "example-of",
+    "object": "B-树",
+    "file": "page_221_225.txt"
+  },
+  {
+    "text": "循环语句",
+    "subject": "线性表",
+    "predicate": "is-a",
+    "object": "线性结构",
+    "file": "page_026_030.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "subject": "时间复杂度",
+    "predicate": "has-property",
+    "object": "O(f(n))",
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "subject": "矩阵乘积算法",
+    "predicate": "example-of",
+    "object": "算法",
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "表6.1",
+    "subject": "拓扑排序",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "topo[i]",
+    "subject": "topo[i]",
+    "predicate": "contains",
+    "object": "一维数组",
+    "file": "page_181_185.txt"
+  },
+  {
+    "text": "交换",
+    "subject": "筛选法",
+    "predicate": "used-in",
+    "object": "堆",
+    "file": "page_256_260.txt"
+  },
+  {
+    "text": "循环语句",
+    "subject": "频度",
+    "predicate": "used-in",
+    "object": "时间复杂度",
+    "file": "page_026_030.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "subject": "非关键活动",
+    "predicate": "has-property",
+    "object": "期限余量",
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "subject": "有序表",
+    "predicate": "is-a",
+    "object": "线性结构",
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "subject": "邻接表",
+    "predicate": "used-in",
+    "object": "拓扑排序",
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "索引表",
+    "subject": "置换-选择排序",
+    "predicate": "defined-in",
+    "object": "1961年",
+    "file": "page_271_275.txt"
+  },
+  {
+    "text": "森林",
+    "subject": "先序遍历",
+    "predicate": "used-in",
+    "object": "二叉树",
+    "file": "page_136_140.txt"
+  },
+  {
+    "text": "逆波兰式",
+    "subject": "完全二叉树",
+    "predicate": "has-property",
+    "object": "结点",
+    "file": "page_126_130.txt"
+  },
+  {
+    "text": "计数器",
+    "subject": "单链表",
+    "predicate": "has-property",
+    "object": "首元结点",
+    "file": "page_036_040.txt"
+  },
+  {
+    "text": "人工智能",
+    "subject": "二维数组",
+    "predicate": "is-a",
+    "object": "数组",
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "效率",
+    "subject": "串的链式存储",
+    "predicate": "has-property",
+    "object": "字符集",
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "LocateVex",
+    "subject": "邻接表",
+    "predicate": "is-a",
+    "object": "链式存储结构",
+    "file": "page_161_165.txt"
+  },
+  {
+    "text": "运算规则",
+    "subject": "顺序的循环队列",
+    "predicate": "has-property",
+    "object": "队满",
+    "file": "page_086_090.txt"
+  },
+  {
+    "text": "类C语言",
+    "subject": "抽象数据类型",
+    "predicate": "contains",
+    "object": "数据对象",
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "效率",
+    "subject": "块链结构",
+    "predicate": "is-a",
+    "object": "数据结构",
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "取队头元素",
+    "subject": "递归算法",
+    "predicate": "has-property",
+    "object": "时间复杂度",
+    "file": "page_076_080.txt"
+  },
+  {
+    "text": "旋转操作",
+    "subject": "B-树",
+    "predicate": "has-property",
+    "object": "有序",
+    "file": "page_216_220.txt"
+  },
+  {
+    "text": "索引表",
+    "subject": "归并树",
+    "predicate": "used-in",
+    "object": "平衡归并",
+    "file": "page_271_275.txt"
+  },
+  {
+    "text": "ADT BinaryTree",
+    "subject": "LeftChild",
+    "predicate": "used-in",
+    "object": "树",
+    "file": "page_121_125.txt"
+  },
+  {
+    "text": "ls[1]",
+    "subject": "ArrType",
+    "predicate": "is-a",
+    "object": "数据结构",
+    "file": "page_266_270.txt"
+  },
+  {
+    "text": "i",
+    "subject": "执行时间",
+    "predicate": "has-property",
+    "object": "时间复杂度",
+    "file": "page_241_245.txt"
+  },
+  {
+    "text": "旋转操作",
+    "subject": "B-树",
+    "predicate": "used-in",
+    "object": "文件",
+    "file": "page_216_220.txt"
+  },
+  {
+    "text": "旋转操作",
+    "subject": "查找",
+    "predicate": "used-in",
+    "object": "B-树",
+    "file": "page_216_220.txt"
+  },
+  {
+    "text": "i",
+    "subject": "内部排序",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_241_245.txt"
+  },
+  {
+    "text": "ls[1]",
+    "subject": "外部排序所需总的时间",
+    "predicate": "contains",
+    "object": "内部排序",
+    "file": "page_266_270.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "subject": "Complex",
+    "predicate": "is-a",
+    "object": "结构体",
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "Algo-CriticalPath",
+    "subject": "最迟发生时间",
+    "predicate": "is-a",
+    "object": "性能指标",
+    "file": "page_186_190.txt"
+  },
+  {
+    "text": "LocateVex",
+    "subject": "ArcNode",
+    "predicate": "is-a",
+    "object": "数据结构",
+    "file": "page_161_165.txt"
+  },
+  {
+    "text": "逆波兰式",
+    "subject": "递归算法",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_126_130.txt"
+  },
+  {
+    "text": "算法",
+    "subject": "散列表",
+    "predicate": "used-in",
+    "object": "链地址法",
+    "file": "page_236_240.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "subject": "矩阵乘积算法",
+    "predicate": "has-property",
+    "object": "时间复杂度",
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "取队头元素",
+    "subject": "队列",
+    "predicate": "has-property",
+    "object": "假溢出",
+    "file": "page_076_080.txt"
+  },
+  {
+    "text": "Graph",
+    "subject": "算法 6.4",
+    "predicate": "example-of",
+    "object": "深度优先搜索遍历非连通图",
+    "file": "page_166_170.txt"
+  },
+  {
+    "text": "效率",
+    "subject": "串",
+    "predicate": "contains",
+    "object": "T",
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "计数器",
+    "subject": "LinkList",
+    "predicate": "contains",
+    "object": "LNode",
+    "file": "page_036_040.txt"
+  },
+  {
+    "text": "路径长度",
+    "subject": "树",
+    "predicate": "contains",
+    "object": "双亲表示法",
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "叶子结点",
+    "subject": "Algo-QuickSort",
+    "predicate": "example-of",
+    "object": "快速排序",
+    "file": "page_251_255.txt"
+  },
+  {
+    "text": "边界叠加",
+    "subject": "树表结构",
+    "predicate": "is-a",
+    "object": "树形结构",
+    "file": "page_226_230.txt"
+  },
+  {
+    "text": "Algo-MatrixMultiply",
+    "subject": "do-while",
+    "predicate": "is-a",
+    "object": "循环语句",
+    "file": "page_016_020.txt"
+  },
+  {
+    "text": "取队头元素",
+    "subject": "循环队列",
+    "predicate": "has-property",
+    "object": "顺序表",
+    "file": "page_076_080.txt"
+  },
+  {
+    "text": "类C语言",
+    "subject": "顺序存储结构",
+    "predicate": "used-in",
+    "object": "数组类型",
+    "file": "page_011_015.txt"
+  },
+  {
+    "text": "Fi",
+    "subject": "KMP法",
+    "predicate": "used-in",
+    "object": "nextval函数",
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "O (m × n)",
+    "subject": "线性表的合并",
+    "predicate": "defined-in",
+    "object": "算法 2.15",
+    "file": "page_046_050.txt"
+  },
+  {
+    "text": "O(n)",
+    "subject": "栈",
+    "predicate": "has-property",
+    "object": "后进先出",
+    "file": "page_081_085.txt"
+  },
+  {
+    "text": "表6.1",
+    "subject": "最短路径",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "空间复杂度",
+    "subject": "顺序存储结构",
+    "predicate": "has-property",
+    "object": "逻辑关系",
+    "file": "page_031_035.txt"
+  },
+  {
+    "text": "渐近阶",
+    "subject": "栈",
+    "predicate": "has-property",
+    "object": "栈顶指针",
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "人工智能",
+    "subject": "顺序存储",
+    "predicate": "contains",
+    "object": "以列序为主序",
+    "file": "page_106_110.txt"
+  },
+  {
+    "text": "移动次数",
+    "subject": "内部排序",
+    "predicate": "contains",
+    "object": "折半插入排序",
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "渐近阶",
+    "subject": "栈",
+    "predicate": "example-of",
+    "object": "线性结构",
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "算法",
+    "subject": "文件编码",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "空格串",
+    "subject": "压缩存储",
+    "predicate": "used-in",
+    "object": "多维数组",
+    "file": "page_091_095.txt"
+  },
+  {
+    "text": "表6.1",
+    "subject": "克鲁斯卡尔算法",
+    "predicate": "proposed-by",
+    "object": "克鲁斯卡尔",
+    "file": "page_171_175.txt"
+  },
+  {
+    "text": "移动次数",
+    "subject": "Algo-NegativePositiveSort",
+    "predicate": "example-of",
+    "object": "负值记录前置排序",
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "路径长度",
+    "subject": "InitStack",
+    "predicate": "used-in",
+    "object": "栈",
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "Lw",
+    "subject": "分块查找",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "旋转操作",
+    "subject": "B-树",
+    "predicate": "used-in",
+    "object": "数据库系统",
+    "file": "page_216_220.txt"
+  },
+  {
+    "text": "i",
+    "subject": "排序",
+    "predicate": "has-property",
+    "object": "排序的稳定性",
+    "file": "page_241_245.txt"
+  },
+  {
+    "text": "Graph",
+    "subject": "顶点结点",
+    "predicate": "contains",
+    "object": "firstout",
+    "file": "page_166_170.txt"
+  },
+  {
+    "text": "算法4.4",
+    "subject": "KMP算法",
+    "predicate": "used-in",
+    "object": "部分匹配",
+    "file": "page_101_105.txt"
+  },
+  {
+    "text": "路径长度",
+    "subject": "OPTR",
+    "predicate": "is-a",
+    "object": "运算符栈",
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "ADT BinaryTree",
+    "subject": "二叉树",
+    "predicate": "has-property",
+    "object": "xr",
+    "file": "page_121_125.txt"
+  },
+  {
+    "text": "旋转操作",
+    "subject": "A",
+    "predicate": "contains",
+    "object": "左子树",
+    "file": "page_216_220.txt"
+  },
+  {
+    "text": "交换",
+    "subject": "堆",
+    "predicate": "has-property",
+    "object": "关键字",
+    "file": "page_256_260.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "subject": "O(1)",
+    "predicate": "example-of",
+    "object": "时间复杂度",
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "CreatePolyn",
+    "subject": "链表",
+    "predicate": "used-in",
+    "object": "链式有序表",
+    "file": "page_051_055.txt"
+  },
+  {
+    "text": "Lw",
+    "subject": "折半查找",
+    "predicate": "used-in",
+    "object": "顺序存储结构",
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "Lw",
+    "subject": "分块查找",
+    "predicate": "used-in",
+    "object": "顺序查找",
+    "file": "page_201_205.txt"
+  },
+  {
+    "text": "路径长度",
+    "subject": "二叉树",
+    "predicate": "used-in",
+    "object": "先序序列",
+    "file": "page_151_155.txt"
+  },
+  {
+    "text": "ADT BinaryTree",
+    "subject": "二叉树",
+    "predicate": "has-property",
+    "object": "xl",
+    "file": "page_121_125.txt"
+  },
+  {
+    "text": "叶子结点",
+    "subject": "一趟快速排序",
+    "predicate": "contains",
+    "object": "r[0]",
+    "file": "page_251_255.txt"
+  },
+  {
+    "text": "移动次数",
+    "subject": "直接插入排序",
+    "predicate": "has-property",
+    "object": "稳定性",
+    "file": "page_276_280.txt"
+  },
+  {
+    "text": "Fi",
+    "subject": "树",
+    "predicate": "has-property",
+    "object": "结点",
+    "file": "page_116_120.txt"
+  },
+  {
+    "text": "C语言",
+    "subject": "栈",
+    "predicate": "example-of",
+    "object": "线性结构",
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "算法",
+    "subject": "哈夫曼编码的算法实现",
+    "predicate": "contains",
+    "object": "HuffmanCode",
+    "file": "page_146_150.txt"
+  },
+  {
+    "text": "C语言",
+    "subject": "栈",
+    "predicate": "is-a",
+    "object": "线性表",
+    "file": "page_061_065.txt"
+  },
+  {
+    "text": "ShortestPath_DIJ",
+    "subject": "Vexset",
+    "predicate": "has-property",
+    "object": "连通分量",
+    "file": "page_176_180.txt"
+  },
+  {
+    "text": "链式存储结构",
+    "subject": "归并",
+    "predicate": "is-a",
+    "object": "算法",
+    "file": "page_056_060.txt"
+  },
+  {
+    "text": "效率",
+    "subject": "串值",
+    "predicate": "has-property",
+    "object": "存储密度",
+    "file": "page_096_100.txt"
+  },
+  {
+    "text": "双层循环",
+    "subject": "平方阶",
+    "predicate": "is-a",
+    "object": "核心概念",
+    "file": "page_021_025.txt"
+  },
+  {
+    "text": "计数器",
+    "subject": "顺序表",
+    "predicate": "has-property",
+    "object": "物理相邻",
+    "file": "page_036_040.txt"
+  },
+  {
+    "text": "ls[1]",
+    "subject": "m",
+    "predicate": "is-a",
+    "object": "核心概念",
+    "file": "page_266_270.txt"
+  },
+  {
+    "text": "渐近阶",
+    "subject": "八皇后问题",
+    "predicate": "example-of",
+    "object": "递归",
+    "file": "page_066_070.txt"
+  },
+  {
+    "text": "Graph",
+    "subject": "邻接多重表",
+    "predicate": "is-a",
+    "object": "数据结构",
+    "file": "page_166_170.txt"
+  }
+]

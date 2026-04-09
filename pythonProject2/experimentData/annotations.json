@@ -1,0 +1,2647 @@
+{
+  "metadata": {
+    "dataset_name": "自定义实验数据集",
+    "description": "用于评估的标注数据（完整版）",
+    "created_date": "2024-03-09",
+    "annotator": "标注员",
+    "version": "3.0",
+    "relation_types": 14,
+    "relation_schema": "kg14",
+    "relation_type_list": [
+      "analogous-to",
+      "based-on",
+      "contains",
+      "defined-in",
+      "depends-on",
+      "example-of",
+      "has-property",
+      "invented-by",
+      "is-a",
+      "not-used-in",
+      "output-of",
+      "produces",
+      "proposed-by",
+      "used-in"
+    ]
+  },
+  "annotations": {
+    "text1.txt": {
+      "entities": [
+        {
+          "text": "树",
+          "type": "树形结构"
+        },
+        {
+          "text": "空树",
+          "type": "核心概念"
+        },
+        {
+          "text": "根结点",
+          "type": "核心概念"
+        },
+        {
+          "text": "叶子结点",
+          "type": "核心概念"
+        },
+        {
+          "text": "分支节点",
+          "type": "核心概念"
+        },
+        {
+          "text": "终端结点",
+          "type": "核心概念"
+        },
+        {
+          "text": "非终端结点",
+          "type": "核心概念"
+        },
+        {
+          "text": "前驱",
+          "type": "核心概念"
+        },
+        {
+          "text": "后继",
+          "type": "核心概念"
+        },
+        {
+          "text": "度",
+          "type": "性能指标"
+        },
+        {
+          "text": "深度",
+          "type": "性能指标"
+        },
+        {
+          "text": "高度",
+          "type": "性能指标"
+        },
+        {
+          "text": "层次",
+          "type": "核心概念"
+        },
+        {
+          "text": "有序树",
+          "type": "树形结构"
+        },
+        {
+          "text": "无序树",
+          "type": "树形结构"
+        },
+        {
+          "text": "森林",
+          "type": "树形结构"
+        },
+        {
+          "text": "二叉树",
+          "type": "树形结构"
+        },
+        {
+          "text": "满二叉树",
+          "type": "树形结构"
+        },
+        {
+          "text": "完全二叉树",
+          "type": "树形结构"
+        },
+        {
+          "text": "二叉排列树",
+          "type": "树形结构"
+        },
+        {
+          "text": "平衡二叉树",
+          "type": "树形结构"
+        },
+        {
+          "text": "左子树",
+          "type": "核心概念"
+        },
+        {
+          "text": "右子树",
+          "type": "核心概念"
+        },
+        {
+          "text": "顺序存储",
+          "type": "存储结构"
+        },
+        {
+          "text": "链式存储",
+          "type": "存储结构"
+        },
+        {
+          "text": "先序遍历",
+          "type": "遍历算法"
+        },
+        {
+          "text": "中序遍历",
+          "type": "遍历算法"
+        },
+        {
+          "text": "后序遍历",
+          "type": "遍历算法"
+        },
+        {
+          "text": "层序遍历",
+          "type": "遍历算法"
+        },
+        {
+          "text": "递归",
+          "type": "算法策略"
+        },
+        {
+          "text": "队列",
+          "type": "线性结构"
+        },
+        {
+          "text": "栈",
+          "type": "线性结构"
+        },
+        {
+          "text": "数组",
+          "type": "存储结构"
+        },
+        {
+          "text": "时间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "空间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "O(n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(log n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "遍历",
+          "type": "基本操作"
+        }
+      ],
+      "relations": [
+        {
+          "subject": "二叉树",
+          "predicate": "is-a",
+          "object": "树"
+        },
+        {
+          "subject": "满二叉树",
+          "predicate": "is-a",
+          "object": "二叉树"
+        },
+        {
+          "subject": "完全二叉树",
+          "predicate": "is-a",
+          "object": "二叉树"
+        },
+        {
+          "subject": "二叉排列树",
+          "predicate": "is-a",
+          "object": "二叉树"
+        },
+        {
+          "subject": "平衡二叉树",
+          "predicate": "is-a",
+          "object": "二叉树"
+        },
+        {
+          "subject": "有序树",
+          "predicate": "is-a",
+          "object": "树"
+        },
+        {
+          "subject": "无序树",
+          "predicate": "is-a",
+          "object": "树"
+        },
+        {
+          "subject": "树",
+          "predicate": "contains",
+          "object": "根结点"
+        },
+        {
+          "subject": "树",
+          "predicate": "contains",
+          "object": "叶子结点"
+        },
+        {
+          "subject": "树",
+          "predicate": "contains",
+          "object": "分支节点"
+        },
+        {
+          "subject": "二叉树",
+          "predicate": "contains",
+          "object": "左子树"
+        },
+        {
+          "subject": "二叉树",
+          "predicate": "contains",
+          "object": "右子树"
+        },
+        {
+          "subject": "叶子结点",
+          "predicate": "analogous-to",
+          "object": "终端结点"
+        },
+        {
+          "subject": "分支节点",
+          "predicate": "analogous-to",
+          "object": "非终端结点"
+        },
+        {
+          "subject": "树",
+          "predicate": "has-property",
+          "object": "度"
+        },
+        {
+          "subject": "树",
+          "predicate": "has-property",
+          "object": "深度"
+        },
+        {
+          "subject": "树",
+          "predicate": "has-property",
+          "object": "高度"
+        },
+        {
+          "subject": "二叉树",
+          "predicate": "used-in",
+          "object": "顺序存储"
+        },
+        {
+          "subject": "二叉树",
+          "predicate": "used-in",
+          "object": "链式存储"
+        },
+        {
+          "subject": "顺序存储",
+          "predicate": "used-in",
+          "object": "数组"
+        },
+        {
+          "subject": "先序遍历",
+          "predicate": "used-in",
+          "object": "递归"
+        },
+        {
+          "subject": "中序遍历",
+          "predicate": "used-in",
+          "object": "递归"
+        },
+        {
+          "subject": "后序遍历",
+          "predicate": "used-in",
+          "object": "递归"
+        },
+        {
+          "subject": "层序遍历",
+          "predicate": "used-in",
+          "object": "队列"
+        },
+        {
+          "subject": "先序遍历",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "中序遍历",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "后序遍历",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "层序遍历",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "先序遍历",
+          "predicate": "has-property",
+          "object": "空间复杂度"
+        },
+        {
+          "subject": "完全二叉树",
+          "predicate": "is-a",
+          "object": "满二叉树"
+        },
+        {
+          "subject": "遍历",
+          "predicate": "depends-on",
+          "object": "树的应用"
+        }
+      ]
+    },
+    "text2.txt": {
+      "entities": [
+        {
+          "text": "线性表",
+          "type": "线性结构"
+        },
+        {
+          "text": "顺序表",
+          "type": "线性结构"
+        },
+        {
+          "text": "链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "顺序存储",
+          "type": "存储结构"
+        },
+        {
+          "text": "链式存储",
+          "type": "存储结构"
+        },
+        {
+          "text": "静态顺序表",
+          "type": "线性结构"
+        },
+        {
+          "text": "动态顺序表",
+          "type": "线性结构"
+        },
+        {
+          "text": "数组",
+          "type": "存储结构"
+        },
+        {
+          "text": "随机访问",
+          "type": "核心概念"
+        },
+        {
+          "text": "扩容",
+          "type": "基本操作"
+        },
+        {
+          "text": "尾插",
+          "type": "基本操作"
+        },
+        {
+          "text": "头插",
+          "type": "基本操作"
+        },
+        {
+          "text": "尾删",
+          "type": "基本操作"
+        },
+        {
+          "text": "头删",
+          "type": "基本操作"
+        },
+        {
+          "text": "插入",
+          "type": "基本操作"
+        },
+        {
+          "text": "删除",
+          "type": "基本操作"
+        },
+        {
+          "text": "查找",
+          "type": "基本操作"
+        },
+        {
+          "text": "遍历",
+          "type": "基本操作"
+        },
+        {
+          "text": "初始化",
+          "type": "基本操作"
+        },
+        {
+          "text": "销毁",
+          "type": "基本操作"
+        },
+        {
+          "text": "时间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "空间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "存储密度",
+          "type": "性能指标"
+        },
+        {
+          "text": "O(1)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "内存连续",
+          "type": "核心概念"
+        }
+      ],
+      "relations": [
+        {
+          "subject": "顺序表",
+          "predicate": "is-a",
+          "object": "线性表"
+        },
+        {
+          "subject": "链表",
+          "predicate": "is-a",
+          "object": "线性表"
+        },
+        {
+          "subject": "静态顺序表",
+          "predicate": "is-a",
+          "object": "顺序表"
+        },
+        {
+          "subject": "动态顺序表",
+          "predicate": "is-a",
+          "object": "顺序表"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "used-in",
+          "object": "顺序存储"
+        },
+        {
+          "subject": "链表",
+          "predicate": "used-in",
+          "object": "链式存储"
+        },
+        {
+          "subject": "顺序存储",
+          "predicate": "used-in",
+          "object": "数组"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "has-property",
+          "object": "随机访问"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "has-property",
+          "object": "插入"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "has-property",
+          "object": "删除"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "has-property",
+          "object": "查找"
+        },
+        {
+          "subject": "动态顺序表",
+          "predicate": "has-property",
+          "object": "扩容"
+        },
+        {
+          "subject": "头插",
+          "predicate": "is-a",
+          "object": "插入"
+        },
+        {
+          "subject": "尾插",
+          "predicate": "is-a",
+          "object": "插入"
+        },
+        {
+          "subject": "头删",
+          "predicate": "is-a",
+          "object": "删除"
+        },
+        {
+          "subject": "尾删",
+          "predicate": "is-a",
+          "object": "删除"
+        },
+        {
+          "subject": "插入",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "删除",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "查找",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "has-property",
+          "object": "存储密度"
+        },
+        {
+          "subject": "链表",
+          "predicate": "analogous-to",
+          "object": "顺序表"
+        },
+        {
+          "subject": "动态顺序表",
+          "predicate": "produces",
+          "object": "静态顺序表"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "depends-on",
+          "object": "栈"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "depends-on",
+          "object": "队列"
+        }
+      ]
+    },
+    "test3.txt": {
+      "entities": [
+        {
+          "text": "线性表",
+          "type": "线性结构"
+        },
+        {
+          "text": "顺序查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "折半查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "二分查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "分块查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "索引顺序查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "线性查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "顺序表",
+          "type": "线性结构"
+        },
+        {
+          "text": "链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "有序数组",
+          "type": "数据结构"
+        },
+        {
+          "text": "有序表",
+          "type": "数据结构"
+        },
+        {
+          "text": "哨兵",
+          "type": "算法策略"
+        },
+        {
+          "text": "递归",
+          "type": "算法策略"
+        },
+        {
+          "text": "迭代",
+          "type": "算法策略"
+        },
+        {
+          "text": "判定树",
+          "type": "核心概念"
+        },
+        {
+          "text": "索引表",
+          "type": "数据结构"
+        },
+        {
+          "text": "分块",
+          "type": "算法策略"
+        },
+        {
+          "text": "时间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "空间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "平均查找长度",
+          "type": "性能指标"
+        },
+        {
+          "text": "ASL",
+          "type": "性能指标"
+        },
+        {
+          "text": "O(1)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(log n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(√n)",
+          "type": "复杂度"
+        }
+      ],
+      "relations": [
+        {
+          "subject": "折半查找",
+          "predicate": "analogous-to",
+          "object": "二分查找"
+        },
+        {
+          "subject": "分块查找",
+          "predicate": "analogous-to",
+          "object": "索引顺序查找"
+        },
+        {
+          "subject": "顺序查找",
+          "predicate": "analogous-to",
+          "object": "线性查找"
+        },
+        {
+          "subject": "顺序查找",
+          "predicate": "used-in",
+          "object": "顺序表"
+        },
+        {
+          "subject": "顺序查找",
+          "predicate": "used-in",
+          "object": "链表"
+        },
+        {
+          "subject": "折半查找",
+          "predicate": "depends-on",
+          "object": "有序数组"
+        },
+        {
+          "subject": "折半查找",
+          "predicate": "used-in",
+          "object": "递归"
+        },
+        {
+          "subject": "折半查找",
+          "predicate": "used-in",
+          "object": "迭代"
+        },
+        {
+          "subject": "顺序查找",
+          "predicate": "used-in",
+          "object": "哨兵"
+        },
+        {
+          "subject": "分块查找",
+          "predicate": "used-in",
+          "object": "索引表"
+        },
+        {
+          "subject": "分块查找",
+          "predicate": "used-in",
+          "object": "分块"
+        },
+        {
+          "subject": "顺序查找",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "折半查找",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "分块查找",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "顺序查找",
+          "predicate": "has-property",
+          "object": "平均查找长度"
+        },
+        {
+          "subject": "折半查找",
+          "predicate": "has-property",
+          "object": "平均查找长度"
+        },
+        {
+          "subject": "折半查找",
+          "predicate": "produces",
+          "object": "顺序查找"
+        },
+        {
+          "subject": "分块查找",
+          "predicate": "analogous-to",
+          "object": "顺序查找"
+        },
+        {
+          "subject": "折半查找",
+          "predicate": "analogous-to",
+          "object": "顺序查找"
+        },
+        {
+          "subject": "顺序查找",
+          "predicate": "depends-on",
+          "object": "折半查找"
+        },
+        {
+          "subject": "ASL",
+          "predicate": "analogous-to",
+          "object": "平均查找长度"
+        }
+      ]
+    },
+    "test4.txt": {
+      "entities": [
+        {
+          "text": "顺序查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "二分查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "插值查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "斐波那契查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "二叉树查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "二叉搜索树",
+          "type": "树形结构"
+        },
+        {
+          "text": "BST",
+          "type": "树形结构"
+        },
+        {
+          "text": "分块查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "哈希表查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "散列查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "线性查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "折半查找",
+          "type": "查找算法"
+        },
+        {
+          "text": "有序数组",
+          "type": "数据结构"
+        },
+        {
+          "text": "哈希表",
+          "type": "数据结构"
+        },
+        {
+          "text": "哈希函数",
+          "type": "核心概念"
+        },
+        {
+          "text": "哈希冲突",
+          "type": "核心概念"
+        },
+        {
+          "text": "开放寻址法",
+          "type": "算法策略"
+        },
+        {
+          "text": "链地址法",
+          "type": "算法策略"
+        },
+        {
+          "text": "线性探测",
+          "type": "算法策略"
+        },
+        {
+          "text": "二次探测",
+          "type": "算法策略"
+        },
+        {
+          "text": "黄金分割",
+          "type": "核心概念"
+        },
+        {
+          "text": "斐波那契数列",
+          "type": "核心概念"
+        },
+        {
+          "text": "均匀分布",
+          "type": "核心概念"
+        },
+        {
+          "text": "递归",
+          "type": "算法策略"
+        },
+        {
+          "text": "时间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "空间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "O(1)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(log n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(log log n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(√n)",
+          "type": "复杂度"
+        }
+      ],
+      "relations": [
+        {
+          "subject": "顺序查找",
+          "predicate": "analogous-to",
+          "object": "线性查找"
+        },
+        {
+          "subject": "二分查找",
+          "predicate": "analogous-to",
+          "object": "折半查找"
+        },
+        {
+          "subject": "哈希表查找",
+          "predicate": "analogous-to",
+          "object": "散列查找"
+        },
+        {
+          "subject": "BST",
+          "predicate": "analogous-to",
+          "object": "二叉搜索树"
+        },
+        {
+          "subject": "二分查找",
+          "predicate": "depends-on",
+          "object": "有序数组"
+        },
+        {
+          "subject": "插值查找",
+          "predicate": "depends-on",
+          "object": "有序数组"
+        },
+        {
+          "subject": "斐波那契查找",
+          "predicate": "depends-on",
+          "object": "有序数组"
+        },
+        {
+          "subject": "插值查找",
+          "predicate": "based-on",
+          "object": "二分查找"
+        },
+        {
+          "subject": "斐波那契查找",
+          "predicate": "based-on",
+          "object": "二分查找"
+        },
+        {
+          "subject": "插值查找",
+          "predicate": "produces",
+          "object": "二分查找"
+        },
+        {
+          "subject": "插值查找",
+          "predicate": "depends-on",
+          "object": "均匀分布"
+        },
+        {
+          "subject": "斐波那契查找",
+          "predicate": "based-on",
+          "object": "黄金分割"
+        },
+        {
+          "subject": "斐波那契查找",
+          "predicate": "used-in",
+          "object": "斐波那契数列"
+        },
+        {
+          "subject": "二叉树查找",
+          "predicate": "used-in",
+          "object": "二叉搜索树"
+        },
+        {
+          "subject": "二叉树查找",
+          "predicate": "used-in",
+          "object": "递归"
+        },
+        {
+          "subject": "哈希表查找",
+          "predicate": "used-in",
+          "object": "哈希函数"
+        },
+        {
+          "subject": "哈希表查找",
+          "predicate": "used-in",
+          "object": "哈希表"
+        },
+        {
+          "subject": "开放寻址法",
+          "predicate": "produces",
+          "object": "哈希冲突"
+        },
+        {
+          "subject": "链地址法",
+          "predicate": "produces",
+          "object": "哈希冲突"
+        },
+        {
+          "subject": "线性探测",
+          "predicate": "is-a",
+          "object": "开放寻址法"
+        },
+        {
+          "subject": "二次探测",
+          "predicate": "is-a",
+          "object": "开放寻址法"
+        },
+        {
+          "subject": "插值查找",
+          "predicate": "analogous-to",
+          "object": "二分查找"
+        },
+        {
+          "subject": "哈希表查找",
+          "predicate": "analogous-to",
+          "object": "二分查找"
+        },
+        {
+          "subject": "分块查找",
+          "predicate": "analogous-to",
+          "object": "二分查找"
+        },
+        {
+          "subject": "哈希表查找",
+          "predicate": "example-of",
+          "object": "精确查找"
+        }
+      ]
+    },
+    "test5.txt": {
+      "entities": [
+        {
+          "text": "图",
+          "type": "图结构"
+        },
+        {
+          "text": "有向图",
+          "type": "图结构"
+        },
+        {
+          "text": "无向图",
+          "type": "图结构"
+        },
+        {
+          "text": "连通图",
+          "type": "图结构"
+        },
+        {
+          "text": "完全图",
+          "type": "图结构"
+        },
+        {
+          "text": "稀疏图",
+          "type": "图结构"
+        },
+        {
+          "text": "稠密图",
+          "type": "图结构"
+        },
+        {
+          "text": "AOV网",
+          "type": "图结构"
+        },
+        {
+          "text": "AOE网",
+          "type": "图结构"
+        },
+        {
+          "text": "顶点",
+          "type": "核心概念"
+        },
+        {
+          "text": "边",
+          "type": "核心概念"
+        },
+        {
+          "text": "权",
+          "type": "核心概念"
+        },
+        {
+          "text": "路径",
+          "type": "核心概念"
+        },
+        {
+          "text": "邻接点",
+          "type": "核心概念"
+        },
+        {
+          "text": "连通分量",
+          "type": "核心概念"
+        },
+        {
+          "text": "深度优先遍历",
+          "type": "遍历算法"
+        },
+        {
+          "text": "DFS",
+          "type": "遍历算法"
+        },
+        {
+          "text": "广度优先遍历",
+          "type": "遍历算法"
+        },
+        {
+          "text": "BFS",
+          "type": "遍历算法"
+        },
+        {
+          "text": "邻接矩阵",
+          "type": "存储结构"
+        },
+        {
+          "text": "邻接表",
+          "type": "存储结构"
+        },
+        {
+          "text": "递归",
+          "type": "算法策略"
+        },
+        {
+          "text": "队列",
+          "type": "线性结构"
+        },
+        {
+          "text": "栈",
+          "type": "线性结构"
+        },
+        {
+          "text": "回溯",
+          "type": "算法策略"
+        },
+        {
+          "text": "时间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "空间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "O(n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(n^2)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(n+e)",
+          "type": "复杂度"
+        }
+      ],
+      "relations": [
+        {
+          "subject": "DFS",
+          "predicate": "analogous-to",
+          "object": "深度优先遍历"
+        },
+        {
+          "subject": "BFS",
+          "predicate": "analogous-to",
+          "object": "广度优先遍历"
+        },
+        {
+          "subject": "有向图",
+          "predicate": "is-a",
+          "object": "图"
+        },
+        {
+          "subject": "无向图",
+          "predicate": "is-a",
+          "object": "图"
+        },
+        {
+          "subject": "连通图",
+          "predicate": "is-a",
+          "object": "图"
+        },
+        {
+          "subject": "完全图",
+          "predicate": "is-a",
+          "object": "图"
+        },
+        {
+          "subject": "稀疏图",
+          "predicate": "is-a",
+          "object": "图"
+        },
+        {
+          "subject": "稠密图",
+          "predicate": "is-a",
+          "object": "图"
+        },
+        {
+          "subject": "AOV网",
+          "predicate": "is-a",
+          "object": "有向图"
+        },
+        {
+          "subject": "AOE网",
+          "predicate": "is-a",
+          "object": "有向图"
+        },
+        {
+          "subject": "图",
+          "predicate": "contains",
+          "object": "顶点"
+        },
+        {
+          "subject": "图",
+          "predicate": "contains",
+          "object": "边"
+        },
+        {
+          "subject": "连通图",
+          "predicate": "contains",
+          "object": "连通分量"
+        },
+        {
+          "subject": "边",
+          "predicate": "has-property",
+          "object": "权"
+        },
+        {
+          "subject": "图",
+          "predicate": "used-in",
+          "object": "邻接矩阵"
+        },
+        {
+          "subject": "图",
+          "predicate": "used-in",
+          "object": "邻接表"
+        },
+        {
+          "subject": "深度优先遍历",
+          "predicate": "used-in",
+          "object": "递归"
+        },
+        {
+          "subject": "深度优先遍历",
+          "predicate": "used-in",
+          "object": "栈"
+        },
+        {
+          "subject": "深度优先遍历",
+          "predicate": "used-in",
+          "object": "回溯"
+        },
+        {
+          "subject": "广度优先遍历",
+          "predicate": "used-in",
+          "object": "队列"
+        },
+        {
+          "subject": "深度优先遍历",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "广度优先遍历",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "深度优先遍历",
+          "predicate": "has-property",
+          "object": "空间复杂度"
+        },
+        {
+          "subject": "广度优先遍历",
+          "predicate": "has-property",
+          "object": "空间复杂度"
+        },
+        {
+          "subject": "邻接矩阵",
+          "predicate": "example-of",
+          "object": "稠密图"
+        },
+        {
+          "subject": "邻接表",
+          "predicate": "example-of",
+          "object": "稀疏图"
+        },
+        {
+          "subject": "邻接表",
+          "predicate": "analogous-to",
+          "object": "邻接矩阵"
+        },
+        {
+          "subject": "深度优先遍历",
+          "predicate": "analogous-to",
+          "object": "广度优先遍历"
+        },
+        {
+          "subject": "深度优先遍历",
+          "predicate": "depends-on",
+          "object": "拓扑排序"
+        },
+        {
+          "subject": "广度优先遍历",
+          "predicate": "depends-on",
+          "object": "最短路径"
+        }
+      ]
+    },
+    "text6.txt": {
+      "entities": [
+        {
+          "text": "线性表",
+          "type": "线性结构"
+        },
+        {
+          "text": "有序表",
+          "type": "线性结构"
+        },
+        {
+          "text": "顺序表",
+          "type": "线性结构"
+        },
+        {
+          "text": "链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "单链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "有序链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "顺序存储结构",
+          "type": "存储结构"
+        },
+        {
+          "text": "链式存储结构",
+          "type": "存储结构"
+        },
+        {
+          "text": "顺序存储",
+          "type": "存储结构"
+        },
+        {
+          "text": "链式存储",
+          "type": "存储结构"
+        },
+        {
+          "text": "数组",
+          "type": "存储结构"
+        },
+        {
+          "text": "指针",
+          "type": "核心概念"
+        },
+        {
+          "text": "头结点",
+          "type": "核心概念"
+        },
+        {
+          "text": "首元结点",
+          "type": "核心概念"
+        },
+        {
+          "text": "表尾",
+          "type": "核心概念"
+        },
+        {
+          "text": "表长",
+          "type": "性能指标"
+        },
+        {
+          "text": "空表",
+          "type": "核心概念"
+        },
+        {
+          "text": "结点",
+          "type": "核心概念"
+        },
+        {
+          "text": "前驱",
+          "type": "核心概念"
+        },
+        {
+          "text": "数据域",
+          "type": "核心概念"
+        },
+        {
+          "text": "指针域",
+          "type": "核心概念"
+        },
+        {
+          "text": "合并",
+          "type": "基本操作"
+        },
+        {
+          "text": "归并",
+          "type": "基本操作"
+        },
+        {
+          "text": "插入",
+          "type": "基本操作"
+        },
+        {
+          "text": "删除",
+          "type": "基本操作"
+        },
+        {
+          "text": "查找",
+          "type": "基本操作"
+        },
+        {
+          "text": "遍历",
+          "type": "基本操作"
+        },
+        {
+          "text": "比较",
+          "type": "基本操作"
+        },
+        {
+          "text": "摘取",
+          "type": "基本操作"
+        },
+        {
+          "text": "初始化",
+          "type": "基本操作"
+        },
+        {
+          "text": "链接",
+          "type": "基本操作"
+        },
+        {
+          "text": "非递减",
+          "type": "核心概念"
+        },
+        {
+          "text": "非递增",
+          "type": "核心概念"
+        },
+        {
+          "text": "有序排列",
+          "type": "核心概念"
+        },
+        {
+          "text": "有序集合",
+          "type": "数据结构"
+        },
+        {
+          "text": "并集",
+          "type": "基本操作"
+        },
+        {
+          "text": "时间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "空间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "辅助空间",
+          "type": "性能指标"
+        },
+        {
+          "text": "O(1)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(m+n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(m×n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "算法2.15",
+          "type": "算法"
+        },
+        {
+          "text": "算法2.16",
+          "type": "算法"
+        },
+        {
+          "text": "算法2.17",
+          "type": "算法"
+        },
+        {
+          "text": "算法2.18",
+          "type": "算法"
+        },
+        {
+          "text": "MergeList_Sq",
+          "type": "算法"
+        },
+        {
+          "text": "MergeList_L",
+          "type": "算法"
+        },
+        {
+          "text": "CreatePolyn",
+          "type": "算法"
+        },
+        {
+          "text": "多项式",
+          "type": "数据结构"
+        },
+        {
+          "text": "一元多项式",
+          "type": "数据结构"
+        },
+        {
+          "text": "稀疏多项式",
+          "type": "数据结构"
+        },
+        {
+          "text": "和多项式",
+          "type": "数据结构"
+        },
+        {
+          "text": "系数",
+          "type": "核心概念"
+        },
+        {
+          "text": "指数",
+          "type": "核心概念"
+        },
+        {
+          "text": "项数",
+          "type": "性能指标"
+        },
+        {
+          "text": "非零项",
+          "type": "核心概念"
+        },
+        {
+          "text": "ListInsert",
+          "type": "基本操作"
+        },
+        {
+          "text": "GetElem",
+          "type": "基本操作"
+        },
+        {
+          "text": "LocateElem",
+          "type": "基本操作"
+        },
+        {
+          "text": "ElemType",
+          "type": "数据类型"
+        },
+        {
+          "text": "PNode",
+          "type": "数据类型"
+        },
+        {
+          "text": "Polynomial",
+          "type": "数据类型"
+        }
+      ],
+      "relations": [
+        {
+          "subject": "有序表",
+          "predicate": "is-a",
+          "object": "线性表"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "is-a",
+          "object": "线性表"
+        },
+        {
+          "subject": "链表",
+          "predicate": "is-a",
+          "object": "线性表"
+        },
+        {
+          "subject": "单链表",
+          "predicate": "is-a",
+          "object": "链表"
+        },
+        {
+          "subject": "有序链表",
+          "predicate": "is-a",
+          "object": "单链表"
+        },
+        {
+          "subject": "稀疏多项式",
+          "predicate": "is-a",
+          "object": "一元多项式"
+        },
+        {
+          "subject": "一元多项式",
+          "predicate": "is-a",
+          "object": "多项式"
+        },
+        {
+          "subject": "有序集合",
+          "predicate": "is-a",
+          "object": "有序表"
+        },
+        {
+          "subject": "合并",
+          "predicate": "analogous-to",
+          "object": "归并"
+        },
+        {
+          "subject": "顺序存储",
+          "predicate": "analogous-to",
+          "object": "顺序存储结构"
+        },
+        {
+          "subject": "链式存储",
+          "predicate": "analogous-to",
+          "object": "链式存储结构"
+        },
+        {
+          "subject": "算法2.16",
+          "predicate": "analogous-to",
+          "object": "MergeList_Sq"
+        },
+        {
+          "subject": "算法2.17",
+          "predicate": "analogous-to",
+          "object": "MergeList_L"
+        },
+        {
+          "subject": "算法2.18",
+          "predicate": "analogous-to",
+          "object": "CreatePolyn"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "used-in",
+          "object": "顺序存储"
+        },
+        {
+          "subject": "链表",
+          "predicate": "used-in",
+          "object": "链式存储"
+        },
+        {
+          "subject": "单链表",
+          "predicate": "used-in",
+          "object": "链式存储"
+        },
+        {
+          "subject": "有序表",
+          "predicate": "used-in",
+          "object": "顺序存储"
+        },
+        {
+          "subject": "有序表",
+          "predicate": "used-in",
+          "object": "链式存储"
+        },
+        {
+          "subject": "多项式",
+          "predicate": "used-in",
+          "object": "数组"
+        },
+        {
+          "subject": "多项式",
+          "predicate": "used-in",
+          "object": "单链表"
+        },
+        {
+          "subject": "顺序存储",
+          "predicate": "used-in",
+          "object": "数组"
+        },
+        {
+          "subject": "链式存储",
+          "predicate": "used-in",
+          "object": "指针"
+        },
+        {
+          "subject": "MergeList_Sq",
+          "predicate": "used-in",
+          "object": "指针"
+        },
+        {
+          "subject": "MergeList_L",
+          "predicate": "used-in",
+          "object": "指针"
+        },
+        {
+          "subject": "CreatePolyn",
+          "predicate": "used-in",
+          "object": "指针"
+        },
+        {
+          "subject": "单链表",
+          "predicate": "contains",
+          "object": "头结点"
+        },
+        {
+          "subject": "单链表",
+          "predicate": "contains",
+          "object": "首元结点"
+        },
+        {
+          "subject": "单链表",
+          "predicate": "contains",
+          "object": "结点"
+        },
+        {
+          "subject": "结点",
+          "predicate": "contains",
+          "object": "数据域"
+        },
+        {
+          "subject": "结点",
+          "predicate": "contains",
+          "object": "指针域"
+        },
+        {
+          "subject": "有序表",
+          "predicate": "has-property",
+          "object": "有序排列"
+        },
+        {
+          "subject": "有序表",
+          "predicate": "has-property",
+          "object": "表长"
+        },
+        {
+          "subject": "有序表",
+          "predicate": "has-property",
+          "object": "合并"
+        },
+        {
+          "subject": "有序表",
+          "predicate": "has-property",
+          "object": "插入"
+        },
+        {
+          "subject": "有序表",
+          "predicate": "has-property",
+          "object": "查找"
+        },
+        {
+          "subject": "有序表",
+          "predicate": "has-property",
+          "object": "比较"
+        },
+        {
+          "subject": "多项式",
+          "predicate": "has-property",
+          "object": "系数"
+        },
+        {
+          "subject": "多项式",
+          "predicate": "has-property",
+          "object": "指数"
+        },
+        {
+          "subject": "多项式",
+          "predicate": "has-property",
+          "object": "项数"
+        },
+        {
+          "subject": "多项式",
+          "predicate": "contains",
+          "object": "非零项"
+        },
+        {
+          "subject": "MergeList_Sq",
+          "predicate": "used-in",
+          "object": "顺序表"
+        },
+        {
+          "subject": "MergeList_L",
+          "predicate": "used-in",
+          "object": "单链表"
+        },
+        {
+          "subject": "CreatePolyn",
+          "predicate": "used-in",
+          "object": "多项式"
+        },
+        {
+          "subject": "MergeList_Sq",
+          "predicate": "produces",
+          "object": "有序表合并"
+        },
+        {
+          "subject": "MergeList_L",
+          "predicate": "produces",
+          "object": "有序表合并"
+        },
+        {
+          "subject": "CreatePolyn",
+          "predicate": "produces",
+          "object": "多项式创建"
+        },
+        {
+          "subject": "MergeList_Sq",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "MergeList_Sq",
+          "predicate": "has-property",
+          "object": "空间复杂度"
+        },
+        {
+          "subject": "MergeList_L",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "MergeList_L",
+          "predicate": "has-property",
+          "object": "空间复杂度"
+        },
+        {
+          "subject": "CreatePolyn",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "ListInsert",
+          "predicate": "is-a",
+          "object": "插入"
+        },
+        {
+          "subject": "GetElem",
+          "predicate": "is-a",
+          "object": "查找"
+        },
+        {
+          "subject": "LocateElem",
+          "predicate": "is-a",
+          "object": "查找"
+        },
+        {
+          "subject": "MergeList_L",
+          "predicate": "analogous-to",
+          "object": "MergeList_Sq"
+        },
+        {
+          "subject": "MergeList_L",
+          "predicate": "produces",
+          "object": "MergeList_Sq"
+        },
+        {
+          "subject": "链式存储",
+          "predicate": "analogous-to",
+          "object": "顺序存储"
+        },
+        {
+          "subject": "MergeList_L",
+          "predicate": "based-on",
+          "object": "算法2.16"
+        },
+        {
+          "subject": "CreatePolyn",
+          "predicate": "based-on",
+          "object": "有序表"
+        },
+        {
+          "subject": "稀疏多项式",
+          "predicate": "example-of",
+          "object": "线性表"
+        },
+        {
+          "subject": "一元多项式",
+          "predicate": "example-of",
+          "object": "线性表"
+        },
+        {
+          "subject": "有序表",
+          "predicate": "depends-on",
+          "object": "多项式运算"
+        },
+        {
+          "subject": "合并",
+          "predicate": "depends-on",
+          "object": "多项式相加"
+        },
+        {
+          "subject": "插入",
+          "predicate": "depends-on",
+          "object": "合并"
+        }
+      ]
+    },
+    "text7.txt": {
+      "entities": [
+        {
+          "text": "多项式",
+          "type": "数据结构"
+        },
+        {
+          "text": "一元多项式",
+          "type": "数据结构"
+        },
+        {
+          "text": "稀疏多项式",
+          "type": "数据结构"
+        },
+        {
+          "text": "和多项式",
+          "type": "数据结构"
+        },
+        {
+          "text": "单链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "有序链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "线性表",
+          "type": "线性结构"
+        },
+        {
+          "text": "顺序表",
+          "type": "线性结构"
+        },
+        {
+          "text": "循环链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "双向链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "双向循环链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "循环单链表",
+          "type": "线性结构"
+        },
+        {
+          "text": "链式存储结构",
+          "type": "存储结构"
+        },
+        {
+          "text": "顺序存储结构",
+          "type": "存储结构"
+        },
+        {
+          "text": "链式存储",
+          "type": "存储结构"
+        },
+        {
+          "text": "顺序存储",
+          "type": "存储结构"
+        },
+        {
+          "text": "随机存取结构",
+          "type": "存储结构"
+        },
+        {
+          "text": "顺序存取结构",
+          "type": "存储结构"
+        },
+        {
+          "text": "随机存取",
+          "type": "核心概念"
+        },
+        {
+          "text": "顺序存取",
+          "type": "核心概念"
+        },
+        {
+          "text": "指针",
+          "type": "核心概念"
+        },
+        {
+          "text": "头结点",
+          "type": "核心概念"
+        },
+        {
+          "text": "头指针",
+          "type": "核心概念"
+        },
+        {
+          "text": "尾指针",
+          "type": "核心概念"
+        },
+        {
+          "text": "首元结点",
+          "type": "核心概念"
+        },
+        {
+          "text": "表尾",
+          "type": "核心概念"
+        },
+        {
+          "text": "前驱结点",
+          "type": "核心概念"
+        },
+        {
+          "text": "系数",
+          "type": "核心概念"
+        },
+        {
+          "text": "指数",
+          "type": "核心概念"
+        },
+        {
+          "text": "结点",
+          "type": "核心概念"
+        },
+        {
+          "text": "数据域",
+          "type": "核心概念"
+        },
+        {
+          "text": "指针域",
+          "type": "核心概念"
+        },
+        {
+          "text": "逻辑关系",
+          "type": "核心概念"
+        },
+        {
+          "text": "线性关系",
+          "type": "核心概念"
+        },
+        {
+          "text": "下标",
+          "type": "核心概念"
+        },
+        {
+          "text": "数组",
+          "type": "存储结构"
+        },
+        {
+          "text": "插入",
+          "type": "基本操作"
+        },
+        {
+          "text": "删除",
+          "type": "基本操作"
+        },
+        {
+          "text": "查找",
+          "type": "基本操作"
+        },
+        {
+          "text": "修改",
+          "type": "基本操作"
+        },
+        {
+          "text": "排序",
+          "type": "基本操作"
+        },
+        {
+          "text": "计数",
+          "type": "基本操作"
+        },
+        {
+          "text": "遍历",
+          "type": "基本操作"
+        },
+        {
+          "text": "创建",
+          "type": "基本操作"
+        },
+        {
+          "text": "释放",
+          "type": "基本操作"
+        },
+        {
+          "text": "访问",
+          "type": "基本操作"
+        },
+        {
+          "text": "移动",
+          "type": "基本操作"
+        },
+        {
+          "text": "比较",
+          "type": "基本操作"
+        },
+        {
+          "text": "取反",
+          "type": "基本操作"
+        },
+        {
+          "text": "多项式相加",
+          "type": "算法"
+        },
+        {
+          "text": "多项式减法",
+          "type": "算法"
+        },
+        {
+          "text": "多项式乘法",
+          "type": "算法"
+        },
+        {
+          "text": "多项式加法",
+          "type": "算法"
+        },
+        {
+          "text": "AddPolyn",
+          "type": "算法"
+        },
+        {
+          "text": "算法2.17",
+          "type": "算法"
+        },
+        {
+          "text": "算法2.19",
+          "type": "算法"
+        },
+        {
+          "text": "冒泡排序",
+          "type": "排序算法"
+        },
+        {
+          "text": "快速排序",
+          "type": "排序算法"
+        },
+        {
+          "text": "内部排序",
+          "type": "排序算法"
+        },
+        {
+          "text": "时间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "空间复杂度",
+          "type": "性能指标"
+        },
+        {
+          "text": "存储密度",
+          "type": "性能指标"
+        },
+        {
+          "text": "存储空间",
+          "type": "性能指标"
+        },
+        {
+          "text": "存储开销",
+          "type": "性能指标"
+        },
+        {
+          "text": "时间效率",
+          "type": "性能指标"
+        },
+        {
+          "text": "表长",
+          "type": "性能指标"
+        },
+        {
+          "text": "项数",
+          "type": "性能指标"
+        },
+        {
+          "text": "O(1)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(n^2)",
+          "type": "复杂度"
+        },
+        {
+          "text": "O(m+n)",
+          "type": "复杂度"
+        },
+        {
+          "text": "图书信息管理系统",
+          "type": "应用系统"
+        },
+        {
+          "text": "ISBN",
+          "type": "核心概念"
+        },
+        {
+          "text": "书名",
+          "type": "核心概念"
+        },
+        {
+          "text": "定价",
+          "type": "核心概念"
+        },
+        {
+          "text": "图书表",
+          "type": "数据结构"
+        },
+        {
+          "text": "数据结构课程",
+          "type": "课程"
+        },
+        {
+          "text": "Polynomial",
+          "type": "数据类型"
+        },
+        {
+          "text": "PNode",
+          "type": "数据类型"
+        }
+      ],
+      "relations": [
+        {
+          "subject": "一元多项式",
+          "predicate": "is-a",
+          "object": "多项式"
+        },
+        {
+          "subject": "稀疏多项式",
+          "predicate": "is-a",
+          "object": "一元多项式"
+        },
+        {
+          "subject": "有序链表",
+          "predicate": "is-a",
+          "object": "单链表"
+        },
+        {
+          "subject": "单链表",
+          "predicate": "is-a",
+          "object": "链表"
+        },
+        {
+          "subject": "链表",
+          "predicate": "is-a",
+          "object": "线性表"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "is-a",
+          "object": "线性表"
+        },
+        {
+          "subject": "循环链表",
+          "predicate": "is-a",
+          "object": "链表"
+        },
+        {
+          "subject": "双向链表",
+          "predicate": "is-a",
+          "object": "链表"
+        },
+        {
+          "subject": "双向循环链表",
+          "predicate": "is-a",
+          "object": "双向链表"
+        },
+        {
+          "subject": "循环单链表",
+          "predicate": "is-a",
+          "object": "单链表"
+        },
+        {
+          "subject": "随机存取结构",
+          "predicate": "is-a",
+          "object": "存储结构"
+        },
+        {
+          "subject": "顺序存取结构",
+          "predicate": "is-a",
+          "object": "存储结构"
+        },
+        {
+          "subject": "冒泡排序",
+          "predicate": "is-a",
+          "object": "内部排序"
+        },
+        {
+          "subject": "快速排序",
+          "predicate": "is-a",
+          "object": "内部排序"
+        },
+        {
+          "subject": "图书表",
+          "predicate": "is-a",
+          "object": "线性表"
+        },
+        {
+          "subject": "多项式加法",
+          "predicate": "analogous-to",
+          "object": "多项式相加"
+        },
+        {
+          "subject": "链式存储",
+          "predicate": "analogous-to",
+          "object": "链式存储结构"
+        },
+        {
+          "subject": "顺序存储",
+          "predicate": "analogous-to",
+          "object": "顺序存储结构"
+        },
+        {
+          "subject": "算法2.19",
+          "predicate": "analogous-to",
+          "object": "AddPolyn"
+        },
+        {
+          "subject": "多项式减法",
+          "predicate": "based-on",
+          "object": "多项式相加"
+        },
+        {
+          "subject": "多项式乘法",
+          "predicate": "based-on",
+          "object": "多项式相加"
+        },
+        {
+          "subject": "快速排序",
+          "predicate": "produces",
+          "object": "冒泡排序"
+        },
+        {
+          "subject": "链表",
+          "predicate": "used-in",
+          "object": "链式存储"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "used-in",
+          "object": "顺序存储"
+        },
+        {
+          "subject": "多项式",
+          "predicate": "used-in",
+          "object": "单链表"
+        },
+        {
+          "subject": "图书信息管理系统",
+          "predicate": "used-in",
+          "object": "线性表"
+        },
+        {
+          "subject": "链式存储",
+          "predicate": "used-in",
+          "object": "指针"
+        },
+        {
+          "subject": "顺序存储",
+          "predicate": "used-in",
+          "object": "数组"
+        },
+        {
+          "subject": "AddPolyn",
+          "predicate": "used-in",
+          "object": "单链表"
+        },
+        {
+          "subject": "AddPolyn",
+          "predicate": "used-in",
+          "object": "指针"
+        },
+        {
+          "subject": "多项式减法",
+          "predicate": "used-in",
+          "object": "AddPolyn"
+        },
+        {
+          "subject": "多项式减法",
+          "predicate": "used-in",
+          "object": "取反"
+        },
+        {
+          "subject": "多项式乘法",
+          "predicate": "used-in",
+          "object": "多项式加法"
+        },
+        {
+          "subject": "单链表",
+          "predicate": "contains",
+          "object": "头结点"
+        },
+        {
+          "subject": "单链表",
+          "predicate": "contains",
+          "object": "结点"
+        },
+        {
+          "subject": "结点",
+          "predicate": "contains",
+          "object": "数据域"
+        },
+        {
+          "subject": "结点",
+          "predicate": "contains",
+          "object": "指针域"
+        },
+        {
+          "subject": "图书表",
+          "predicate": "contains",
+          "object": "ISBN"
+        },
+        {
+          "subject": "图书表",
+          "predicate": "contains",
+          "object": "书名"
+        },
+        {
+          "subject": "图书表",
+          "predicate": "contains",
+          "object": "定价"
+        },
+        {
+          "subject": "多项式",
+          "predicate": "has-property",
+          "object": "系数"
+        },
+        {
+          "subject": "多项式",
+          "predicate": "has-property",
+          "object": "指数"
+        },
+        {
+          "subject": "多项式",
+          "predicate": "has-property",
+          "object": "项数"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "has-property",
+          "object": "存储密度"
+        },
+        {
+          "subject": "链表",
+          "predicate": "has-property",
+          "object": "存储密度"
+        },
+        {
+          "subject": "线性表",
+          "predicate": "has-property",
+          "object": "表长"
+        },
+        {
+          "subject": "线性表",
+          "predicate": "has-property",
+          "object": "逻辑关系"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "has-property",
+          "object": "随机存取"
+        },
+        {
+          "subject": "链表",
+          "predicate": "has-property",
+          "object": "顺序存取"
+        },
+        {
+          "subject": "线性表",
+          "predicate": "has-property",
+          "object": "插入"
+        },
+        {
+          "subject": "线性表",
+          "predicate": "has-property",
+          "object": "删除"
+        },
+        {
+          "subject": "线性表",
+          "predicate": "has-property",
+          "object": "查找"
+        },
+        {
+          "subject": "线性表",
+          "predicate": "has-property",
+          "object": "修改"
+        },
+        {
+          "subject": "线性表",
+          "predicate": "has-property",
+          "object": "排序"
+        },
+        {
+          "subject": "线性表",
+          "predicate": "has-property",
+          "object": "遍历"
+        },
+        {
+          "subject": "AddPolyn",
+          "predicate": "used-in",
+          "object": "多项式相加"
+        },
+        {
+          "subject": "AddPolyn",
+          "predicate": "produces",
+          "object": "多项式加法"
+        },
+        {
+          "subject": "冒泡排序",
+          "predicate": "used-in",
+          "object": "排序"
+        },
+        {
+          "subject": "快速排序",
+          "predicate": "used-in",
+          "object": "排序"
+        },
+        {
+          "subject": "多项式相加",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "多项式相加",
+          "predicate": "has-property",
+          "object": "空间复杂度"
+        },
+        {
+          "subject": "插入",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "删除",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "查找",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "访问",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "计数",
+          "predicate": "has-property",
+          "object": "时间复杂度"
+        },
+        {
+          "subject": "链表",
+          "predicate": "analogous-to",
+          "object": "顺序表"
+        },
+        {
+          "subject": "循环链表",
+          "predicate": "analogous-to",
+          "object": "单链表"
+        },
+        {
+          "subject": "双向链表",
+          "predicate": "analogous-to",
+          "object": "单链表"
+        },
+        {
+          "subject": "链式存储",
+          "predicate": "analogous-to",
+          "object": "顺序存储"
+        },
+        {
+          "subject": "顺序表",
+          "predicate": "analogous-to",
+          "object": "链表"
+        },
+        {
+          "subject": "快速排序",
+          "predicate": "analogous-to",
+          "object": "冒泡排序"
+        },
+        {
+          "subject": "图书信息管理系统",
+          "predicate": "example-of",
+          "object": "线性表"
+        },
+        {
+          "subject": "多项式",
+          "predicate": "example-of",
+          "object": "线性表"
+        },
+        {
+          "subject": "图书表",
+          "predicate": "example-of",
+          "object": "线性表"
+        },
+        {
+          "subject": "查找",
+          "predicate": "depends-on",
+          "object": "修改"
+        },
+        {
+          "subject": "线性表",
+          "predicate": "depends-on",
+          "object": "栈"
+        },
+        {
+          "subject": "线性表",
+          "predicate": "depends-on",
+          "object": "队列"
+        },
+        {
+          "subject": "线性表",
+          "predicate": "depends-on",
+          "object": "数据结构课程"
+        },
+        {
+          "subject": "插入",
+          "predicate": "depends-on",
+          "object": "排序"
+        },
+        {
+          "subject": "删除",
+          "predicate": "depends-on",
+          "object": "排序"
+        },
+        {
+          "subject": "多项式相加",
+          "predicate": "depends-on",
+          "object": "多项式减法"
+        },
+        {
+          "subject": "多项式相加",
+          "predicate": "depends-on",
+          "object": "多项式乘法"
+        },
+        {
+          "subject": "内部排序",
+          "predicate": "used-in",
+          "object": "图书信息管理系统"
+        }
+      ]
+    }
+  }
+}

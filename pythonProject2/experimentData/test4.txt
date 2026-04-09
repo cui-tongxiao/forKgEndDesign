@@ -1,0 +1,672 @@
+# 查找算法（完整详细版）
+## 一、顺序查找
+### 核心原理
+顺序查找是最基础的查找算法，也叫线性查找。它的核心逻辑是从数据集合的第一个元素开始，依次将每个元素与目标值进行比对，直到找到匹配的元素（返回其下标），或者遍历完整个集合（返回-1表示未找到）。该算法不要求数据有序，完全通过逐一验证实现查找。
+
+### 适用场景
+- 数据量较小的列表（数据量大时效率极低）；
+- 无序的数据集（无法使用二分、插值等有序查找算法）；
+- 对查找效率要求不高，实现成本优先的场景。
+
+### 时间复杂度
+- 最好情况：O(1)（目标值是第一个元素）；
+- 最坏情况：O(n)（目标值是最后一个元素或不存在）；
+- 平均情况：O(n)。
+
+### 完整实现代码
+```java
+/**
+ * 顺序查找算法实现
+ * @param array 待查找的数组
+ * @param target 要查找的目标值
+ * @return 找到则返回元素下标，未找到返回-1
+ */
+public static int sequentialSearch(int[] array, int target) {
+    // 空数组直接返回-1，避免空指针
+    if (array == null || array.length == 0) {
+        return -1;
+    }
+    // 遍历数组，逐一比对元素与目标值
+    for (int i = 0; i < array.length; i++) {
+        if (array[i] == target) {
+            return i; // 找到目标，返回下标
+        }
+    }
+    return -1; // 遍历结束未找到，返回-1
+}
+
+// 测试示例
+public static void main(String[] args) {
+    int[] testArray = {5, 2, 9, 1, 5, 6};
+    int target = 9;
+    int result = sequentialSearch(testArray, target);
+    if (result != -1) {
+        System.out.println("目标值 " + target + " 找到，下标为：" + result);
+    } else {
+        System.out.println("目标值 " + target + " 未找到");
+    }
+}
+```
+
+## 二、二分查找（折半查找）
+### 核心原理
+二分查找是针对**有序数组**的高效查找算法，核心思想是通过不断折半缩小查找范围：
+1. 初始化查找范围为整个数组（左边界left=0，右边界right=数组长度-1）；
+2. 计算中间位置mid，比较中间元素与目标值：
+   - 若相等，直接返回mid（找到目标）；
+   - 若中间元素小于目标值，说明目标在右半区，更新左边界为mid+1；
+   - 若中间元素大于目标值，说明目标在左半区，更新右边界为mid-1；
+3. 重复步骤2，直到左边界超过右边界（查找范围为空，说明未找到）。
+
+### 适用场景
+- 有序的数组（升序/降序均可，需对应调整比较逻辑）；
+- 静态数据集（查找频繁、修改极少）；
+- 数据量较大的场景（相比顺序查找效率提升显著）。
+
+### 时间复杂度
+- 最好情况：O(1)（目标值是中间元素）；
+- 最坏情况：O(log n)（需折半到最后一个元素）；
+- 平均情况：O(log n)。
+
+### 完整实现代码
+```java
+import java.util.Arrays;
+
+/**
+ * 二分查找算法实现（针对升序数组）
+ * @param array 有序的升序数组
+ * @param target 要查找的目标值
+ * @return 找到则返回元素下标，未找到返回-1
+ */
+public static int binarySearch(int[] array, int target) {
+    // 空数组或无序数组直接返回-1（先校验有序性）
+    if (array == null || array.length == 0) {
+        return -1;
+    }
+    // 简单校验数组是否升序（可选，实际使用需保证输入有序）
+    for (int i = 0; i < array.length - 1; i++) {
+        if (array[i] > array[i + 1]) {
+            System.err.println("数组无序，无法执行二分查找");
+            return -1;
+        }
+    }
+    
+    int left = 0;
+    int right = array.length - 1;
+    // 左闭右闭区间 [left, right]，循环条件为left <= right
+    while (left <= right) {
+        // 计算mid，避免(left + right)溢出，等价于 (left + right) / 2
+        int mid = left + (right - left) / 2;
+        if (array[mid] == target) {
+            return mid; // 找到目标，返回下标
+        } else if (array[mid] < target) {
+            left = mid + 1; // 目标在右半区，更新左边界
+        } else {
+            right = mid - 1; // 目标在左半区，更新右边界
+        }
+    }
+    return -1; // 查找范围为空，未找到
+}
+
+// 测试示例
+public static void main(String[] args) {
+    int[] sortedArray = {1, 2, 5, 6, 9, 12, 15};
+    int target = 6;
+    int result = binarySearch(sortedArray, target);
+    if (result != -1) {
+        System.out.println("目标值 " + target + " 找到，下标为：" + result);
+    } else {
+        System.out.println("目标值 " + target + " 未找到");
+    }
+}
+```
+
+## 三、插值查找
+### 核心原理
+插值查找是二分查找的优化版本，核心改进是**自适应计算中间位置mid**，而非固定折半。它假设数据均匀分布，通过目标值在数组中的相对位置计算mid，公式为：
+`mid = low + (target - array[low]) / (array[high] - array[low]) * (high - low)`
+该公式让mid更接近目标值，减少查找次数，尤其适合数据分布均匀的场景。
+
+### 适用场景
+- 有序数组（升序/降序）；
+- 数据分布均匀的数据集（如1,3,5,7,9或10,20,30,40）；
+- 数据量较大且值分布连续的场景。
+
+### 时间复杂度
+- 最好情况：O(1)（一次命中目标）；
+- 最坏情况：O(n)（数据分布极不均匀时，退化为顺序查找）；
+- 平均情况：O(log log n)。
+
+### 完整实现代码
+```java
+/**
+ * 插值查找算法实现（针对升序且均匀分布的数组）
+ * @param array 有序的升序数组
+ * @param target 要查找的目标值
+ * @return 找到则返回元素下标，未找到返回-1
+ */
+public static int interpolationSearch(int[] array, int target) {
+    if (array == null || array.length == 0) {
+        return -1;
+    }
+    // 校验数组升序
+    for (int i = 0; i < array.length - 1; i++) {
+        if (array[i] > array[i + 1]) {
+            System.err.println("数组无序，无法执行插值查找");
+            return -1;
+        }
+    }
+    
+    int low = 0;
+    int high = array.length - 1;
+    // 目标值需在数组范围内，否则直接返回-1
+    while (low <= high && target >= array[low] && target <= array[high]) {
+        // 避免除数为0（数组所有元素相同）
+        if (array[high] == array[low]) {
+            return array[low] == target ? low : -1;
+        }
+        // 插值公式计算mid
+        int mid = low + (high - low) * (target - array[low]) / (array[high] - array[low]);
+        if (array[mid] == target) {
+            return mid; // 找到目标
+        } else if (array[mid] > target) {
+            high = mid - 1; // 目标在左半区
+        } else {
+            low = mid + 1; // 目标在右半区
+        }
+    }
+    return -1; // 未找到
+}
+
+// 测试示例
+public static void main(String[] args) {
+    int[] uniformArray = {1, 3, 5, 7, 9, 11, 13, 15}; // 均匀分布的升序数组
+    int target = 7;
+    int result = interpolationSearch(uniformArray, target);
+    if (result != -1) {
+        System.out.println("目标值 " + target + " 找到，下标为：" + result);
+    } else {
+        System.out.println("目标值 " + target + " 未找到");
+    }
+}
+```
+
+## 四、斐波那契查找
+### 核心原理
+斐波那契查找基于**黄金分割原理**，利用斐波那契数列确定查找分割点，核心逻辑：
+1. 生成斐波那契数列（F(0)=1, F(1)=1, F(n)=F(n-1)+F(n-2)）；
+2. 找到第一个大于数组长度的斐波那契数F(k)，将数组扩展到F(k)长度（不足部分用最后一个元素填充）；
+3. 以F(k-1)-1为分割点mid，比较mid位置元素与目标值：
+   - 若目标值更小，在左半区（长度F(k-1)-1）继续查找，k减1；
+   - 若目标值更大，在右半区（长度F(k-2)-1）继续查找，k减2；
+   - 若相等，返回对应下标（需处理扩展的填充部分）。
+
+### 适用场景
+- 有序数组；
+- 数据量较大，且希望分割点更接近黄金分割（相比二分查找，除法运算更少，适合硬件实现）；
+- 不希望频繁计算mid（斐波那契查找用加减法替代除法）。
+
+### 时间复杂度
+- 最好情况：O(1)（目标值在黄金分割点）；
+- 最坏情况：O(log n)；
+- 平均情况：O(log n)。
+
+### 完整实现代码
+```java
+import java.util.Arrays;
+
+/**
+ * 斐波那契查找算法实现
+ */
+public class FibonacciSearch {
+    // 生成斐波那契数列（长度20足够覆盖大部分场景）
+    public static int[] fibonacci() {
+        int[] f = new int[20];
+        f[0] = 1;
+        f[1] = 1;
+        for (int i = 2; i < 20; i++) {
+            f[i] = f[i - 1] + f[i - 2];
+        }
+        return f;
+    }
+
+    /**
+     * 斐波那契查找核心方法
+     * @param arr 有序的升序数组
+     * @param key 要查找的目标值
+     * @return 找到则返回元素下标，未找到返回-1
+     */
+    public static int fibonacciSearch(int[] arr, int key) {
+        if (arr == null || arr.length == 0) {
+            return -1;
+        }
+        // 校验数组升序
+        for (int i = 0; i < arr.length - 1; i++) {
+            if (arr[i] > arr[i + 1]) {
+                System.err.println("数组无序，无法执行斐波那契查找");
+                return -1;
+            }
+        }
+
+        int low = 0;
+        int high = arr.length - 1;
+        int k = 0; // 斐波那契数列的下标
+        int mid = 0;
+        int[] f = fibonacci();
+
+        // 找到第一个大于数组长度的斐波那契数F(k)
+        while (high > f[k] - 1) {
+            k++;
+        }
+        // 扩展数组到F(k)长度，不足部分用原数组最后一个元素填充
+        int[] temp = Arrays.copyOf(arr, f[k]);
+        for (int i = high + 1; i < temp.length; i++) {
+            temp[i] = arr[high];
+        }
+
+        // 核心查找逻辑
+        while (low <= high) {
+            // 黄金分割点：mid = low + F(k-1) - 1
+            mid = low + f[k - 1] - 1;
+            if (key < temp[mid]) {
+                // 目标在左半区，左半区长度为F(k-1)-1
+                high = mid - 1;
+                k--;
+            } else if (key > temp[mid]) {
+                // 目标在右半区，右半区长度为F(k-2)-1
+                low = mid + 1;
+                k -= 2;
+            } else {
+                // 处理扩展的填充部分，返回原数组内的下标
+                return mid <= high ? mid : high;
+            }
+        }
+        return -1; // 未找到
+    }
+
+    // 测试示例
+    public static void main(String[] args) {
+        int[] sortedArray = {2, 4, 6, 8, 10, 12, 14, 16};
+        int target = 8;
+        int result = fibonacciSearch(sortedArray, target);
+        if (result != -1) {
+            System.out.println("目标值 " + target + " 找到，下标为：" + result);
+        } else {
+            System.out.println("目标值 " + target + " 未找到");
+        }
+    }
+}
+```
+
+## 五、二叉树查找（二叉搜索树查找）
+### 核心原理
+二叉搜索树（BST）是满足以下特性的树结构：
+- 左子树的所有节点值 < 根节点值；
+- 右子树的所有节点值 > 根节点值；
+- 左右子树也都是二叉搜索树。
+
+二叉树查找的核心逻辑是利用该特性递归/迭代查找：
+1. 从根节点开始，比较根节点值与目标值；
+2. 若相等，找到目标；
+3. 若目标值更小，递归查找左子树；
+4. 若目标值更大，递归查找右子树；
+5. 若子树为空，说明未找到。
+
+### 适用场景
+- 动态数据集（频繁插入/删除+查找）；
+- 不需要绝对的查找效率（最坏情况树退化为链表）；
+- 对空间占用要求不高的场景。
+
+### 时间复杂度
+- 最好情况：O(1)（目标值是根节点）；
+- 最坏情况：O(n)（树退化为单链表）；
+- 平均情况：O(log n)（平衡的二叉搜索树）。
+
+### 完整实现代码
+```java
+/**
+ * 二叉搜索树节点定义
+ */
+class BSTNode {
+    int key; // 节点值
+    BSTNode left; // 左子节点
+    BSTNode right; // 右子节点
+
+    public BSTNode(int item) {
+        key = item;
+        left = right = null;
+    }
+}
+
+/**
+ * 二叉搜索树及查找算法实现
+ */
+class BinarySearchTree {
+    BSTNode root; // 根节点
+
+    // 构造方法，初始化空树
+    public BinarySearchTree() {
+        root = null;
+    }
+
+    /**
+     * 递归查找目标值
+     * @param root 当前查找的根节点
+     * @param key 目标值
+     * @return 找到则返回节点，未找到返回null
+     */
+    public BSTNode search(BSTNode root, int key) {
+        // 递归终止条件：节点为空（未找到）或节点值等于目标值（找到）
+        if (root == null || root.key == key) {
+            return root;
+        }
+        // 目标值更小，查找左子树
+        if (root.key > key) {
+            return search(root.left, key);
+        }
+        // 目标值更大，查找右子树
+        return search(root.right, key);
+    }
+
+    /**
+     * 插入节点（保证树的BST特性）
+     * @param key 要插入的节点值
+     */
+    public void insert(int key) {
+        root = insertRec(root, key);
+    }
+
+    // 递归插入辅助方法
+    private BSTNode insertRec(BSTNode root, int key) {
+        // 空节点处创建新节点
+        if (root == null) {
+            root = new BSTNode(key);
+            return root;
+        }
+        // 避免重复插入
+        if (key == root.key) {
+            System.err.println("节点 " + key + " 已存在，无需插入");
+            return root;
+        }
+        // 插入左子树
+        if (key < root.key) {
+            root.left = insertRec(root.left, key);
+        }
+        // 插入右子树
+        else if (key > root.key) {
+            root.right = insertRec(root.right, key);
+        }
+        return root;
+    }
+
+    /**
+     * 中序遍历（验证BST的有序性，中序遍历结果为升序）
+     */
+    public void inorder() {
+        inorderRec(root);
+        System.out.println();
+    }
+
+    // 中序遍历辅助方法
+    private void inorderRec(BSTNode root) {
+        if (root != null) {
+            inorderRec(root.left);
+            System.out.print(root.key + " ");
+            inorderRec(root.right);
+        }
+    }
+
+    // 测试示例
+    public static void main(String[] args) {
+        BinarySearchTree bst = new BinarySearchTree();
+        // 插入节点构建BST
+        bst.insert(50);
+        bst.insert(30);
+        bst.insert(20);
+        bst.insert(40);
+        bst.insert(70);
+        bst.insert(60);
+        bst.insert(80);
+
+        // 中序遍历验证（应输出20 30 40 50 60 70 80）
+        System.out.print("BST中序遍历结果：");
+        bst.inorder();
+
+        // 查找目标值
+        int target = 60;
+        BSTNode foundNode = bst.search(bst.root, target);
+        if (foundNode != null) {
+            System.out.println("目标值 " + target + " 找到");
+        } else {
+            System.out.println("目标值 " + target + " 未找到");
+        }
+
+        // 查找不存在的节点
+        target = 90;
+        foundNode = bst.search(bst.root, target);
+        if (foundNode != null) {
+            System.out.println("目标值 " + target + " 找到");
+        } else {
+            System.out.println("目标值 " + target + " 未找到");
+        }
+    }
+}
+```
+
+## 六、分块查找（索引顺序查找）
+### 核心原理
+分块查找是结合“顺序查找”和“二分查找”的分治算法，核心步骤：
+1. 分块：将数据集分成若干块，要求**块内元素无序，块间元素有序**（如第1块的最大值 < 第2块的最小值）；
+2. 建索引：为每个块建立索引项，包含块的最大值、块的起始/结束下标；
+3. 查找：
+   - 第一步：在索引表中查找目标值所属的块（可用顺序/二分查找）；
+   - 第二步：在对应块内进行顺序查找。
+
+### 适用场景
+- 数据量较大的数据集；
+- 数据可以自然分块，且块间有序、块内无序；
+- 不希望对整个数据集排序，但需要提升查找效率的场景。
+
+### 时间复杂度
+- 索引查找（二分）+ 块内顺序：O(log m + n/m)（m为块数，n为总元素数）；
+- 最优块大小：√n，此时时间复杂度为O(√n)。
+
+### 完整实现代码
+```java
+/**
+ * 分块查找算法实现
+ */
+public class BlockSearch {
+    /**
+     * 分块查找核心方法
+     * @param arr 待查找的数组（块间有序，块内无序）
+     * @param blockSize 每个块的大小
+     * @param value 要查找的目标值
+     * @return 找到则返回元素下标，未找到返回-1
+     */
+    public static int search(int[] arr, int blockSize, int value) {
+        if (arr == null || arr.length == 0 || blockSize <= 0) {
+            return -1;
+        }
+        int n = arr.length;
+        // 计算块数（向上取整）
+        int numBlocks = (int) Math.ceil(n / (double) blockSize);
+        // 索引表：存储每个块的最大值
+        int[] blockMax = new int[numBlocks];
+        // 索引表：存储每个块的起始下标
+        int[] blockStart = new int[numBlocks];
+
+        // 构建索引表
+        for (int i = 0; i < numBlocks; i++) {
+            blockStart[i] = i * blockSize;
+            int max = Integer.MIN_VALUE;
+            // 遍历当前块，找到最大值
+            for (int j = blockStart[i]; j < Math.min(n, (i + 1) * blockSize); j++) {
+                if (arr[j] > max) {
+                    max = arr[j];
+                }
+            }
+            blockMax[i] = max;
+        }
+
+        // 第一步：查找目标值所属的块（顺序查找索引表）
+        int targetBlock = -1;
+        for (int i = 0; i < numBlocks; i++) {
+            // 块间有序，目标值<=当前块最大值则属于该块
+            if (value <= blockMax[i]) {
+                targetBlock = i;
+                break;
+            }
+        }
+        // 无所属块，未找到
+        if (targetBlock == -1) {
+            return -1;
+        }
+
+        // 第二步：在目标块内顺序查找
+        int start = blockStart[targetBlock];
+        int end = Math.min(n, (targetBlock + 1) * blockSize);
+        for (int j = start; j < end; j++) {
+            if (arr[j] == value) {
+                return j; // 找到目标，返回下标
+            }
+        }
+        return -1; // 块内未找到
+    }
+
+    // 测试示例
+    public static void main(String[] args) {
+        // 分块示例：3个块，块1[2,4,6]（max=6）、块2[1,3,5]（max=5，错误，需保证块间有序）
+        // 正确分块：块1[2,4,6]（max=6）、块2[7,8,9]（max=9）、块3[10,12,15]（max=15）
+        int[] blockArray = {2, 4, 6, 7, 8, 9, 10, 12, 15};
+        int blockSize = 3;
+        int target = 8;
+        int result = search(blockArray, blockSize, target);
+        if (result != -1) {
+            System.out.println("目标值 " + target + " 找到，下标为：" + result);
+        } else {
+            System.out.println("目标值 " + target + " 未找到");
+        }
+    }
+}
+```
+
+## 七、哈希表查找（散列查找）
+### 核心原理
+哈希表查找的核心是通过**哈希函数**将目标值映射为数组下标，直接定位元素位置，核心步骤：
+1. 哈希函数：将关键字（目标值）转换为数组下标（如取模运算：hash = key % 数组长度）；
+2. 处理冲突：哈希函数可能将不同关键字映射到同一下标（哈希冲突），常用解决方法：
+   - 开放寻址法：线性探测（冲突后向后找空位置）、二次探测等；
+   - 链地址法：每个下标对应一个链表，冲突元素存入链表；
+3. 查找：通过哈希函数计算下标，检查对应位置元素，冲突时按解决策略遍历。
+
+### 适用场景
+- 大规模数据集；
+- 高频查找、低频修改的场景；
+- 对查找效率要求极高（追求O(1)平均复杂度）。
+
+### 时间复杂度
+- 最好情况：O(1)（一次哈希命中）；
+- 最坏情况：O(n)（所有元素哈希冲突，退化为顺序查找）；
+- 平均情况：O(1)（冲突较少时）。
+
+### 完整实现代码（开放寻址法-线性探测）
+```java
+/**
+ * 哈希表查找（开放寻址法-线性探测解决冲突）
+ */
+public class HashSearch {
+    /**
+     * 哈希查找核心方法
+     * @param hashTable 哈希表数组（0表示空位置）
+     * @param key 要查找的目标值
+     * @return 找到则返回哈希表下标，未找到返回-1
+     */
+    public static int hashSearch(int[] hashTable, int key) {
+        if (hashTable == null || hashTable.length == 0) {
+            return -1;
+        }
+        int size = hashTable.length;
+        // 哈希函数：取模运算
+        int hash = key % size;
+        // 线性探测：冲突后向后查找，直到找到空位置或遍历完
+        while (hashTable[hash] != 0) {
+            if (hashTable[hash] == key) {
+                return hash; // 找到目标，返回下标
+            }
+            // 循环探测，避免下标越界
+            hash = (hash + 1) % size;
+            // 回到初始位置，说明遍历完未找到
+            if (hash == key % size) {
+                return -1;
+            }
+        }
+        return -1; // 对应位置为空，未找到
+    }
+
+    /**
+     * 插入元素到哈希表（线性探测解决冲突）
+     * @param hashTable 哈希表数组
+     * @param key 要插入的元素值
+     * @return 插入成功返回下标，失败返回-1
+     */
+    public static int hashInsert(int[] hashTable, int key) {
+        if (hashTable == null || hashTable.length == 0) {
+            return -1;
+        }
+        int size = hashTable.length;
+        int hash = key % size;
+        // 线性探测找空位置
+        while (hashTable[hash] != 0) {
+            // 元素已存在
+            if (hashTable[hash] == key) {
+                System.err.println("元素 " + key + " 已存在");
+                return -1;
+            }
+            hash = (hash + 1) % size;
+            // 哈希表满了
+            if (hash == key % size) {
+                System.err.println("哈希表已满，无法插入");
+                return -1;
+            }
+        }
+        hashTable[hash] = key;
+        return hash;
+    }
+
+    // 测试示例
+    public static void main(String[] args) {
+        // 初始化哈希表（长度10，0表示空）
+        int[] hashTable = new int[10];
+        // 插入元素
+        hashInsert(hashTable, 12);
+        hashInsert(hashTable, 22); // 12%10=2，22%10=2，冲突，线性探测到3
+        hashInsert(hashTable, 35);
+
+        // 查找元素
+        int target = 22;
+        int result = hashSearch(hashTable, target);
+        if (result != -1) {
+            System.out.println("目标值 " + target + " 找到，哈希表下标为：" + result);
+        } else {
+            System.out.println("目标值 " + target + " 未找到");
+        }
+
+        // 查找不存在的元素
+        target = 40;
+        result = hashSearch(hashTable, target);
+        if (result != -1) {
+            System.out.println("目标值 " + target + " 找到，哈希表下标为：" + result);
+        } else {
+            System.out.println("目标值 " + target + " 未找到");
+        }
+    }
+}
+```
+
+### 总结
+1. 顺序查找是基础，无数据要求但效率低，适合小数据量；
+2. 二分/插值/斐波那契查找均依赖有序数组，插值适合均匀分布、斐波那契适合硬件实现；
+3. 二叉树查找适合动态数据，平衡树（AVL/红黑树）可优化最坏复杂度；
+4. 分块查找兼顾有序与无序，适合大数据分块场景；
+5. 哈希查找效率最高，核心是设计好哈希函数和冲突解决策略。

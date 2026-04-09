@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "dataset_name": "merged_deepseek_auto",
+    "description": "基于 experimentData/annotations 词典 + 规则/DeepSeek，对 merged_deepseek 按节标注",
+    "source_dir": "D:\\code\\EndDesign\\pythonProject2\\output\\txt\\merged_deepseek",
+    "reference_annotations": "D:\\code\\EndDesign\\pythonProject2\\experimentData\\annotations.json",
+    "reference_triple_count": 251,
+    "mode": "llm",
+    "llm_max_chars": 6000,
+    "llm_max_sections": 1,
+    "min_section_chars": 10,
+    "workers": 1,
+    "total_sections_with_content": 1,
+    "total_entities": 1,
+    "total_relations": 0,
+    "sections_skipped_short": 0,
+    "llm_section_errors": 0
+  },
+  "annotations": {
+    "ahaAlgorithm_full.txt::preamble": {
+      "entities": [
+        {
+          "text": "ahaAlgorithm",
+          "type": "课程"
+        }
+      ],
+      "relations": []
+    }
+  }
+}

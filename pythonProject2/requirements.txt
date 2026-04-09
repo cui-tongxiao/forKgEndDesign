@@ -1,0 +1,25 @@
+# 数据结构知识图谱构建所需依赖
+
+# 中文分词
+jieba>=0.42.1
+
+# 英文处理
+nltk>=3.8.1
+spacy>=3.5.0
+
+# Neo4j图数据库
+neo4j>=5.0.0
+
+# 图像处理（OCR相关）
+opencv-python>=4.8.0
+Pillow>=10.0.0
+pytesseract>=0.3.10
+
+# PDF处理
+pdf2image>=1.16.3
+
+# 其他工具
+numpy>=1.24.0
+
+# DeepSeek / OpenAI 兼容 API（annotate_textbooks.py）
+openai>=1.0.0
