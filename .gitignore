@@ -1,0 +1,5 @@
+# 大模型与大数据文件
+pythonProject2/data/*.pdf
+pythonProject2/models/
+models/kg_relation_model/
+*.safetensors
